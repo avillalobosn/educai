@@ -1,0 +1,20 @@
+Durante la limpieza de datos y posterior a la normalización de datos (ver ~\ref{sc:analisis-de-resultados}), se identificaron y excluyeron \textbf{2 instancias} cuyas etiquetas no pertenecían a las categorías válidas, con el fin de garantizar la consistencia del análisis.
+
+\begin{table}[H]
+\centering
+\caption{Métricas por categoría - qwen3-8B}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Categoría} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} & \textbf{Support} \\ \hline
+Contenido de la clase & 0.8682 & 0.8389 & 0.8533 & 416 \\
+Expectativas positivas & 0.0000 & 0.0000 & 0.0000 & 4 \\
+Fomento de la participacion & 0.3521 & 0.4386 & 0.3906 & 57 \\
+Otra interaccion & 0.3148 & 0.3542 & 0.3333 & 48 \\
+Refuerzo positivo & 0.4000 & 0.3077 & 0.3478 & 13 \\
+\hline
+\textbf{Accuracy} & \multicolumn{4}{c}{0.7342 (538)} \\
+\textbf{Macro avg} & 0.3870 & 0.3879 & 0.3850 & 538 \\
+\textbf{Weighted avg} & 0.7463 & 0.7342 & 0.7393 & 538 \\ \hline
+\end{tabular}
+\label{tab:metricas_qwen3-8b}
+\end{table}

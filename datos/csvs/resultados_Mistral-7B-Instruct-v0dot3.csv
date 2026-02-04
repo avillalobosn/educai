@@ -1,0 +1,541 @@
+text,respuesta,tiempo
+La segunda parte del curso de Algera era la unidad de números naturales.,Contenido de la clase,1.5151381492614746
+" Todo el mundo conoce a los naturales por los números que sirven para contar, como 1, 2, 3, 4, digamos.",Contenido de la clase,1.8112432956695557
+"Pero la idea no es presentar a los naturales de esa forma, digamos, no decir, ah, los naturales ya, 1, 2, 3, 4, estamos listos ya, se acabó la unidad 2, pasemos a la siguiente.",Fomento de la participación,1.8469452857971191
+"Sino que un poco es fundamentar cuál es la utilidad que tienen los naturales en términos, más que nada, demostrativos, de demostrar algunas cosas que son importantes.",Fomento de la participacion,1.8308219909667969
+" Entonces, la primera parte del curso, digamos, de la unidad de naturales es lo que se conoce como el principio de la inducción matemática.",Contenido de la clase,1.8231751918792725
+¿Ya?,Fomento de la participación,1.485849142074585
+"El cómo podemos demostrar algunas fórmulas también particulares que se generan, digamos, a través de los naturales.",Fomento de la participación,1.823592185974121
+Para eso vamos a definir lo siguiente.,Fomento de la participación,1.521207332611084
+"O sea, primero hay que definir los naturales, más allá del 1, 2, 3, 4, que uno conoce.",Fomento de la participación,1.83148193359375
+Lo tenemos que definir de una manera distinta.,Contenido de la clase,1.5270674228668213
+" Entonces, lo primero que uno habla acá es de conjuntos que se llaman inductivos.",Contenido de la clase,1.5322413444519043
+ De ahí viene el nombre de inducción.,Contenido de la clase,1.5336415767669678
+¿Cuál es la característica de los conjuntos inductivos?,Contenido de la clase,1.5428917407989502
+"Bueno, aquí hay dos conceptos que son claves.",Contenido de la clase,1.5391669273376465
+"Primero, el que tenga el 1, el número 1, que es el que nosotros conocemos, sea parte del conjunto inductivo.",Fomento de la participación,1.8569564819335938
+" Y lo siguiente es que se cumpla el concepto de sucesor, del número que sigue.",Contenido de la clase,1.5570306777954102
+"Entonces, si uno considera un subconjunto de R, entonces se dice que...",Contenido de la clase,1.5556731224060059
+ Se llama subconjunto.,Contenido de la clase,1.5490105152130127
+"Para aquellos que no se acuerden, subconjunto.",Fomento de la participación,1.5566327571868896
+"Está contenido, está adentro.",Contenido de la clase,1.5522096157073975
+Se va a decir entonces que A es un conjunto inductivo.,Contenido de la clase,1.5666108131408691
+"Inductivo, no le vamos a llamar.",Fomento de la participacion,1.5578184127807617
+Y así entonces se verifica lo siguiente.,Contenido de la clase,1.5595719814300537
+ lo primero entonces como les decía es que este conjunto debe contener al 1 al número 1 y lo segundo esto puede ser que sea un cuantificador para todo n en r,Contenido de la clase,1.8964910507202148
+" Si el n es un elemento de A, entonces el sucesor de n, el n más 1, también debe estar en A.",Contenido de la clase,1.8796775341033936
+" Entonces, un conjunto inductivo cumple con esas cosas.",Contenido de la clase,1.5849194526672363
+"Entonces, ahora hay variedad, pero los naturales lógicos cumplen con eso.",Fomento de la participacion,1.6041386127471924
+"Porque la realidad es uno, después viene uno, dos, tres, son todos sucesores, ¿de acuerdo?",Fomento de la participación,1.9013681411743164
+"Pero no es el único conjunto que cumple con esa gracia, o sea, hay muchos conjuntos que cumplen.",Fomento de la participación,1.9107186794281006
+" A ver, si se acuerda de teoría conjunto, ¿qué pasa cuando uno intersecta un conjunto?",Contenido de la clase,1.9111487865447998
+¿Qué se obtiene?,Fomento de la participación,1.5906696319580078
+"Cuando uno hace la intersección de dos conjuntos, ¿qué es lo que se obtiene?",Contenido de la clase,1.623779296875
+"A los dos conjuntos, aquellos elementos que están repetidos.",Fomento de la participacion,1.61790132522583
+ ¿Qué pasa si usted intersecta un conjunto con su subconjunto?,Contenido de la clase,1.6320881843566895
+"Por ejemplo, yo tengo un conjunto A.",Fomento de la participación,1.6171908378601074
+¿Cuál es el subconjunto?,Otra interacción,1.4923381805419922
+Está el contenido.,Contenido de la clase,1.6235313415527344
+Voy a tomar acá...,Fomento de la participación,1.623518705368042
+" Un conjunto B. Entonces acá yo estoy diciendo, miren, el conjunto B es un subconjunto de A. Está contenido en A. Entonces lo que yo estoy preguntando, bueno, ¿qué pasa con la intersección de A con B?",Contenido de la clase,1.991576910018921
+ La clave.,Fomento de la participación,1.6181588172912598
+Pasa.,Fomento de la participación,1.6186473369598389
+Ya viene nuestro skate.,Fomento de la participacion (profesor anima explicitamente a los estudiantes a hacer preguntas o participar),3.0814881324768066
+"Que tuvo que caminar, entonces se demora más cuando camina.",Fomento de la participacion,1.6637310981750488
+ ¿Qué pasa si yo hago la intersección de A con B?,Fomento de la participación,1.6653320789337158
+¿Qué es lo que me da?,Fomento de la participación,1.668224573135376
+¿Qué da?,Fomento de la participación,1.6613163948059082
+"De B, ¿cierto?",Fomento de la participación,1.6568081378936768
+Da el conjunto más pequeño.,Fomento de la participación,1.6588325500488281
+"Cuando uno hace una intersección, que es más lo que tenemos en común, cuando usted tiene un conjunto contenido en otro, y usted hace la intersección, entonces siempre le da el conjunto más pequeño.",Contenido de la clase,2.067239284515381
+"Y si además, por ejemplo, yo hiciera colocar a un C acá, ¿qué sería?",Fomento de la participación,1.6999425888061523
+A inter B inter C.,Fomento de la participación,1.6749398708343506
+ ¿Qué haría C?,Fomento de la participación,1.6853387355804443
+¿Qué haría C?,Fomento de la participación,1.6730830669403076
+"Siempre que usted intersecta conjuntos, cuando uno es subconjunto del otro, uno está contenido en el otro, la intersección es el conjunto más pequeño.",Contenido de la clase,2.0706026554107666
+"Lo que se repite en todos, porque usted está tomando los elementos del resto.",Fomento de la participación,1.7249119281768799
+"Entonces, si por ejemplo...",Fomento de la participación,1.6824166774749756
+" Mi conjunto A está formado por todos los números reales, que son mayores que menos.",Contenido de la clase,1.741990089416504
+ Y lo que yo estoy preguntando es si ese conjunto es inductivo.,Contenido de la clase,1.7395694255828857
+"O sea, si verifica estas condiciones de acá.",Fomento de la participación,1.727905511856079
+"Reservé, tiene que verificar que el número 1, el 1, el valor, el número 1 que usted conoce, esté dentro del conjunto.",Fomento de la participación,2.1190781593322754
+"Y segundo, que si usted toma cualquier número del conjunto y a ese número usted le suma 1, el número resultante también tiene que ser parte del conjunto.",Fomento de la participacion,2.1279633045196533
+" Si usted toma cualquier número del conjunto y le suma 1, el valor resultante debe seguir estando dentro del conjunto.",Contenido de la clase,2.131286859512329
+¿Cómo representamos ese conjunto de otra forma?,Fomento de la participación,1.7501049041748047
+Los reales mayores que menos 2.,Fomento de la participacion,1.7528412342071533
+¿De qué otra manera lo podríamos representar?,Fomento de la participación,1.7659072875976562
+¿De qué manera?,Fomento de la participación,1.7646796703338623
+ ¿Cómo representamos a los números reales que son más grandes que menos dos?,Contenido de la clase,1.7819042205810547
+¿De qué otra forma podemos representar ese conjunto?,Fomento de la participación,1.764737844467163
+Porque ahí está dado por comprensión.,Refuerzo positivo,1.6355173587799072
+Ahí estamos dando la cualidad a los elementos de ese conjunto.,Fomento de la participación,1.769761562347412
+Recuerde que cuando uno define conjuntos...,Contenido de la clase,1.7441668510437012
+" Cuando uno define conjunto, tiene dos formas de definir conjunto, por comprensión y por extensión.",Contenido de la clase,1.774378776550293
+Por extensión significa que usted debe nombrar...,Fomento de la participación,1.7451770305633545
+" a los elementos, a identificar cuáles son.",Fomento de la participación,1.730525016784668
+"Y por comprensión es cuando usted indica la cualidad, característica o propiedad que cumple el elemento conjunto.",Fomento de la participación,2.096086263656616
+Entonces acá yo estoy dando la cualidad.,Fomento de la participación,1.724747657775879
+"Yo quiero que mis números reales, son todos los números reales,",Contenido de la clase,1.740570068359375
+ Que son mayores que menos dos.,Fomento de la participacion,1.7086832523345947
+¿De qué forma representamos por extensión ese conjunto?,Fomento de la participación,1.7094957828521729
+"O sea, estoy en el estado de ni siquiera preguntarme si es inductivo.",Fomento de la participacion,1.7207279205322266
+Lo primero que estoy preguntando es cómo yo represento ese conjunto.,Fomento de la participación,1.725240707397461
+" Cambiando n mayor que menos 2 por un intervalo que demuestre que... Ya, entonces, ¿cómo se va a escribir?",Fomento de la participación,2.07161545753479
+¿Cómo?,Fomento de la participación,1.688455581665039
+Sería... ¿Cómo?,Fomento de la participación,1.6860547065734863
+"Pero acá, si me diste la respuesta.",Fomento de la participación,1.6940398216247559
+Eso.,Fomento de la participación,1.6825311183929443
+¿Cómo un in?,Fomento de la participación,1.6861705780029297
+Un intervalo.,Contenido de la clase,1.676184892654419
+"Un intervalo, ¿cierto?",Fomento de la participación,1.6915640830993652
+"Cuando trabajamos los reales, entonces, eso que está ahí es un intervalo.",Contenido de la clase,1.702263593673706
+"O sea, gráficamente, lo que nosotros estamos diciendo acá, es que si usted está en la recta real, la recta real...",Fomento de la participación,2.0661637783050537
+ y acá está el valor menos 2 entonces lo que usted está tomando en consideración ahí es todo del n desde aquí sin tomar al menos 2 todos los números que son mayores que n o sea nuestro conjunto A que usted tiene ahí lo puede escribir como el intervalo del menos 2 abierto al infinito,Fomento de la participación,2.1232388019561768
+ Esta sería la otra manera de escribir.,Fomento de la participación,1.6775178909301758
+Este sería el conjunto por extensión.,Fomento de la participación,1.6839344501495361
+" Pues recuerde que uno tiene esas dos maneras de representar el conjunto, comprensión-extensión, siempre recordando la importancia del conjunto que uno llama conjunto universo.",Fomento de la participacion,2.081427574157715
+¿Qué es el conjunto universo?,Contenido de la clase,1.6803791522979736
+¿Todo lo cual es el que abajo?,Fomento de la participación,1.6892554759979248
+ ¿Qué es el conjunto universo?,Contenido de la clase,1.6898136138916016
+¿Qué es nuestro universo relativo o conjunto de referencia?,Fomento de la participación,1.7153127193450928
+"Ya, un dominio.",Fomento de la participación,1.6892893314361572
+"Pues sí, podría hablar de un dominio si pensamos en una función.",Fomento de la participación,1.7197556495666504
+"Pero en general, ¿qué es el universo?",Contenido de la clase,1.7077274322509766
+¿Qué es el universo?,Contenido de la clase,1.7019691467285156
+ ¿Todo?,Fomento de la participación,1.6964077949523926
+¿Y el universo es siempre el mismo?,Contenido de la clase,1.7164018154144287
+Lo podemos cambiar.,Fomento de la participación,1.7087562084197998
+"El universo es el que me da el contexto del problema, ¿de acuerdo?",Fomento de la participación,1.7383885383605957
+En estadística le llaman espacio muestral.,Contenido de la clase,1.717421531677246
+ ¿De dónde yo hago el estudio?,Fomento de la participación,1.7160544395446777
+"O sea, mi universo, por ejemplo, mi universo es relativo, relativo porque yo lo puedo modificar, yo lo puedo cambiar, dependiendo de lo que yo quiera establecer.",Fomento de la participación,2.121293306350708
+"O sea, yo podría decir, mire, mi universo es toda la Universidad Valparaíso.",Fomento de la participación,1.7490649223327637
+"Y hacer un estudio en toda la universidad, o podría cambiar mi universo y mi universo va a ser la Facultad de Ingeniería.",Fomento de la participacion,2.107086181640625
+Y todos los estudios los hago dentro de la Facultad de Ingeniería solamente.,Contenido de la clase,1.7467083930969238
+ Y ustedes pasarían a ser un subconjunto de ese universo.,Fomento de la participacion,1.7354238033294678
+El universo en el fondo es lo que contiene a todos los elementos del conjunto.,Contenido de la clase,1.7433419227600098
+¿Por qué es importante el universo?,Contenido de la clase,1.717055320739746
+Porque el universo yo lo puedo modificar.,Fomento de la participacion,1.7360897064208984
+Pero acá me dice que el universo es lo real.,Contenido de la clase,1.7279467582702637
+¿De qué me sirve?,Fomento de la participación,1.7129907608032227
+"Porque si yo ese universo lo cambio, y en vez de lo real yo hubiese colocado los conjuntos los enteros, yo ya no puedo representar a ese conjunto como un intervalo.",Contenido de la clase,2.122037410736084
+ Porque los reales me da lo que usted en cálculo le llamó una continuidad al intervalo.,Fomento de la participación,1.74578857421875
+"O sea, están todos los números ahí.",Fomento de la participación,1.719524621963501
+"Todos los reales involucran a los enteros, a los racionales, a los irracionales.",Contenido de la clase,1.7422575950622559
+Entonces yo puedo pintar toda la recta real.,Fomento de la participacion,1.7198972702026367
+"Y claro, si usted trabaja con los enteros, en los enteros no están los racionales, o sea, no hay fracciones, no hay decimales, no están los irracionales.",Contenido de la clase,2.112888813018799
+" Y usted ya no puede pintar toda la recta numérica porque no está en todo, Jaime.",Fomento de la participación,1.7424952983856201
+Eso es lo que estamos diciendo.,Fomento de la participación,1.7180979251861572
+"Yo les decía que, les dije, ¿no?",Fomento de la participación,1.7274916172027588
+"Que el conjunto, yo creo que lo vamos a ir como retomando, repasando, en la medida que lo vamos citando, vamos a ir repasando cosas de lógica y conjunto.",Fomento de la participacion,2.114741563796997
+"Ya, pero vamos a lo que nos interesa.",Fomento de la participación,1.7119839191436768
+Yo quiero probar que es inductivo.,Contenido de la clase,1.7103004455566406
+¿Yo puedo asegurar que el 1 pertenece a ese conjunto?,Fomento de la participación,1.7277846336364746
+"Sí, es cierto.",Refuerzo positivo,1.5744118690490723
+Claro.,Fomento de la participación,1.6919760704040527
+" Entonces dice, ¿qué debo probar?",Fomento de la participación,1.7064976692199707
+Que está el 1.,Fomento de la participación,1.6930980682373047
+"Entonces, bueno, si estamos del menos 2, el 1 es un elemento que está por ahí entre medio.",Fomento de la participación,2.0685136318206787
+Entonces se cumple que 1 está ahí.,Fomento de la participación,1.7104523181915283
+"Entonces eso es... Eso es, vamos a verlo así, verdad.",Fomento de la participación,1.732534408569336
+Cumple la primera parte.,Refuerzo positivo,1.5704703330993652
+"Si yo tomo un elemento n arbitrario, cualquiera, dentro del a...",Fomento de la participacion,1.7239603996276855
+" Que pertenezca a A. Por ejemplo, el menos 2 no pertenece a A. Abierto el intervalo, por lo tanto el menos 2 no pertenece al conjunto.",Fomento de la participacion,2.0985734462738037
+Si yo tengo un elemento n en A.,Contenido de la clase,1.7074768543243408
+ ¿Yo puedo asegurar que el elemento n más 1 también vive en A?,Contenido de la clase,1.7313454151153564
+Sí.,Fomento de la participación,1.7144801616668701
+¿Por qué?,Fomento de la participación,1.6989595890045166
+"Si me pregunta a mí, yo creo que va a depender si es mayor, si n es mayor que A. Ya, pero ¿mayor que qué?",Fomento de la participación,2.0924718379974365
+"Los números que viven en A, ¿qué tienen que cumplir?",Fomento de la participación,1.7324976921081543
+"Contarle que n sea positivamente infinito, creo que no estaría, porque si fuera n menor a menos 2, o sea, digamos, por ejemplo, menor a 1.",Fomento de la participación,2.1087546348571777
+"Ya, pero ¿qué tienen que cumplir los elementos de A?",Fomento de la participación,1.731407880783081
+" No, no, no me está respondiendo lo que yo le estoy preguntando.",Otra interacción,1.597259283065796
+Le estoy preguntando qué cualidad característica tienen que cumplir los elementos que viven en el mar.,Fomento de la participación,1.7357029914855957
+"Eso que tienen que cumplir, ¿de acuerdo?",Fomento de la participación,1.7250633239746094
+"Entonces lo que yo tengo que verificar es que cualquier número que yo tome debe ser más grande que menos 2, ¿sí?",Fomento de la participación,2.085103750228882
+Con eso yo verifico,Contenido de la clase,1.712353229522705
+ Porque acá no los puedo probar todos.,Contenido de la clase,1.720304012298584
+"O sea, voy a tomar, por ejemplo, al 1.",Fomento de la participación,1.7217035293579102
+Ahí está el 1.,Fomento de la participación,1.7097346782684326
+"Si le sumo 1, me da 2.",Contenido de la clase,1.7119677066802979
+¿El 2 es mayor que menos 2?,Contenido de la clase,1.7098097801208496
+"Sí, ¿cierto?",Fomento de la participación,1.7052454948425293
+"Si tomo el menos 1, al menos 1 está en A, ¿cierto?",Fomento de la participación,1.7462847232818604
+Porque es mayor que menos 2.,Fomento de la participacion,1.7085816860198975
+"Si le sumo 1, ¿qué me da?",Fomento de la participación,1.7154252529144287
+ ¿Y el cero es mayor que menos dos?,Contenido de la clase,1.7159972190856934
+Sí.,Fomento de la participación,1.7099015712738037
+Pero hay puros de dos.,Fomento de la participacion,1.715376377105713
+Pero yo tengo que probar a todos.,Contenido de la clase,1.713322639465332
+"Entonces, imposible que yo los pueda probar todos.",Fomento de la participación,1.717789888381958
+"Entonces, yo tengo que trabajar con la condición.",Contenido de la clase,1.7211322784423828
+"O sea, si N está en A, si N pertenece a N en A, como un elemento de A. Entonces, ¿cuál es la característica de un tercer elemento?",Fomento de la participación,2.099304437637329
+ ¿Qué es mayor que?,Contenido de la clase,1.7117149829864502
+Menos 2.,Otra interacción,1.5780515670776367
+Si le sumamos 1.,Fomento de la participación,1.7133023738861084
+Si le sumamos 1.,Fomento de la participación,1.7129075527191162
+Respierta.,Fomento de la participación,1.7072763442993164
+No hable bien.,Otra interacción,1.574333906173706
+¿Qué va a hacer si le sumamos 1?,Fomento de la participación,1.7171642780303955
+"Al n. Si nosotros le sumamos 1, esto no es desigualdad, ¿cierto?",Fomento de la participación,1.7408363819122314
+"Si le sumamos 1 en ambos lados, entonces el n más 1...",Contenido de la clase,1.7318639755249023
+ Me quedaría mayor que menos 1.,Refuerzo positivo,1.5763239860534668
+"Y menos 1 en comparación con menos 2, ¿es más grande o es más pequeño?",Fomento de la participación,1.740067720413208
+Es más grande.,Contenido de la clase,1.699631690979004
+" Este es mayor que menos 1, pero a su vez, menos 1 es mayor que menos 2.","Otra interacción (la oración no se refiere a la enseñanza ni a la participación de los alumnos, sino que es una afirmación matemática)",4.064082145690918
+Entonces quiere decir eso entonces que n más 1 es mayor que menos 2.,Contenido de la clase,1.7329840660095215
+"Por lo tanto, n más 1, como es más grande, perdón, me equivoqué acá, ¿no?",Fomento de la participación,2.0710244178771973
+"Le puse n, que era n más 1.",Fomento de la participación,1.7080800533294678
+" Por lo tanto, n más 1 es mayor que menos 2, y como es mayor que menos 2, cumple con la condición de los elementos de A, yo puedo decir que n más 1 pertenece.",Contenido de la clase,2.1128196716308594
+Así que con eso yo pruebo que hay inductiva.,Contenido de la clase,1.7224805355072021
+Dígame.,Fomento de la participación,1.6959466934204102
+"¿Y si el conjunto fuera n mayor o igual que 0, pero menor a 1?",Fomento de la participación,1.736198902130127
+No.,Fomento de la participación,1.6966791152954102
+¿Cuál era la conclusión de la segunda?,Fomento de la participación,1.7200803756713867
+ Ninguna.,Otra interacción,1.5725579261779785
+" A ver, en estas dos condiciones se tienen que identificar ambas, ¿de acuerdo?",Fomento de la participación,1.743725299835205
+Una de estas que falle y ya el conjunto no es inductivo.,Contenido de la clase,1.7312211990356445
+"O sea, si no está el uno, no es inductivo, aunque se pulpa el otro, ¿de acuerdo?",Fomento de la participación,1.7412049770355225
+ O bien que falle el sucesor.,"Otra interacción (la oración contiene una expresión de desafío o crítica, no se encaja en las categorías de refuerzo positivo, expectativas positivas, fomento de la participación o contenido de la clase)",5.161085844039917
+"O sea, cualquiera de las dos que falle.",Fomento de la participación,1.7360284328460693
+"Tú me decías, por ejemplo, ¿qué pasa si yo coloco el n entre 0 y 1?",Fomento de la participación,1.7546727657318115
+Seguimos traiendo los reales.,Fomento de la participación,1.720820426940918
+Y ese sería el intervalo del 0 al 1.,Fomento de la participación,1.7258639335632324
+Pero no está el 1.,Fomento de la participación,1.7157044410705566
+"Entonces uno dice, ah, b no es inductivo porque el 1 no está.",Contenido de la clase,1.7421469688415527
+ no está el 1 y la condición del conjunto C inductivo dice que debe estar el 1 y además cada sucesor de cualquier número también tiene que estar y si perteneciera a 1 o sea fuera menor o igual que 1 y si fuera menor o igual que 1 o sea si C fuera por ejemplo el intervalo del 0 al 1,Fomento de la participacion,2.1919732093811035
+ ¿Y qué pasaría en ese caso?,Fomento de la participación,1.7157869338989258
+"Bueno, el 1 pertenece a C. Eso es verdadero.",Fomento de la participación,1.7425603866577148
+Veamos el término de sucesores.,Contenido de la clase,1.7166709899902344
+¿Qué tengo que demostrar?,Contenido de la clase,1.7146978378295898
+"Dice que si tengo un elemento en el conjunto, el que le sigue, o sea, el sucesor, también tiene que estar.",Fomento de la participacion,2.0977489948272705
+Y eso no se cumple.,"Otra interacción (la oración no es de refuerzo positivo, expectativas positivas o fomento de la participación, sino que es una observación negativa sobre lo que no se ha cumplido).",4.628076076507568
+ Pues tú tomas el 1.,Fomento de la participación,1.7129764556884766
+¿Quién es n más 1?,Fomento de la participación,1.707441806793213
+¿Quién es n más 1?,Fomento de la participación,1.7075917720794678
+2.,Fomento de la participación,1.6948926448822021
+"Y el 2 pertenece al conjunto C, entonces no verifica.",Fomento de la participación,1.7216615676879883
+ Entonces C no es inductivo.,Contenido de la clase,1.7067322731018066
+¿Si fuera menor a 2?,Fomento de la participación,1.706054449081421
+Tampoco.,Otra interacción,1.5682806968688965
+¿Menor a 2?,Otra interacción,1.5677945613861084
+"Tampoco, porque tomáis el 2,9 y le sumas 1, te da 3,9.",Contenido de la clase,1.7280194759368896
+Te sales del conjunto.,Fomento de la participacion,1.691178321838379
+El conjunto no puede estar limitado.,Fomento de la participación,1.693084478378296
+Entonces contarle que llega a 3 no estaría bien.,Fomento de la participación,1.7181634902954102
+" No, no puede estar limitado.",Fomento de la participacion,1.7064683437347412
+"Cualquier conjunto que esté limitado o acotado, no te va a servir.",Fomento de la participacion,1.7291109561920166
+"Entonces, por eso le decía que en la segunda realidad, contarle que sea infinitamente positivo.",Fomento de la participacion,1.7349739074707031
+Que contenga el 1 y que se vaya al infinito.,Contenido de la clase,1.72401762008667
+Esa es la gracia que tienen los conjuntos inductivos.,Fomento de la participacion,1.7099711894989014
+¿Ya?,Fomento de la participación,1.7100236415863037
+¿Cierto?,Refuerzo positivo,1.5728330612182617
+¿Cierto?,Refuerzo positivo,1.577362298965454
+ por ejemplo zeta e inductivo,Fomento de la participación,1.7112252712249756
+ El conjunto Z es inductivo.,Contenido de la clase,1.7098109722137451
+"Sí, ¿cierto?",Fomento de la participación,1.7093348503112793
+Ya.,Fomento de la participación,1.7107665538787842
+El conjunto es lo entero.,Fomento de la participación,1.7193658351898193
+Aquí ya no es la recta real.,Fomento de la participación,1.718294382095337
+"Aquí están los numeritos, son puntitos nomás.",Fomento de la participación,1.7269854545593262
+Aquí no.,Otra interacción,1.58158278465271
+" lo dibujamos en la recta, por ejemplo, menos 2, menos 1, 0, 1, 2, 3, 4, seguimos para ambos lados, la respuesta es que sí, porque el 1 es un entero, y si usted toma cualquier n en z, obviamente n más 1 sigue siendo un entero, ¿ya?,",Fomento de la participación,2.18990421295166
+ ¿Por qué?,Fomento de la participación,1.7125768661499023
+Porque el n es un entero y la suma de dos enteros da un entero.,Contenido de la clase,1.7374837398529053
+Así que sigue siendo un entero.,Fomento de la participación,1.7189722061157227
+¿Por qué estoy probando otros conjuntos?,Fomento de la participación,1.7277917861938477
+"Yo le decía, bueno, a los que llegaron tarde...",Fomento de la participación,1.7200474739074707
+" la unidad se llama números naturales pero acá el tema no es que decir ah los naturales son nuevos y los naturales son el 1, 2, 3, 4 listo, definimos los naturales y se acabó la unidad para qué seguimos, pasemos a otra no es la idea la idea justamente no es decir todo el mundo sabe que los naturales son los números para contar 1, 2, 3, 4 el tema es que queremos ver qué propiedades a partir de los naturales podemos construir qué cosas se pueden analizar",Fomento de la participacion,2.576685905456543
+ Y uno de ellos es el principio de inducción.,Contenido de la clase,1.713726282119751
+El demostrar fórmula.,Contenido de la clase,1.7119698524475098
+"Porque de repente usted le dice, ya deduzco la fórmula, pero ahora demuéstrala.",Fomento de la participación,2.0822086334228516
+"Porque no basta con una conjetura, digamos.",Fomento de la participación,1.7260749340057373
+Ahora trate de demostrar esa conjetura.,Contenido de la clase,1.7181158065795898
+"Usted voy a vaticinar algo, bueno, pero tiene que demostrarlo.",Fomento de la participacion,1.7328839302062988
+" Si usted va a hacer una investigación, también, ¿no es cierto?",Fomento de la participación,1.727524995803833
+Tiene que probar sus hipótesis.,Contenido de la clase,1.7082953453063965
+"Usted va a plantear hipótesis cuando haga una investigación, ¿no es cierto?",Expectativas positivas,1.6023602485656738
+"Se presenta su proyecto de título, haga una investigación, por ejemplo.",Fomento de la participación,1.7310967445373535
+Usted va a plantear hipótesis.,Fomento de la participación,1.7121241092681885
+"Yo quiero, esta es mi hipótesis.",Expectativas positivas,1.576653003692627
+"Bueno, usted tiene que verificar que se cumple.",Refuerzo positivo,1.5892186164855957
+" O decir, no, no se cumple lo que yo supuse, lo que yo supuse en realidad hicimos esto y no se cumplió.",Fomento de la participacion,2.092902183532715
+Eso es parte del relacionamiento científico.,Contenido de la clase,1.720538854598999
+"O sea, no basta con conjeturar, decir, no, no va a pasar esto.",Fomento de la participacion,1.7341604232788086
+"Bueno, pruébelo.",Fomento de la participación,1.7072129249572754
+Sobre todo con el tema de los puertos ejemplos.,Fomento de la participación,1.7140026092529297
+"Es como decir, mire, yo me paré en esta esquina y me puse a contar los pájaros que pasaban.",Contenido de la clase,2.079333782196045
+Y me di cuenta de que,Fomento de la participación,1.7008569240570068
+ Pasaron 500 pájaros y todos eran blancos.,Contenido de la clase,1.719097375869751
+"Entonces, aquí puros pájaros blancos.",Fomento de la participación,1.7202210426330566
+Es una conjetura.,Otra interacción,1.5769751071929932
+Y a lo mejor pasaron 10.000 pájaros blancos.,Otra interacción,1.60066556930542
+A lo mejor pasaron un millón de pájaros y todos eran blancos.,Otra interacción,1.5937411785125732
+Y de repente pasó uno negro.,"Otra interacción (La oración no se encaja en ninguna de las categorías proporcionadas, ya que no hay ningún elemento de refuerzo positivo, expectativas positivas, fomento de la participación o contenido de la clase en la oración.)",5.76413893699646
+Y se le cayó la teoría.,Otra interacción,1.5922017097473145
+" Por eso uno tiene que probar, o sea, no basta con hacer supuestos de situaciones, sino que uno tiene que esas supuestos probarlos de alguna manera o ver cómo uno justifica.",Fomento de la participacion,2.134056329727173
+"Entonces, hablaba de eso, o sea, los naturales más allá, que uno sabe que el 1, el 2, el 3 y el 4, lo que uno dice, mire, hay conjuntos inductivos, hay muchos conjuntos inductivos.",Fomento de la participacion,2.158278465270996
+" Pero si uno se va dando cuenta, todos estos conjuntos inductivos son mucho mayores.",Contenido de la clase,1.74794602394104
+"Por ejemplo, si uno maneja el conjunto del 1 cerrado al infinito, también una recta red, un intervalo.",Fomento de la participacion,2.1043050289154053
+"Es un intervalo, es un intervalo, a diferencia de acá que son puros puntos.",Fomento de la participacion,1.7488064765930176
+" Esto aquí, ustedes dicen, vamos a tomar todos los valores del 1 para el 2, pero acá están todos, están todos incluidos.",Fomento de la participación,2.1218838691711426
+"O sea, los reales, todos los reales, o sea, los racionales, los irracionales, los enteros están también, pero están todas las fracciones, el 1 medio, el 1 cuarto, todos los decimales periódicos, la raíz del 2, la raíz del 3, todos están metidos ahí.",Fomento de la participacion,2.178851366043091
+"En cambio aquí arriba, por ejemplo, si yo tomara del...",Fomento de la participación,1.7356765270233154
+" En esta recta que yo he dibujado, pero acá son puros puntos, no.",Fomento de la participación,1.7424423694610596
+"Aquí, por ejemplo, el 0,5 no existe.",Fomento de la participación,1.725820779800415
+Aquí existen solamente estos colores que yo estoy pintando acá.,Contenido de la clase,1.735219955444336
+Los otros no están.,Fomento de la participación,1.7046864032745361
+Entonces...,Fomento de la participación,1.703505039215088
+ y ese también es inductivo porque cuál es la condición del conjunto bueno si yo tomo un elemento en el intervalo uno infinito lo que yo estoy diciendo es que ese elemento debe ser mayor o igual que 1 entonces el 1 está en D,Contenido de la clase,2.125795602798462
+" 1 pertenece a D, y si usted toma un elemento en D, como decía recién, significa que es mayor que 1.","La categoría que más pertenece a la oración es ""contenido de la clase"". La oración no se refiere a ninguna forma de interacción positiva con los alumnos, ni a la animación a la participación, sino que se trata de una explicación sobre un tema específico de la clase.",6.983389139175415
+"Si le sumamos 1 en ambos lados, entonces el que sigue, el n más 1, va a tener que ser mayor o igual que 2.",Fomento de la participación,2.096371650695801
+ por obligación y como 2 es mayor o igual que 1 entonces uno concluye que con mayor razón el n más 1 es mayor o igual que 1 por lo tanto el n más 1 pertenece a d así que luego el d inductivo,Fomento de la participación,2.127629280090332
+ Entonces acá hay dos conceptos que son importantes.,Contenido de la clase,1.7138831615447998
+"Bueno, más allá de la teoría de conjunto, el que pertenezca al 1 y que cada sucesor de cualquier número del conjunto también esté dentro del conjunto.",Fomento de la participacion,2.1085519790649414
+Y eso le va a dar una secuencia a lo que queremos hacer.,Fomento de la participación,1.7268085479736328
+" Entonces yo les mencionaba recién, bueno, les preguntaba a todos qué significaba intersectar conjuntos.",Fomento de la participación,2.077684164047241
+Y me decían que la intersección era de aquellos elementos que estaban repetidos.,Fomento de la participación,1.7285468578338623
+"Entonces mi pregunta era ahora, si yo tomaba un subconjunto, un subconjunto significa un conjunto que está dentro de otro conjunto.",Fomento de la participacion,2.0938334465026855
+" Y si usted hace una intersección de un subconjunto, donde uno es el subconjunto, la intersección, o sea, lo que se repite, siempre es el conjunto más pequeño.",Fomento de la participación,2.1117238998413086
+El más pequeño.,Fomento de la participación,1.7109296321868896
+"Y después dice, mire, si yo le meto otro conjunto más chiquitito todavía, entonces la intersección de los tres es siempre el más pequeño.",Fomento de la participación,2.1018199920654297
+¿Sí?,Fomento de la participación,1.7052223682403564
+" Entonces, si usted compara, por ejemplo, a ver, aquí hay tres puntos nomás, pero por tomar los tres que tenemos, o sea, si yo miramos el menos dos infinito, si miramos los enteros, si miramos el intervalo del uno infinito y lo comparásemos con los naturales,",Fomento de la participacion,2.1664786338806152
+ ¿Quién es más grande?,Fomento de la participación,1.7132244110107422
+¿O quién es más chico?,Otra interacción,1.5832512378692627
+"Que es, comillas, ¿no es cierto?",Fomento de la participación,1.7179615497589111
+"Es el más pequeño, comillas porque son conjuntos infinitos, ¿ya?",Fomento de la participación,1.7377068996429443
+"Uno que nada más sea más chido porque tiene menos elementos, no sabemos eso porque no lo podemos contar, ¿de acuerdo?",Fomento de la participación,2.100886344909668
+" Entonces uno habla, comillas, del menor.",Fomento de la participación,1.7197339534759521
+"Entonces si dijera, mire, yo tengo el intervalo del menos 2 al infinito, tengo acá el conjunto Z, tengo acá el 1 infinito, y ahora voy a tomar los naturales.",Contenido de la clase,2.144732713699341
+"¿Quién, comillas, es el más pequeño de todos esos?",Fomento de la participación,1.739875316619873
+Los naturales.,Fomento de la participacion,1.7121014595031738
+¿De acuerdo?,Fomento de la participación,1.7152667045593262
+¿Y qué pasa si intersecto todos esos conjuntos?,Fomento de la participación,1.7256498336791992
+¿Quién va a quedar entonces?,Fomento de la participación,1.712571144104004
+ Los naturales.,Fomento de la participacion,1.7152230739593506
+¿De acuerdo?,Fomento de la participación,1.7118678092956543
+"Entonces, de todos los conjuntos inductivos que existen, los naturales es el más, comillas, el más chiquitito.",Fomento de la participacion,2.080970525741577
+"O sea, si usted intercepta a todos los conjuntos inductivos, le van a dar los naturales.",Fomento de la participacion,1.7396202087402344
+Y así se definen los naturales de una manera distinta.,Fomento de la participación,1.7184677124023438
+"No decir, ah, uno, dos, tres, cuatro, no.",Fomento de la participación,1.725292444229126
+ Los naturales se definen como la intersección de todos los conjuntos inductivos.,Contenido de la clase,1.7313306331634521
+"Aquí hay dos cosas que son importantes, dos propiedades en todo caso que uno las puede mencionar.",Fomento de la participación,1.7414460182189941
+Si ahí ves un inductivo...,Fomento de la participación,1.7063264846801758
+" Entonces, Aureum B y Ainter B también son inductivos.",Contenido de la clase,1.7269959449768066
+" Ya, también son hindú.",Fomento de la participacion,1.712005615234375
+" a ver, si definimos entonces",Fomento de la participación,1.7099096775054932
+ Si definimos el siguiente conjunto.,Contenido de la clase,1.709507942199707
+Lo llamamos conjunto I.,Fomento de la participación,1.7114276885986328
+ Aquí es formado por todos los A tales que A es inductivo.,Contenido de la clase,1.730834722518921
+" O sea, aquí adentro de este saco, ahí adentro de este conjunto, voy a meter a todos los conjuntos que sean inductivos.",Fomento de la participacion,2.099407196044922
+Todos los que sean inductivos.,Fomento de la participacion,1.7151927947998047
+"O sea, ahí adentro va a estar este intervalo, ahí adentro va a estar el Z, ahí adentro va a estar este intervalo de acá, y todos aquellos que verifiquen con la propiedad de ser inductivos.",Fomento de la participación,2.1294233798980713
+Todos.,Fomento de la participación,1.7105367183685303
+Incluyendo a los naturales.,Fomento de la participacion,1.71427583694458
+" Entonces, el conjunto de los números naturales",Contenido de la clase,1.7133593559265137
+ Se define como la intersección de todos los conjuntos inductivos.,Contenido de la clase,1.7260668277740479
+ de todos los conjuntos industriales.,Contenido de la clase,1.7123453617095947
+" Por ejemplo, si intersecta el menos 2 infinito que está ahí con el Z, con el 1 infinito y con cualquier conjunto, se empieza a tomar todos los elementos que van a estar en común.",Fomento de la participacion,2.1185202598571777
+Todos ellos son los naturales.,Fomento de la participacion,1.7070143222808838
+ como se nota esto ya sabemos que los conjuntos N que son los naturales se define como la intersección de todos los conjuntos A tales que A pertenece al conjunto de los inductivos,Contenido de la clase,2.1079351902008057
+ La intersección de todos los A que son inductivos.,Fomento de la participacion,1.712526798248291
+Eso estamos diciendo ahí.,Fomento de la participación,1.7092607021331787
+Esa es la escritura matemática.,Contenido de la clase,1.7108206748962402
+"Lo de arriba, lo que está escrito en símbolo abajo es lo que estamos definiendo arriba.",Fomento de la participación,2.077368974685669
+N entonces es la intersección de todos los A que son inductivos.,Fomento de la participacion,1.7167553901672363
+Así se escribe.,Fomento de la participación,1.698556661605835
+ Esta es otra forma de definir los naturales.,Contenido de la clase,1.7121336460113525
+"O sea, más allá de que uno sepa que los elementos son el 1, el 2, el 3, el 4, el 5, el 6, el 7.",Fomento de la participación,2.096189498901367
+"Pero la idea de la inducción, de la inductividad, nace entonces a través de lo que hemos definido acá.",Contenido de la clase,2.071453332901001
+"Por lo tanto, entonces, los naturales, como decía recién...",Fomento de la participación,1.7208006381988525
+" Es el, y puedo decir comillas, menor de los conjuntos inductivos.",Fomento de la participacion,1.7339839935302734
+Es el más pequeño de todos.,Refuerzo positivo,1.578317403793335
+" Es el menor de los conjuntos inductivos, el más pequeño de los conjuntos.",Contenido de la clase,1.7363049983978271
+"De todos los inductivos nos trae el menor, porque insisto, menor entre comillas, porque...",Fomento de la participacion,1.747819185256958
+" No podemos contar, el conjunto es infinito, imposible saber cuántos elementos tiene, pero uno intuitivamente puede decir si es más chico porque tiene menos elementos, aunque sean infinitos.",Fomento de la participacion,2.1231117248535156
+" Entonces, una cantidad de propiedades que uno puede verificar.",Contenido de la clase,1.728050708770752
+"Entonces, a partir de los conjuntos inductivos, nace este principio que uno llama el principio de inducción.",Contenido de la clase,2.0892205238342285
+Y la gracia que tiene este principio de inducción es justamente probar una cierta propiedad para todos los valores naturales.,Contenido de la clase,2.0803582668304443
+" Y lo que uno usa, usa justamente este concepto de tener este, comillas, primer elemento que verifica la condición y que después todos los sucesores de él también la verifican.",Fomento de la participacion,2.113858938217163
+"Es una manera de generar, pero yo decía, bueno, ¿cómo pruebo, por ejemplo, algo sin mi conjunto de infinitos?",Fomento de la participacion,2.100158452987671
+"O sea, si usted se acuerda, cuando habíamos problemas de cuantificador, el para todo, o el existe, pero particularmente cuando es el para todo,",Fomento de la participación,2.0947349071502686
+ Cuando dice que hay que probar que todos los elementos cumplen con una cierta característica.,Contenido de la clase,1.7378273010253906
+"Y si el conjunto es infinito, usted no tiene cómo probarlo uno por uno.",Contenido de la clase,1.738400936126709
+"O sea, si el conjunto tiene tres elementos, usted agarra una tablita y prueba la propiedad.",Fomento de la participación,2.0748085975646973
+"Si usted dice, por ejemplo, en los reales, mire, yo quiero probar que x cuadrado más uno es mayor que cero.",Fomento de la participación,2.081512212753296
+ a lo mejor tratar de argumentar de alguna manera posible que permita probar para todo X en R por ejemplo se cumple eso entonces tengo que buscar una manera de argumentar donde yo involucre a todos los reales porque son infinitos,Fomento de la participacion,2.1224842071533203
+" Ah, pero el profe diría que si usted toma el 1 y le eleva al cuadrado y le suma y le da 2, es positivo.",Fomento de la participación,2.1008076667785645
+"Ya, pero el 1.",Fomento de la participación,1.7073922157287598
+"No, es que yo tomé el 3 y lo elevé al cuadrado y después le sumé 1 y me dio 10.",Contenido de la clase,2.0889785289764404
+"Ya, ok, el 1 y el 3.",Fomento de la participación,1.7146902084350586
+ Le quedan infinitos más que probar todavía.,Fomento de la participación,1.726738691329956
+"Ah, aquí yo tomé el menos 2, ya, tiene 3.",Fomento de la participación,1.7281310558319092
+"Aquí tomé el menos 1 medio, medio, ya, medio rayado, medio, ya tiene 5, pero son infinitos.",Fomento de la participación,2.080521821975708
+No puede irlos probando uno por uno porque jamás va a terminar de hacerlo.,Otra interacción,1.5980052947998047
+Entonces usted tiene que buscar una estrategia que le permita demostrarlos para todos sin tener que estar probando los uno por uno.,Fomento de la participación,2.0940897464752197
+"Esa es la idea, digamos, cuando uno hace una demostración.",Fomento de la participación,1.7318825721740723
+" Entonces, el concepto de la inducción, ¿qué dice?",Contenido de la clase,1.7266020774841309
+"Mire, yo verifico que se cumple el primer elemento de los naturales, yo verifico que cumple el uno.",Fomento de la participación,2.0875208377838135
+Verifico que cumple el uno.,Fomento de la participación,1.7183616161346436
+" Entonces el 1 cumple, listo.",Fomento de la participación,1.7232146263122559
+Ya tengo listo el 1.,Refuerzo positivo,1.5911154747009277
+Y después hago una prueba de la siguiente forma.,Contenido de la clase,1.7283594608306885
+"Asumo que yo agarro un N cualquiera, o sea, asumo que un N cualquiera que yo tome verifica la propiedad.",Contenido de la clase,2.100879192352295
+La asumimos que la verifica.,Refuerzo positivo,1.5864274501800537
+Cualquiera.,Fomento de la participación,1.715749979019165
+Y lo que usted tiene que probar es que el sucesor de él también la cumple.,Fomento de la participación,1.7400126457214355
+" O sea, si este R la verifica, yo pruebo que el que sigue la cumple.",Fomento de la participación,1.7448985576629639
+"Y si usted verifica eso, que todos los sucesores cumplen, entonces, ¿qué significa?",Fomento de la participación,1.7405030727386475
+"Como usted ya probó el 1, el sucesor del 1 tiene que cumplir, porque usted ya probó que todos los sucesores cumplen.",Fomento de la participación,2.0993988513946533
+"Pero ya que verificó el 1, entonces, ¿cuál es el sucesor del 1?",Fomento de la participación,1.7437984943389893
+El 2.,"La oración ""El 2"" no es una frase completa y no contiene ninguna de las expresiones que se mencionaron en las categorías. Por lo tanto, no se puede asignar una categoría específica a esta oración.",5.166064262390137
+ cumple por qué porque éste ya provoca el sucesor cumple y si cumple el 2 cumple el sucesor el 3 y si cumple el 3 cumple el sucesor el 4 y si cumple el 4 cumple el sucesor el 5 y ya está en todo y ahí usted los prueba todos los naturales los naturales no los enteros no los reales los naturales en eso consiste el principio de inducción,Otra interacción (no pertenece a las categorías proporcionadas),3.486398220062256
+" Eso es lo que uno trata de hacer cuando hace inducción, es eso.",Fomento de la participacion,1.7314155101776123
+ Gracias.,Refuerzo positivo,1.571152925491333
+ entonces la inducción matemática es un proceso un procedimiento que permite demostrar,Contenido de la clase,1.73441743850708
+ que permite demostrar proposiciones de la siguiente forma ¿quiere una proposición?,Fomento de la participación,1.7326867580413818
+¿quiere una proposición?,Fomento de la participación,1.7103111743927002
+ ¿Qué es lo que era una preposición?,Contenido de la clase,1.7161753177642822
+¿Ah?,Fomento de la participación,1.7072677612304688
+¿Qué era una preposición?,Contenido de la clase,1.7083451747894287
+"¿Qué era una preposición, Cristian?",Fomento de la participación,1.7107155323028564
+"¿Qué era una preposición, Cristian?",Fomento de la participación,1.7124528884887695
+ ¿Quiere una proposición?,Fomento de la participación,1.7062780857086182
+¿Quiere una proposición?,Fomento de la participación,1.7057106494903564
+Es lo primero que le enseñaron cuando hizo fundamento de matemática.,Contenido de la clase,1.729795217514038
+ ¿Qué es una proposición?,Contenido de la clase,1.7165279388427734
+"Una propuesta, nada que ver.",Otra interacción,1.574294090270996
+No es una propuesta.,Otra interacción,1.5684072971343994
+ ¿Qué es una proposición?,Contenido de la clase,1.7081639766693115
+"Si digo hola, ¿es una proposición?",Fomento de la participación,1.7128784656524658
+¿Por qué?,Fomento de la participación,1.6960206031799316
+¿Por qué no?,Fomento de la participación,1.7031896114349365
+¿Por qué no?,Fomento de la participación,1.7031850814819336
+ Pero ¿por qué no?,Fomento de la participación,1.7054822444915771
+¿Por qué no?,Fomento de la participación,1.7027580738067627
+"Yo dije, hola.",Fomento de la participacion,1.710744857788086
+¿Por qué no una proposición?,Fomento de la participación,1.712392807006836
+Si yo digo...,Fomento de la participación,1.7106242179870605
+ ¿Vicente está durmiendo?,Otra interacción,1.5792419910430908
+¿Es buena proposición o no?,Fomento de la participación,1.7154607772827148
+¿Por qué?,Fomento de la participación,1.7118370532989502
+"Ah, bueno, ¿qué es una proposición entonces?",Fomento de la participación,1.7165141105651855
+"No, no, no, sácame los propuestas y la hipótesis.",Fomento de la participacion,1.740511417388916
+¿Qué es una proposición?,Contenido de la clase,1.715508222579956
+ Algo que puede ser falso o verdadero.,Contenido de la clase,1.7173833847045898
+Exactamente.,Refuerzo positivo,1.5812909603118896
+"Una oración, una frase o sentencia en la cual usted puede establecer un único valor de verdad entre dos opciones, verdadero o falso.",Contenido de la clase,2.099679470062256
+"O sea, un booleano.",Fomento de la participación,1.7149715423583984
+"Ah, bueno, pues, bueno informático, el álgebra de la bola es importante, ¿no?",Fomento de la participación,1.7366549968719482
+"Ya, pues, ustedes van a hacer después matemáticas discretas más adelante.",Contenido de la clase,1.7360436916351318
+ Ya.,Fomento de la participación,1.7006638050079346
+Álgera de Bull.,Fomento de la participación,1.7166972160339355
+Bullia.,Fomento de la participación,1.7120885848999023
+Falso verdadero.,Fomento de la participación,1.7144591808319092
+"Ah, álgera de Bull.",Fomento de la participación,1.7145483493804932
+"Pero falso verdadero, los 1 y 0, por ejemplo, los códigos 1 y 0.",Fomento de la participacion,2.073244094848633
+"También, encendido, apagado.",Fomento de la participacion,1.7065000534057617
+Acuérdense que vimos circuitos lógicos también en álgeras.,Contenido de la clase,1.7311985492706299
+" Entonces, cuando yo hago una proposición, ¿qué puede ser?",Fomento de la participación,1.7196433544158936
+¿Verdadero o puede ser falso?,Otra interacción,1.5801355838775635
+No tengo otra alternativa.,Otra interacción,1.5781049728393555
+"Pero aquí le agregamos entonces un cuantificador, que es el cuantificado universal, que es el para todo.",Fomento de la participación,2.0695831775665283
+Y si yo quiero demostrar que esto es cierto...,Contenido de la clase,1.7197234630584717
+" Lo que tengo que verificar entonces es que esta expresión, que se dice llamada la función funcional P, que depende de la variable n, debe cumplirse para todos los naturales.",Contenido de la clase,2.107027053833008
+Todos.,Fomento de la participación,1.70013427734375
+"O sea, para el 1, para el 2, para el 3, para el 4, para el 5, para el 6, para el 7, para el 8, para el 9, para el 10.",Fomento de la participación,2.1222121715545654
+Me cansé.,Otra interacción,1.5732676982879639
+Para todos los que siguen.,Fomento de la participación,1.706068515777588
+¿Qué es?,Fomento de la participación,1.709158182144165
+ despertó acá tu bien me parece ya ahora que despertó me va a preguntar yo entonces no entendía por qué explicarle y eso fue hace como 10 años atrás,Fomento de la participación,2.1080970764160156
+ Puede ser como cinco pizarras.,Fomento de la participación,1.7175114154815674
+"Pero es obvio que el 2 es mayor que 1, ¿no?",Refuerzo positivo,1.6004869937896729
+"El 2 es mayor que 1, ¿no?",Contenido de la clase,1.7056636810302734
+El 2 es mayor que 1.,Contenido de la clase,1.719489574432373
+Eso fue lo que puse.,Fomento de la participación,1.7075610160827637
+Se llama propiedad transitiva.,Contenido de la clase,1.719017744064331
+ Entonces hay que probarlo para todos los naturales.,Fomento de la participacion,1.712677001953125
+"Ahora, ¿cómo se hace?",Fomento de la participación,1.7163734436035156
+¿Cuál es el razonamiento para probar?,Contenido de la clase,1.7168753147125244
+¿Cómo se hace?,Fomento de la participación,1.7146923542022705
+ Entonces uno va justamente a hacer este mismo razonamiento de los conjuntos inductivos.,Fomento de la participacion,1.7322075366973877
+¿Qué vamos a hacer primero?,Fomento de la participación,1.71445631980896
+Lo que yo decía.,Fomento de la participación,1.7099909782409668
+¿Qué vamos a hacer?,Fomento de la participación,1.7157647609710693
+ lo que usted quiere demostrar es esta función proposicional que tiene acá esto va a ser una función proposicional que significa alguna propiedad en particular y yo quiero probar que se verifica para todos los números naturales todos,Contenido de la clase,2.124518871307373
+" Vale decir que si yo reemplazo el n por 1, se verifica.",Fomento de la participacion,1.7365200519561768
+"Si reemplazo el n por 2, se verifica.",Fomento de la participación,1.7231206893920898
+"Si reemplazo el n por 3, se verifica.",Fomento de la participación,1.7230136394500732
+"Si reemplazo el n por 4, se verifica.",Fomento de la participación,1.73685884475708
+"Si reemplazo el n por 5, se verifica.",Fomento de la participación,1.7265973091125488
+"Si reemplazo el n por 40, se verifica.",Fomento de la participacion,1.7317512035369873
+"Si reemplazo el n por 100, se verifica.",Fomento de la participación,1.7286627292633057
+Pero debo probarlos para todos.,Contenido de la clase,1.713867425918579
+Y eso es imposible.,"Otra interacción (la oración no es de refuerzo positivo, expectativas positivas o fomento de la participación, y tampoco se refiere específicamente al contenido de la clase, sino que es una interacción que no promueve un ambiente positivo).",5.906199216842651
+No puedo estar evaluando uno por uno porque los naturales son un conjunto que es infinito.,Fomento de la participación,1.7461516857147217
+ Por eso uno tiene que buscar una estrategia de prueba.,Fomento de la participacion,1.7320268154144287
+"O sea, una forma que me permita hacer la prueba con todos, sin evaluarlos todos.",Fomento de la participación,1.7371678352355957
+Sin evaluarlos.,Fomento de la participacion,1.7092275619506836
+Y ese es el principio de introducción.,Fomento de la participación,1.7133896350860596
+Entonces...,Fomento de la participación,1.7005527019500732
+ entonces lo primero que usted va a hacer es lo siguiente se verifica entonces que la función proporcional y ahí le llamamos Pn es entonces válida o verdadera,Fomento de la participación,2.09854793548584
+" para n igual 1 si, se dio reemplazo en 1",Fomento de la participacion,1.718491554260254
+" Lo que estamos diciendo entonces es decir que si la función puede funcionar pero usted la reemplaza en igual 1, a usted le da algo que es cierto.",Fomento de la participacion,2.100076198577881
+"Entonces usted, recordando los naturales, y ahora vamos a lo básico, estos son los naturales,",Fomento de la participación,2.0709335803985596
+ el infinito para allá sigue mucho entonces tiene esa propiedad y dice ya la verifique para el 1 y se me cumplió entonces este elemento de aquí está listo como dicen ustedes está verificado,Fomento de la participación,2.115896463394165
+ ¿Está listo?,Fomento de la participación,1.702362060546875
+"Yo podría probar el 2, podría hacerlo uno por uno, pero no es la idea.",Fomento de la participación,1.7337968349456787
+No es la idea que usted lo haga uno por uno.,Fomento de la participación,1.7223618030548096
+"Ese es el primer paso, que se cumple para el primer.",Fomento de la participación,1.729069471359253
+"Y el segundo paso es verificar, y ahí usted hace un supuesto.",Fomento de la participacion,1.7368123531341553
+"Suponiendo que se cumple para un n cualquiera, yo quiero probar que el que siga ese también cumple.",Fomento de la participación,2.0771167278289795
+Pero ahí usted hace un supuesto.,Fomento de la participacion,1.7152361869812012
+ se supone como verdadero se supone que P es verdadero,Expectativas positivas,1.600975513458252
+ Y se debe demostrar para todos los sucesores B.,Fomento de la participación,1.7264752388000488
+" La mejor manera de hacerlo es hacerlo no así, tal cual.",Fomento de la participacion,1.7261500358581543
+"En el fondo estamos diciendo, mire, para todo n en n...",Fomento de la participación,1.7299680709838867
+" p de n implica el p valor en n más 1 el fondo sería tomarlo de esa manera eso no se ve muy bonito pero esa es la manera de asimilar esta es la hipótesis, la tesis, una implicancia bueno, asumo que este es variable verdadero y debo demostrar para el que sigue entonces uno lo que hace es lo siguiente ¿ya?",Fomento de la participacion,2.5121753215789795
+ uno no hace esto sino que lo hace de la siguiente manera de una forma más tradicional de hacerlo entonces uno dice bueno se asume válido la función proporcional p de n para un n igual a k,Fomento de la participacion,2.118100166320801
+ Acá aparece un natural.,Refuerzo positivo,1.580406665802002
+Y después entonces se demuestra.,Fomento de la participación,1.7090611457824707
+"Y se demuestra, se asume valio, se asume una hipótesis.",Expectativas positivas,1.606130838394165
+Esto se llama hipótesis inductiva.,Contenido de la clase,1.7176408767700195
+ y se demuestra para un n igual k más 1 ese va a ser el procedimiento lo que más se hace digamos yo asumo que cualquier natural k en z k en n entonces,Fomento de la participacion,2.09855055809021
+ Yo supongo que para cualquier caso se verifica.,Expectativas positivas,1.5823538303375244
+" Entonces, bueno, la lógica de esto es eso, es la siguiente, o sea, yo asumo que, si es que asumo, como hipótesis, que se cumple para cualquier numerito, yo demuestro que se cumple para el que sigue.",Fomento de la participacion,2.1375417709350586
+"Si eso es cierto, entonces lo que yo estoy diciendo es que todos los sucesores de cualquier natural cumplen.",Contenido de la clase,2.069408655166626
+" Entonces, como cumple cualquier sucesor, y usted ya verificó el 1, entonces digo, mire, si n igual k se verifica, entonces verifico para el que sigue.",Fomento de la participación,2.110363006591797
+¿De acuerdo?,Fomento de la participación,1.704829216003418
+Eso es lo que estamos diciendo.,Fomento de la participación,1.71462082862854
+ Pero usted ya verificó el 1.,Contenido de la clase,1.7146458625793457
+"Entonces, si eso es cierto, entonces si K vale 1, entonces te prueba para el 2.",Fomento de la participación,1.7353131771087646
+Y esto como un siglo.,Fomento de la participacion,1.7145414352416992
+"Se cumple el 2, entonces el 2 se cumple el 2, entonces se cumple el 3.",Fomento de la participación,1.74222993850708
+¿Por qué?,Fomento de la participación,1.7080111503601074
+"Porque si cumple un número, cumple todos los sucesores de ese número.",Contenido de la clase,1.7319822311401367
+" Como usted ya estaba listo, porque usted ya lo había verificado, entonces yo metí el 1, y dice la realidad, se cumple para el 2.",Fomento de la participación,2.0944340229034424
+"Como se cumple para el 2, se cumple para el 3.",Fomento de la participación,1.7245957851409912
+"Como se cumple para el 3, se cumple para el 4.",Fomento de la participación,1.7263846397399902
+"Como se cumple para el 4, se cumple para el 5, para el 5, para el 6, y así.",Expectativas positivas,1.9429230690002441
+Y usted va a estar probando todo.,Fomento de la participación,1.7155895233154297
+¿Qué distingue esto de los métodos de demostración normales que se han enseñado antes?,Fomento de la participación,2.073559522628784
+"Por ejemplo, el método directo.",Fomento de la participación,1.710430383682251
+"Porque el método directo es tomar una expresión, desarrollarla y llegar a otra.",Fomento de la participacion,1.7381956577301025
+ es un método directo por ejemplo para una fórmula pero en la cual esa forma de probar es cuando tú toma esa expresión y la desarrolla el método de indirecto contra recibe con lo mismo pero tomar las negaciones de los alimentos,Fomento de la participación,2.136319637298584
+ Acá lo que estamos dando a probar es que se verifica en todo un conjunto los naturales.,Contenido de la clase,1.7358498573303223
+No es una propiedad así como el cuadrado del binomio.,Contenido de la clase,1.725114107131958
+ y uno quiere lo que aprovecha es demostrar algunas conjeturas que son importantes porque las van a usar más de alguna botella y no solo en este curso sino que después en cálculo integral y serie por ejemplo en serie van a volver a tomar esto mismo y en algún momento va a haber ciertas fórmulas que usted va a tener que utilizar porque tiene que manejarla pero de donde salen las fórmulas como se demuestran por ejemplo,Fomento de la participacion,2.5524041652679443
+ Gracias.,Refuerzo positivo,1.5737638473510742
+ Los más usuales son las sumas.,Contenido de la clase,1.7145442962646484
+"Perdón, aquí borré el 1 ahí.",Fomento de la participación,1.7224907875061035
+ Esta es la fórmula más conocida en los naturales.,Contenido de la clase,1.7174038887023926
+ estos son resultados que van a usar mucho esto se conoce como la suma de los primeros naturales,Contenido de la clase,1.7376437187194824
+ Esto es la suma de los primeros N naturales.,Contenido de la clase,1.724224328994751
+"Entonces estamos demostrando aquí, estamos pidiendo probar, que para calcular la suma de los N primeros naturales, yo lo puedo hacer con esa fórmula que está acá al lado.",Contenido de la clase,2.1288204193115234
+" La suma de los N primeros naturales, entonces se puede determinar con la fórmula que está ahí al aire.",Contenido de la clase,2.079728126525879
+ se llama la suma de los primeros n naturales la idea es que si yo quiero usted podría sumar lo que nosotros estamos diciendo es que esta fórmula me permite calcular la suma en vez de estar sumando uno por uno yo puedo trabajar la forma por ejemplo si yo quiero sumar del 1 al 6,Fomento de la participación,2.172595739364624
+" Claro, es una suma chiquitita, pero sumamos que suma hasta el 2 millones.",Fomento de la participación,1.7327661514282227
+"Pero, por ejemplo, para ponerlo en un número pequeño, si sumamos lo dice los 6 millones de cargos, usted no podría sumar a mano, dice 1 más 2, 3, 3 más 3, 6, 6 más 4, 10, 10 más 5, 15, y eso da 21.",Fomento de la participacion,2.183838367462158
+" sumado a mano pero si uso la fórmula del lado la fórmula que está al otro lado esta, dice para n igual 6 porque ese fue el último n el n es el último número que estoy sumando yo digo esto es 6",Fomento de la participación,2.1309823989868164
+ por 6 más 1 sobre 2 entonces si yo en la fórmula reemplazo el último número entonces me queda 6 por 7 dividido en 2 y eso da 21 entonces en vez de estar 1 más 2 más 3 más 4 asomándolo 1 por 1,Fomento de la participación,2.1473946571350098

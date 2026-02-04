@@ -1,0 +1,26 @@
+\subsection{Pruebas \textbf{gpt-oss-20b}}
+\label{ssc:pruebas-experimentacion-gpt}
+La siguiente serie de experimentos se realizaron para el modelo \textbf{gpt-oss-20b}, por medio de \textbf{ollama}.
+\subsubsection{Preparación del entorno}
+Por medio de \textbf{curl}~\cite{curl}, se descargó \textbf{ollama}, y se procedió a instalarlo. Además, se realizaron rutinas de limpieza de memoria (VRAM) antes de la carga del modelo, con el fin de optimizar el uso de recursos.
+Posteriormente, corremos \textbf{ollama} por medio de un subproceso, lo cual nos permitirá ejecutar los demás comandos de \textbf{ollama} en paralelo.
+\subsubsection{Carga del modelo}
+Por medio de \textbf{ollama}, descargamos y cargamos el modelo \textbf{gpt-oss-20b}.Posteriormente, se aplicó la plantilla de chat provista por el modelo, permitiendo estructurar las instrucciones (\textit{system}) y la oración a analizar (\textit{user}).
+\subsubsection{Ejecución del modelo}
+Nos conectamos a la API expuesta por \textbf{ollama} por medio del cliente entregado por \textbf{OpenAI}, y probamos el modelo.
+\subsubsection{Extracción de resultados}
+Cada ejecución del modelo produjo una salida compuesta por dos elementos principales:
+\begin{itemize}
+    \item \textbf{Chain-of-Thought (CoT):} representa el razonamiento intermedio del LLM.
+    \item \textbf{Respuesta final:} corresponde a la categoría asignada a la oración analizada.
+\end{itemize}
+Tal respuesta se puede acceder por medio del objeto generado por \textbf{OpenAI}, la cual posee los atributos \texttt{reasoning} y \texttt{content}.
+\subsubsection{Ejecución sobre el dataset}
+Se utilizó un dataset previamente etiquetado en formato \texttt{CSV}, compuesto por pares de oraciones y sus categorías correspondientes. El proceso de experimentación consistió en:
+\begin{enumerate}
+    \item Correr el modelo oración por oración.
+    \item Extraer el \textbf{Chain-of-Thought} y la categoría asignada.
+    \item Medir el tiempo de ejecución por cada inferencia.
+    \item Guardar los resultados en un nuevo archivo \texttt{CSV} con las columnas: \texttt{text}, \texttt{cot}, \texttt{respuesta} y \texttt{tiempo}.
+\end{enumerate}
+

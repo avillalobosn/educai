@@ -1,0 +1,78 @@
+\input{paquetes.tex}
+\input{portada.tex}
+%\begin{document}
+\beforepreface
+\input{abstract.tex}
+\newpage
+\input{agradecimientos.tex}
+\afterpreface
+
+\tableofcontents
+\newpage
+
+%%=============================================================================
+%% List of Figures
+
+%\renewcommand{\listfigurename}{List of Figures}
+\listoffigures
+\newpage
+
+%%=============================================================================
+%% List of Tables
+
+\renewcommand{\listtablename}{Índice de tablas} 
+\renewcommand{\tablename}{Tabla} 
+
+\listoftables
+\newpage
+
+\pagenumbering{arabic}
+
+%Aquí deben incluir el fuente de cada capítulo, sin su encabezado:
+
+\chapter{Introducción}
+\label{ch:Intro}
+\input{introduccion/introduccion.tex}
+
+\chapter{Marco Conceptual y Estado del Arte}
+\label{ch:MC}
+\input{conceptualEstadoArte/capitulo2.tex}
+
+\chapter{Definición del Problema}
+\label{ch:Problema}
+\input{defProblema/capitulo3.tex}
+
+\chapter{Diseño de la solución}
+\label{ch:Diseno}
+\input{disenioSolucion/disenioSolucion.tex}
+
+\chapter{Experimentación}
+\label{ch:Exp}
+\input{experimentos/capitulo5.tex}
+
+\chapter{Implementación}
+\label{ch:Impl}    
+\input{implementacion/capitulo6.tex}
+
+\chapter{Resultados}
+\label{ch:Resultados}
+\input{resultados/capitulo7.tex}
+
+\chapter{Conclusiones}
+\label{ch:Concl}
+\input{conclusion/capitulo8.tex}
+
+\chapter{Apéndice}
+\input{prompt.tex}
+\newpage
+%\input{promp_mejorado.tex}
+\include{kaggle.tex}
+\newpage
+\include{resultados.tex}
+\newpage
+\include{cot.tex}
+
+\bibliographystyle{IEEEtran}
+\bibliography{referencias}
+
+\end{document} 

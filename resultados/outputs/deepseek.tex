@@ -1,0 +1,83 @@
+% mostrar los resultados conseguidos!
+\subsection*{Resultados \textbf{DeepSeek-R1-0528-Qwen3-8B}}
+
+\subsubsection*{Métricas de tiempo}
+Se midió el tiempo de ejecución necesario para que el modelo generara el razonamiento (\textit{CoT}) y la respuesta.  
+La Figura \ref{fig:tiempo_distribucion} muestra la distribución de estos tiempos y permite identificar la tendencia central y la dispersión. Por otro lado, la Figura \ref{fig:boxplot} presenta un \textit{boxplot} que ayuda a visualizar la presencia de posibles valores atípicos en los tiempos de respuesta.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/metricas_tiempo.png}
+        \caption{Distribución de tiempos de respuesta del modelo}
+        \label{fig:tiempo_distribucion}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/boxplot_tiempo.png}
+        \caption{Boxplot de tiempos de respuesta del modelo}
+        \label{fig:boxplot}
+    \end{subfigure}
+    \caption{Análisis de tiempos de respuesta del modelo no afinado}
+    \label{fig:tiempo}
+\end{figure}
+
+\subsubsection*{Lenguajes presentes en los CoT}
+Al inspeccionar los razonamientos generados (\textit{CoT}), se detectó el uso de distintos idiomas, principalmente inglés y español.  
+La Figura \ref{fig:lenguajes} presenta la proporción de ocurrencias por idioma.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/lenguajes_cot.png}
+    \caption{Distribución de lenguajes en los razonamientos generados (CoT)}
+    \label{fig:lenguajes}
+\end{figure}
+
+\subsubsection*{Heatmap de métricas}
+Se construyó un \textit{heatmap} de la matriz de confusión para analizar el desempeño del modelo en cada categoría.  
+La Figura \ref{fig:heatmap} muestra la intensidad de aciertos y errores, mientras que la Tabla \ref{tab:metricas} resume métricas como precisión, exhaustividad (\textit{recall}) y F1-score.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/heatmap_confusion.png}
+    \caption{Heatmap de la matriz de confusión}
+    \label{fig:heatmap}
+\end{figure}
+Durante la limpieza de datos y posterior a la normalización de datos (ver ~\ref{sc:analisis-de-resultados}), se identificaron y excluyeron \textbf{7 instancias} cuyas etiquetas no pertenecían a las categorías válidas, con el fin de garantizar la consistencia del análisis. 
+
+\begin{table}[H]
+\centering
+\caption{Métricas por categoría}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Categoría} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} & \textbf{Support} \\ \hline
+Contenido de la clase     & 0.8625 & 0.6699 & 0.7541 & 412 \\
+Expectativas positivas     & 0.0000 & 0.0000 & 0.0000 & 3 \\
+Fomento de la participación & 0.3611 & 0.4483 & 0.4000 & 58 \\
+Otra interacción           & 0.1569 & 0.3404 & 0.2148 & 47 \\
+Refuerzo positivo          & 0.1562 & 0.3846 & 0.2222 & 13 \\ \hline
+\textbf{Accuracy}         & \multicolumn{4}{c}{0.6060 (533)} \\
+\textbf{Macro avg}        & 0.3073 & 0.3686 & 0.3182 & 533 \\
+\textbf{Weighted avg}     & 0.7236 & 0.6060 & 0.6508 & 533 \\ \hline
+\end{tabular}
+\label{tab:metricas}
+\end{table}
+
+
+\subsubsection*{Distribución de etiquetas}
+Finalmente, se comparó la distribución de etiquetas entre el dataset manual y el generado por el modelo, lo cual se puede apreciar en la Figura \ref{fig:distribucion}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/distribucion_etiquetas.png}
+    \caption{Distribución de etiquetas: manual vs. modelo}
+    \label{fig:distribucion}
+\end{figure}
+
+\subsubsection*{Análisis preliminar}
+El modelo tiende a, en un 9\% de los casos, a confundir \texttt{contenido de la clase} con \texttt{fomento de la participación }, y en un 18\% de los casos, con \texttt{otra interacción}.
+En la misma índole, el modelo tiende a confundir \texttt{fomento de la participación} con \texttt{contenido de la clase} un 45\% de los casos.
+Finalmente, el modelo tiende a confundir \texttt{otra interacción} con \texttt{contenido de la clase} un 36\% de los casos.
+

@@ -1,0 +1,506 @@
+Unnamed: 0,start,end,text,etiqueta
+0,0.211,2.133, yo puedo usar esa fórmula.,contenido de la clase
+1,4.135,19.03,"Por supuesto, claro, que si uno ve una suma pequeñita no tiene tanto drama, pero si uno le pidiera sumar, bueno, si yo quiero calcular más, así que mire, yo quiero sumar el 1, el 2, el 3, el 4, el 5, el 6, ah, pero ¿sabe qué?",contenido de la clase
+2,19.05,20.972,Yo quiero sumar los 100 primeros naturales.,contenido de la clase
+3,22.353,48.503," si alguien tiene tiempo después se puede entretener con la calculadora haciendo 1 más 2 más 3 hasta que llegue hasta el 100 entonces yo quiero sumar los números de 1 hasta el 100 para que no esté sumándolo uno por uno que es lo que estamos diciendo entonces que con esa fórmula que está ahí entonces en esta fórmula yo reemplazo tomo la n igual a 100 y lo reemplazo en esta fórmula entonces digo, mire, eso va a dar 100",contenido de la clase
+4,50.043,60.788, por 100 más 1 dividido en 2 bueno uno simplifica y el 2 con el 100 aquí queda 50 y finalmente nos queda 50 por 101 y eso le da 5050,contenido de la clase
+5,70.812,75.654," Entonces, lo que estamos diciendo es, mire, con esa fórmula yo puedo sumar los números del 1 hasta el que yo quiera.",contenido de la clase
+6,75.734,79.336,"Del 1 al 100, del 1 al 500, del 1 al 10.000, del 1 al 50.000.",contenido de la clase
+7,79.556,82.497,"En vez de estar sumando el 1 por 1, yo lo meto en la fórmula, listo.",contenido de la clase
+8,82.657,83.938,"Y me da esa suma, la tengo.",contenido de la clase
+9,84.478,86.199,"Bueno, pero yo quiero probar que sí está la suma.",contenido de la clase
+10,90.082,106.958, cuando uno no tiene inducción tiene que recurrir a otro tipo de herramientas que es un poco más complicado que acá no es tan difícil se puede hacer de otra forma pero ya con las otras sumas no es tan fácil hacer las demostraciones,contenido de la clase
+11,108.238,109.999, Queremos entonces ver que es válida.,contenido de la clase
+12,110.339,111.619,¿Cuál es la función proposicional?,contenido de la clase
+13,111.659,112.799,Es justamente esta igualdad.,contenido de la clase
+14,113.039,116.66,Esta igualdad que tenemos nosotros al lado derecho es nuestra función proposicional.,contenido de la clase
+15,117.38,128.862,Esta es nuestra función proposicional P igualado a n. P de n.,contenido de la clase
+16,135.084,138.646, Entonces quiero probar que toda esa igualdad se cumple para la luz natural.,contenido de la clase
+17,138.686,140.087,Esa es nuestra función proposicional.,contenido de la clase
+18,141.868,147.852,Entonces queremos demostrar esta proposición de que para todo lo natural se debe verificar la función proposicional.,contenido de la clase
+19,147.892,149.753,Nuestra función proposicional es esa igualdad.,contenido de la clase
+20,150.753,152.534,Entonces vamos a tener que hacer este procedimiento.,contenido de la clase
+21,154.976,158.718," Recuerde, en el lado izquierdo usted está sumando uno por uno.",contenido de la clase
+22,158.738,163.681,En el lado derecho usted está evaluando el n como una fórmula.,contenido de la clase
+23,164.341,166.903,¿De acuerdo?,contenido de la clase
+24,166.943,168.724,Porque eso a veces cuesta que entiendan.,contenido de la clase
+25,169.625,170.185,Lo voy a escribir ahí.,contenido de la clase
+26,170.765,171.426,Lo voy a hacer en rojo.,contenido de la clase
+27,171.506,172.826,La función proporcional es la siguiente.,contenido de la clase
+28,172.886,176.409,"Entonces, 1 más 2 más 3 más 4 más 5.",contenido de la clase
+29,176.469,177.889,Hasta un n.,contenido de la clase
+30,177.909,179.811,¿De acuerdo?,contenido de la clase
+31,183.933,187.054, En el lado izquierdo tiene que escribir la suma uno por uno.,contenido de la clase
+32,187.134,188.795,En el lado derecho es la fórmula.,contenido de la clase
+33,192.116,193.137,¿Por qué estoy diciendo eso?,contenido de la clase
+34,193.317,195.058,"Porque lo siguiente, vuelvo a repetir.",contenido de la clase
+35,198.099,200.34,"Si usted quiere verificar, por ejemplo, para n igual 5...",contenido de la clase
+36,203.261,206.423," Quiere verificar para n igual 5, usted diría, entonces ya, ¿qué tenemos que hacer?",contenido de la clase
+37,207.003,207.643,p de 5.,contenido de la clase
+38,207.823,208.864,¿Y qué significa p de 5?,contenido de la clase
+39,210.264,213.026,En el lado izquierdo significa sumar del 1 al 5.,contenido de la clase
+40,215.767,216.087,Así.,contenido de la clase
+41,217.908,221.509,En el lado derecho significa reemplazar el n por 5.,contenido de la clase
+42,225.451,226.351,"Eso significa, por ejemplo, p de 5.",contenido de la clase
+43,226.451,226.591,Así.,contenido de la clase
+44,228.052,231.094," Entonces acá me queda 1 más 2, 1 más 2, 3, más 3, 6, 10, 15, ¿no?",contenido de la clase
+45,231.114,231.094,15.,contenido de la clase
+46,231.134,232.415,Y aquí me queda 5 por 6 sobre 2.,contenido de la clase
+47,232.616,233.156,"Ah, mire.",contenido de la clase
+48,233.296,233.917,"Bueno, me da 15, ¿no?",contenido de la clase
+49,233.937,234.637,"5 por 6, 3, 3, 2, 2, 15.",contenido de la clase
+50,245.886,247.847," ¿Qué significa, por ejemplo, P de 4?",contenido de la clase
+51,249.128,252.11,O P de 7.,contenido de la clase
+52,253.311,254.272,¿Qué significa P de 7?,contenido de la clase
+53,254.592,257.454,Significa que usted va a tener que evaluar en 7.,contenido de la clase
+54,258.655,259.796,¿Pero P de 7 qué significa?,contenido de la clase
+55,259.956,262.858,Al lado izquierdo significa escribir la suma del 1 al 7.,contenido de la clase
+56,267.562,285.793," al lado izquierdo significa escribir hasta que llegue al 7 y en el lado derecho significa reemplazar por 7 tiene que probar que esas dos cosas son equivalentes los resultados son iguales 1 más 2, 3 más 3, 6 más 4, 10 más 5, 15 más 6, 21 más 7 da 28 aquí me queda 7 por 8 dividido en 2",contenido de la clase
+57,294.138,297.699," Ya, simplifica el 2 por el 8, queda 4 por 7.",contenido de la clase
+58,297.759,300.7,Y efectivamente usted llega a 28 y el otro lado también.,contenido de la clase
+59,300.72,303.16,Entonces eso se va cumpliendo.,contenido de la clase
+60,306.241,307.561,Pero tiene que hacer esa distinción.,contenido de la clase
+61,307.581,315.523,"O sea, en el lado izquierdo, cuando usted dice n igual 100, en el lado izquierdo se tiene que escribir la suma.",contenido de la clase
+62,315.543,317.203,"1 más 2 más 3 más 4, hasta que llegue al 100.",contenido de la clase
+63,317.964,321.104,Y en el lado derecho significa reemplazar el n por 100.,contenido de la clase
+64,322.225,323.065,Que son cosas distintas.,contenido de la clase
+65,326.307,327.828, ¿Qué significa entonces P de 1?,contenido de la clase
+66,328.228,330.21,"Dice, tenemos que probar que se cumple para el 1.",contenido de la clase
+67,335.574,338.897,"Porque ahí no estamos en reducción, ahí estoy mostrando cómo funciona.",contenido de la clase
+68,339.197,340.718,Pero ahora vamos a lo que nos pide.,contenido de la clase
+69,341.539,345.262,Se verifica y dice que primero esta función es válida para n igual 1.,contenido de la clase
+70,347.464,351.066,Y ahora tiene que demostrarlo después para el sucesor.,contenido de la clase
+71,353.548,354.108, Se verifica BD1.,contenido de la clase
+72,377.579,377.959, ¿Por qué?,contenido de la clase
+73,382.382,384.103,"Porque, ¿qué sería p evaluado en 1?",fomento de la participacion
+74,386.205,388.726,"En el lado izquierdo, ¿cuántos números va a tener que sumar?",fomento de la participacion
+75,389.967,388.726,1.,
+76,390.307,390.868,¿Qué número?,fomento de la participacion
+77,391.768,392.349,El 1 nomás.,contenido de la clase
+78,393.209,395.471,"Ya, 1 nomás.",contenido de la clase
+79,395.531,397.052,"Y en el otro lado, ¿qué tiene que hacer?",contenido de la clase
+80,397.072,400.054,"1 por n más 1, que sería 1 más 1.",contenido de la clase
+81,400.514,401.155,1 por 1 más 1...,contenido de la clase
+82,403.997,409.581," Tiene que probar que... Aquí hay un... Uno nomás, pues si pone PD2, uno más dos.",contenido de la clase
+83,409.601,410.942,"PD3, uno más dos más tres.",contenido de la clase
+84,411.583,413.584,Ya.,contenido de la clase
+85,413.644,414.645,Y queda... Bueno.,contenido de la clase
+86,416.647,417.628,Bien.,contenido de la clase
+87,417.648,418.108,Verdadero.,contenido de la clase
+88,418.348,419.069,Se cumple para el uno.,contenido de la clase
+89,420.83,424.533,Ahora tiene que asumir que se cumple para un número K arbitrario.,contenido de la clase
+90,425.614,426.234,¿Un número cuánto?,
+91,427.215,429.096,Un número K arbitrario.,
+92,433.898,447.641, Supongamos válido entonces... Supongamos válido que... La función proporcional de n...,contenido de la clase
+93,459.769,480.045, se verifica para n igual k k en n árbitra ¿qué significa eso?,contenido de la clase
+94,483.468,484.649, ¿Qué quiere decir eso entonces?,contenido de la clase
+95,484.709,487.371,El lado izquierdo es sumar.,contenido de la clase
+96,487.391,507.789,"Entonces lo que estamos diciendo aquí es que 1 más 2 más 3 más 4 hasta ese número acá, que no tengo idea cuál es, que es cualquier cosa, es lo mismo que en el otro lado reemplazar el n por k, que sería k",contenido de la clase
+97,509.93,528.065," por k más 1 dividido por k. Entonces, recuerden, aquí la suma se evalúa, se evalúa en el 5.",contenido de la clase
+98,528.605,534.69,"Ah, bueno, sí, pero se supone que está ahí.",refuerzo positivo
+99,534.71,535.051,¿Lo ponemos?,otra interaccion
+100,535.091,535.631,¿Lo ponemos?,otra interaccion
+101,538.073,543.416, ¿Para qué le voy a contraer ese?,
+102,543.456,547.958,"De hecho, podemos colocar el K-2 también.",refuerzo positivo
+103,547.998,552.78,"Tenemos que llegar hasta el número K, eso no importa.",contenido de la clase
+104,552.86,554.841,Y aquí es K por K más 1 sobre 2.,contenido de la clase
+105,554.961,555.982,Aquí reemplazamos.,contenido de la clase
+106,556.522,564.566,"Entonces se escribe la sumita, se detalla la suma completa, en el lado derecho se reemplaza ese numerito final.",contenido de la clase
+107,565.887,568.81, Y eso que está ahí es lo que usted llama hipótesis inductiva.,contenido de la clase
+108,575.838,577.659,Una hipótesis es algo que usted puede usar.,contenido de la clase
+109,581.003,587.61," Bueno, es que realmente yo lo abrigo como H y no.",
+110,587.69,591.433,Esto es lo que usted asume como verdadero.,contenido de la clase
+111,591.473,592.895,"Entonces, eso se cumple.",contenido de la clase
+112,593.475,594.136,Eso se cumple.,contenido de la clase
+113,594.817,595.397,Eso se cumple.,
+114,601.383,603.185," Ya, pero ahora, ¿qué queremos demostrar?",contenido de la clase
+115,603.505,606.568,"Asumimos que eso es válido, ¿y qué se debe demostrar?",contenido de la clase
+116,612.213,619.359,Se debe demostrar entonces que PDN cumple con el K más 1.,contenido de la clase
+117,625.804,628.085, ¿Cómo preparar el sucesor?,contenido de la clase
+118,630.447,640.692,¿Qué quiere decir eso?,fomento de la participacion
+119,641.893,645.095,Que si sumamos entonces 1 más 2 más 3 más 4 más 5 más 6,contenido de la clase
+120,651.158,657.6," k-2, k-1, para conseguir la misma expresión, más k. Pero ahora le agregamos 1 más.",contenido de la clase
+121,658.88,660.24,Y sumamos hasta k más 1.,contenido de la clase
+122,662.481,669.602,"Entonces se cumple la fórmula del otro lado, pero reemplazando el n por k más 1.",contenido de la clase
+123,670.783,671.443,Este viene.,contenido de la clase
+124,672.703,672.943,Ahí.,contenido de la clase
+125,673.863,677.324,"El n está ahí, se reemplaza por k más 1.",contenido de la clase
+126,677.424,679.685,Entonces nos quedaría k más 1.,contenido de la clase
+127,683.067,689.41, por K más 1 más 1 dividido en 2.,contenido de la clase
+128,689.47,695.374,"O de esta manera, K más 1 por K más 2 sobre 2.",contenido de la clase
+129,697.375,701.138,Eso que está ahí no es cierto todavía.,contenido de la clase
+130,701.158,702.779,Usted tiene que probar que es cierto.,contenido de la clase
+131,703.499,708.621, Y eso es lo que tenemos que probar.,contenido de la clase
+132,708.961,714.523,"Asumiendo, insisto, asumiendo que lo que está en rojo sí se cumple.",contenido de la clase
+133,715.023,715.743,Porque esa es la gracia.,contenido de la clase
+134,715.943,716.963,Asumo que es válida.,contenido de la clase
+135,719.004,722.665,Pero debo demostrar para acá más.,contenido de la clase
+136,722.705,723.826,Por eso pongo el signo de interrogación.,contenido de la clase
+137,723.886,729.748,"Y acá entonces, y ahora vamos a obligar, Angelo, el método directo.",refuerzo positivo
+138,732.109,736.531," Porque hemos demostrado una igualdad, entonces vamos a tener que llegar de un lado a la igualdad, al otro lado.",contenido de la clase
+139,737.352,738.693,¿De acuerdo?,contenido de la clase
+140,738.713,745.317,Y aquí se hace una demostración que se llama demostración directa de la lógica.,contenido de la clase
+141,745.357,746.057,¿Cuál es la gracia?,contenido de la clase
+142,746.097,747.138,Que yo ya tengo una hipótesis.,contenido de la clase
+143,747.218,750.139,Yo tengo un resultado que yo ya sé que es cierto.,contenido de la clase
+144,751.94,755.021," Esto es cierto, esto es válido, esto es verdadero.",contenido de la clase
+145,756.982,759.603,"Asumo que es verdadero, entonces esto quiere decir que yo lo puedo usar.",contenido de la clase
+146,759.623,767.565,"O sea, si a mí me aparece la suma del 1 hasta el k, yo estoy autorizado para reemplazarlo por esta fórmula.",contenido de la clase
+147,768.306,769.166,Eso es lo que me está diciendo.,contenido de la clase
+148,770.346,771.507,Eso usted lo puede usar.,contenido de la clase
+149,781.11,795.623, Entonces tenemos que probar que la suma del lado izquierdo equivale a esa fórmula.,contenido de la clase
+150,795.643,798.806,Tenemos que llegar de un lado al otro.,contenido de la clase
+151,800.668,807.017," Hicimos una demostración directa, por eso es lo que preguntaba Angelo hace un rato.",contenido de la clase
+152,807.057,808.059,Partimos del lado izquierdo.,contenido de la clase
+153,815.009,818.171, Voy a agarrar algunos pasos acá para no escribir tanto.,contenido de la clase
+154,819.872,821.373,Partimos del lado izquierdo.,contenido de la clase
+155,821.433,822.914,"O sea, parto escribiendo la suma.",contenido de la clase
+156,823.234,824.735,Hasta este número acá más uno.,contenido de la clase
+157,826.115,829.537,"Y tenemos que probar que si yo desarrollo esa expresión, le voy a llegar a esa.",contenido de la clase
+158,829.557,831.318,"Pues eso es positivo, entonces lo voy a hacer.",contenido de la clase
+159,833.159,834.46,Tengo que probar que son iguales.,contenido de la clase
+160,834.94,838.723,"Si lo verifico, entonces es válido mi supuesto.",contenido de la clase
+161,839.964,841.405, Todos los sucesores cumplen.,contenido de la clase
+162,841.605,847.27,"Y como yo ya probé para el 1, y cumplen todos los sucesores, entonces cumple el sucesor de 1 que es el 2.",contenido de la clase
+163,848.051,850.433,"Y como cumple el 2, cumple el sucesor que es el 3.",contenido de la clase
+164,850.873,853.315,"Y como cumple el 3, cumple el sucesor que es el 4.",contenido de la clase
+165,853.655,859.02,Y así yo a través de los sucesores voy probando con todos los números y no tengo que hacerlos uno por uno.,contenido de la clase
+166,860.021,885.802," entonces el lado izquierdo debe llegar al lado derecho y escribo hasta el lado izquierdo pero yo ya sé, yo ya tengo una hipótesis yo sé que si sumo del número 1 hasta el número K me da esa fórmula y eso usted lo puede reemplazar entonces acá usted usa la hipótesis inductiva la suma de 1 hasta el K aquí usted usa la hipótesis la hipótesis de inductiva",contenido de la clase
+167,887.624,904.06, usted sabe entonces por hipótesis que la suma del 1 al k es esta fórmula que está acá entonces reemplaza esa suma del 1 hasta el k la reemplaza con esta fórmula,contenido de la clase
+168,907.003,912.466," Y lo que uno puede usar, lo que uno mantiene, más Camajón.",
+169,913.647,918.69,Más el Camajón.,
+170,918.731,922.893,Tenemos la hipótesis inductiva entonces y le sumamos el que sigue.,contenido de la clase
+171,922.933,924.975,¿De acuerdo?,contenido de la clase
+172,924.995,928.417,"Pero esa es la hipótesis inductiva, que usted la pueda reemplazar para que usted la pueda usar.",contenido de la clase
+173,931.199,938.505," Una vez entonces usted reemplaza la hipótesis, bueno, ahora vamos a hacer la operación de... ¿Puede sumar fracciones?",contenido de la clase
+174,938.545,939.626,Aquí hay varias alternativas.,contenido de la clase
+175,941.347,944.129,"Bueno, pero lo vamos a hacer con suma de fracciones.",contenido de la clase
+176,944.329,947.432,"Vamos a sumar, vamos a sacar el mínimo común, acá que es 2.",contenido de la clase
+177,950.573,968.958, 2 para llegar a 1 multiplicado por 1 nos queda el k por k más 1 y 1 para llegar a 1 multiplicado por 2 y aquí queda 2 por k más 1 ¿qué tienen en común esas dos expresiones?,contenido de la clase
+178,968.998,974.44,se puede factorizar más fácil se factoriza ahí saque factor común,contenido de la clase
+179,976.76,1001.448, y eso es usted factoriza por camas 1 usted factoriza por camas 1 factorizó entonces nos queda acá usted me dice más que justamente lo que usted quería llegar a eso usted quería entonces usted dice que es verdadero el camas 1 se verifica para camas,contenido de la clase
+180,1002.868,1023.538," Entonces, para cualquier natural K, todo sucesor de K verifica.",contenido de la clase
+181,1025.239,1030.946," Y como usted, insisto, ya probó para el 1, se verifica su sucesor, que es el 2.",contenido de la clase
+182,1032.247,1033.509,"Listo, verifica el 2 ahora.",contenido de la clase
+183,1033.649,1035.391,"Ah, pero verifica su sucesor, que es el 3.",contenido de la clase
+184,1036.152,1043.421,Entonces ahí se va dando esa cadena consecutiva de números y así usted tiene la forma de demostrar generalmente algo para todos los naturales.,contenido de la clase
+185,1046.544,1050.687, Por lo tanto entonces la proposición efectivamente es verdad.,contenido de la clase
+186,1059.754,1066.019,Para todo n en n dice que tal que 1 más 2 más 3 más n es n por n más 1 partido por 2.,contenido de la clase
+187,1067.94,1068.121, ¿Ya?,contenido de la clase
+188,1069.561,1070.762,Es entonces verdad.,contenido de la clase
+189,1074.724,1081.808,Ya llevo una nueva fórmula.,
+190,1082.028,1086.511,La suma de los n primeros naturales se puede calcular con esa formulita n por n más un medio.,contenido de la clase
+191,1093.334,1094.975, Esa es la manera de demostrar sumas.,contenido de la clase
+192,1099.197,1100.998,Pero puede demostrar cosas que no sean sumas.,contenido de la clase
+193,1101.078,1101.718,Por ejemplo...,contenido de la clase
+194,1108.481,1108.701, Gracias.,
+195,1131.577,1138.503, Probar que la expresión 4 elevado a n menos 1 siempre genera múltiples de 3.,contenido de la clase
+196,1151.433,1166.867," El problema es que para todos los naturales, el 4 elevado a n menos 1 siempre me da un múltiplo de 3, no importando cuál sea el n que usted coloque adentro de la fórmula.",contenido de la clase
+197,1169.289,1169.489, ¿Ya?,contenido de la clase
+198,1169.83,1170.37,¿Despertamos?,otra interaccion
+199,1170.75,1171.01,Bien.,
+200,1172.031,1172.591,Tienen que dormir.,otra interaccion
+201,1172.631,1174.352,"En la noche ustedes no están durmiendo, ¿ah?",otra interaccion
+202,1179.634,1179.774,¿Ah?,otra interaccion
+203,1180.515,1182.315,No importa.,otra interaccion
+204,1183.976,1185.297,"Mira ese otro, viene todo chacón.",otra interaccion
+205,1185.357,1187.998,Este se levantó con la almohada.,otra interaccion
+206,1188.018,1188.058,¿Ve?,otra interaccion
+207,1192.921,1206.479, ya o si tienen que dormir pues no pueden llegar a dormir a clase yo en mi Instagram subí un meme de los que duermen en clase y ahí puse a todos los que duermen en clase en mi clase de álgebra por ejemplo el Nico,otra interaccion
+208,1208.12,1212.544," Vicente, también llega con sueño.",otra interaccion
+209,1212.784,1228.497,"Un chorrito de agua helada de la mañana para que desperte, metes a la ducha con agua helada, un balde, una olla con agua helada encima, en el patio de la casa, o en el balcó, en el departamento, con pelota y se tira el agua así, el agua, y ahí despierta el tiro.",otra interaccion
+210,1230.899,1231.659,Eso dicen algunos.,otra interaccion
+211,1233.441,1234.261, Pero hay que ser valiente.,otra interaccion
+212,1239.864,1240.544,Cibro fría.,
+213,1244.306,1245.027,Hay que ser real.,otra interaccion
+214,1258.896,1260.518, Los peruanos llegan todos con sueño.,otra interaccion
+215,1263.421,1265.263,"¿Quiénes de aquí trabajan, además de estudiar?",otra interaccion
+216,1265.684,1266.324,¿Alguno trabaja?,otra interaccion
+217,1269.007,1274.954,"Pero ahora no estoy trabajando, estoy hablando de ahora, ahora, ahora, en este momento del semestre.",otra interaccion
+218,1275.915,1280.581," No estoy hablando durante el año, estoy hablando... ¿Cómo supo dejar a Camagón ahí?",otra interaccion
+219,1281.102,1281.783,¿Dónde?,otra interaccion
+220,1281.863,1283.284,¿Cómo supo dejar a Camagón afuera?,otra interaccion
+221,1283.324,1284.966,¿Facturicé por Camagón?,otra interaccion
+222,1285.006,1285.587,¿Facturicó uno?,otra interaccion
+223,1286.108,1286.709,"No, no, ahí.",otra interaccion
+224,1287.029,1289.672,¿Cómo supo que hasta ahí era la inscripción de arriba?,otra interaccion
+225,1292.476,1293.036,Por la hipótesis.,otra interaccion
+226,1295.999,1296.379, ¿Hasta acá?,contenido de la clase
+227,1318.655,1331.027, ya esta es mi función proposicional esta es la función proposicional que está ahí esta es la función proposicional entonces a ver,contenido de la clase
+228,1334.81,1338.311," Verifiquemos primero así como a mano, con algunos números.",contenido de la clase
+229,1346.293,1351.014,"Por ejemplo, si tomamos el n igual 1, si n vale 1, escribiríamos 4 elevado a 1 menos 1.",contenido de la clase
+230,1356.797,1357.497, Y eso me da 3.,contenido de la clase
+231,1359.759,1360.66,¿Y 3 es múltiplo de 3?,contenido de la clase
+232,1361.02,1361.18,Sí.,contenido de la clase
+233,1362.261,1363.182,"Es verdadero, ¿cierto?",contenido de la clase
+234,1363.482,1367.166,"Acuérdense que lo que nosotros estamos tratando de probar es esto, ¿no?",contenido de la clase
+235,1367.186,1369.347,Que es un múltiplo de 3.,contenido de la clase
+236,1369.668,1371.85,Así que le da verdadero.,contenido de la clase
+237,1371.93,1375.012,"Eso es para ir probando algunos términos, ¿de acuerdo?",contenido de la clase
+238,1375.072,1376.153,"Dar 100 vale 2, ¿cierto?",contenido de la clase
+239,1377.615,1379.057, Sería 4 al cuadrado menos 1.,contenido de la clase
+240,1379.097,1380.018,4 al cuadrado da 16.,contenido de la clase
+241,1380.238,1380.458,"Menos 1, 15.",contenido de la clase
+242,1380.559,1384.384,¿Es múltiplo de 3?,contenido de la clase
+243,1384.784,1384.824,Sí.,contenido de la clase
+244,1384.944,1385.365,Si n fuera 3.,contenido de la clase
+245,1395.037,1396.078, 4 al cubo menos 1.,contenido de la clase
+246,1396.118,1396.078,64.,contenido de la clase
+247,1396.358,1396.758,Menos 1.,contenido de la clase
+248,1396.798,1396.758,63.,contenido de la clase
+249,1396.818,1399.42,¿Y eso es múltiplo de 3?,contenido de la clase
+250,1399.64,1399.8,También.,contenido de la clase
+251,1399.82,1400.321,100 vale 4.,contenido de la clase
+252,1400.361,1403.843,"Por ejemplo, 4 elevado a 4 menos 1.",contenido de la clase
+253,1403.883,1403.843,255.,contenido de la clase
+254,1404.704,1405.524,¿Y es múltiplo de 3?,contenido de la clase
+255,1405.624,1405.705,Sí.,contenido de la clase
+256,1422.917,1424.678, ¿Cuánto es un número divisible por 3?,contenido de la clase
+257,1429.682,1431.003,Sin hacer la división por 3.,contenido de la clase
+258,1431.823,1432.904,Sin hacer la división por 3.,expectativas positivas
+259,1432.984,1434.906,¿Cómo yo sé que es un número divisible por 3?,fomento de la participacion
+260,1435.006,1436.027,Sin hacer la división por 3.,contenido de la clase
+261,1441.491,1442.672,¿Cómo se sabe que es un número divisible por 3?,contenido de la clase
+262,1442.712,1443.452,Porque aquí queda 255.,contenido de la clase
+263,1443.492,1444.053,¿Por qué?,fomento de la participacion
+264,1447.335,1457.518," Ya, que me sale más rápido el problema de dividir por 3, de acuerdo, pero mi pregunta es, ¿cómo yo sé que un número de n cifras es divisible por 3?",fomento de la participacion
+265,1458.398,1459.639,¿Qué viene hasta el 4?,
+266,1461.199,1462.499,"No, pero ¿cómo yo sé que el número es divisible por 3?",contenido de la clase
+267,1462.539,1464.86,¿Por qué viene hasta el 4?,contenido de la clase
+268,1464.9,1466.281,¿Por el múltiplo?,fomento de la participacion
+269,1469.302,1476.569," Por ejemplo, 183.324 es divisible por 3.",fomento de la participacion
+270,1486.757,1489.919, ¿111.111 es divisible por 3?,fomento de la participacion
+271,1489.959,1490.88,¿111.111 es divisible por 3?,fomento de la participacion
+272,1490.94,1496.464,¿111.111 es divisible por 3?,fomento de la participacion
+273,1528.467,1528.527, ¿711.027.133?,fomento de la participacion
+274,1528.487,1528.527,Sí.,
+275,1528.547,1528.667,Hágalo.,expectativas positivas
+276,1528.687,1528.727,No.,
+277,1528.747,1529.388,¿Un número es divisible?,contenido de la clase
+278,1529.428,1529.568,No.,
+279,1529.588,1529.888,"Ah, a ver.",
+280,1552.368,1554.089," Ah, sí me equivoqué.",otra interaccion
+281,1554.109,1557.91,"Me equivoqué, era 120, perdón, 132.",otra interaccion
+282,1557.99,1558.13,"Ahí, 132.",otra interaccion
+283,1558.17,1559.271,Ahora sí. 132.,otra interaccion
+284,1573.036,1574.538, Ya hice.,otra interaccion
+285,1574.598,1580.523,Un número es divisible por 3 si la suma de sus dígitos es divisible por 3.,contenido de la clase
+286,1580.603,1581.864,Esa es la regla de divisibilidad por 3.,contenido de la clase
+287,1581.944,1587.028,"Si usted suma los dígitos y le da un número divisible, es divisible por 3.",contenido de la clase
+288,1587.548,1588.77,"Aquí, 1, 2, 3, 4, 5, 6.",contenido de la clase
+289,1590.191,1590.831,Múltiplo de 3.,contenido de la clase
+290,1591.232,1592.032,La suma de los dígitos.,contenido de la clase
+291,1592.052,1592.693,9 más 6...,contenido de la clase
+292,1596.076,1602.162," 15 más 6, 21, divisible por 3.",contenido de la clase
+293,1602.622,1607.967,"7, 8, 9, 11, 18, 20, 24, divisible por 3.",contenido de la clase
+294,1608.728,1612.692,"Si la suma de los dígitos es múltiplo de 3, es el número divisible por 3.",contenido de la clase
+295,1613.312,1614.634,"Y tal, lo mismo se espalda y se espalda.",contenido de la clase
+296,1616.355,1622.357," Entonces aquí, 2, 55, 5, 10, 12, divisible por 3, porque 12 es múltiplo de 3.",contenido de la clase
+297,1622.397,1625.078,"6 más 3, 9, divisible por 3.",contenido de la clase
+298,1625.118,1628.058,"5 más 1, 6, múltiplo de 3, divisible por 3.",contenido de la clase
+299,1628.098,1628.999,"3, bueno, 3 es 1.",contenido de la clase
+300,1629.879,1634.86,"Entonces, para quien no está haciendo la división por 3, digamos, me refiero, usted podría sumar.",contenido de la clase
+301,1635.661,1637.281,"Si n fuera 5, probemos hasta el 5.",contenido de la clase
+302,1638.101,1639.722,Ahí vamos a hacer la demostración general.,contenido de la clase
+303,1640.242,1641.242,Sería 4 elevado a 5 menos 1.,contenido de la clase
+304,1644.964,1646.366, ¿Y cuánto es 4 elevado a 5 menos 1?,contenido de la clase
+305,1646.466,1648.028,"Es para eso, efectivamente.",contenido de la clase
+306,1648.088,1651.291,Por lo menos hay que tantear el terreno para ver si está bien lo que vamos a demostrar.,contenido de la clase
+307,1653.254,1654.515,¿Mil?,
+308,1654.555,1655.376,Mil veintitrés.,
+309,1657.098,1658.32,Mil veintitrés.,
+310,1658.34,1658.32,"3, 5, 0, 6.",
+311,1659.642,1659.742,Ahí.,
+312,1659.802,1659.842,Ya.,
+313,1663.546,1664.386, Ahí probamos algo.,
+314,1665.606,1671.147,"Aquí, yo no podría así, pero tenemos que probar para todos los naturales.",contenido de la clase
+315,1671.588,1677.409,"Aquí probamos los primeros cinco, pero faltaría el seis, el siete, si reemplazo la N por un millón.",contenido de la clase
+316,1677.429,1686.51,Y ahí lo meto en la calculadora y la calculadora se va a colapsar porque no va a poder calcular una potencia tan grande.,contenido de la clase
+317,1687.25,1688.491,Le va a marcar error matemático.,contenido de la clase
+318,1691.372,1695.095," Entonces, queremos probar que esa expresión es mutua.",contenido de la clase
+319,1695.215,1700.539,Puse este ejemplo porque el ejercicio de suma se hace todo igual.,contenido de la clase
+320,1700.919,1703.381,"O sea, la estructura de una suma siempre es la misma.",contenido de la clase
+321,1704.582,1711.688,"Se escribe la expresión, se hace un evaluado hasta acá, y después se le agrega el K más 1, y se usa el ejercicio de suma, más lo que viene y llega al otro.",contenido de la clase
+322,1712.268,1713.209,"O sea, la forma, ¿no?",contenido de la clase
+323,1713.529,1715.931,"Los ejercicios son iguales, pero la estructura es la misma.",contenido de la clase
+324,1718.133,1718.893, Pero ¿qué queremos probar?,contenido de la clase
+325,1719.014,1719.734,"Múltiplo, dice.",contenido de la clase
+326,1719.975,1725.099,"Entonces, quiero probar que esa fórmula, esa expresión, cuatro de menos uno, siempre me genera múltiplo de tres.",contenido de la clase
+327,1725.76,1726.1,Siempre.,contenido de la clase
+328,1726.521,1727.942,"Ya tenemos listo para el uno, ¿no?",contenido de la clase
+329,1729.764,1731.465,Ya demostramos para el igual uno.,contenido de la clase
+330,1731.506,1735.109,"La inducción dice, bueno, P en uno es verdadero.",contenido de la clase
+331,1748.058,1752.18, porque es verdadero bueno ya lo hicimos porque 4 elevado a 1 menos 1 nos dio 3 y ahí es múltiplo de 3,
+332,1771.288,1791.002, ya tenemos para el primer elemento entonces vamos a subir que es válido para un n y tenemos que para un k perdón y vamos a demostrar para el sucesor supongamos válido,
+333,1794.203,1804.727, La función progresional P de N válida para N igual K. K de N es arbitraria.,
+334,1812.31,1816.651, ¿Qué quiere decir eso entonces?,
+335,1816.692,1826.076,Vamos a asumir que la expresión 4 elevado a k menos 1 es un múltiplo de 3.,
+336,1833.743,1835.386, ¿Qué tenemos que demostrar?,
+337,1835.466,1837.949,Por demostrar que se cumple para n igual a k más 1.,
+338,1844.519,1860.623, ¿Qué quiere decir eso entonces?,
+339,1860.643,1865.404,"Que 4 elevado a K más 1, menos 1, es un múltiplo de 3.",
+340,1873.307,1877.188," Esto que está acá, acuérdense, esto es lo que usted tiene que probar, esto es lo que no sabe.",
+341,1879.409,1884.911,"Y esto que está aquí, eso, esto, que está acá, esta es la hipótesis inductiva.",
+342,1888.012,1894.076, Esa es la hipótesis inductiva.,
+343,1894.176,1895.657,Y esto es la interrogante.,
+344,1897.218,1898.439,Eso es lo que usted quiere demostrar.,
+345,1902.702,1905.003,"Entonces, el trabajo era distinto a probar una suma.",
+346,1905.283,1908.585,"Porque acá no dice, ya hay que desarrollar, pero ¿cómo desarrollamos?",
+347,1910.767,1912.368,¿Cómo desarrollamos?,
+348,1913.469,1922.34," O sea, quiero que esa fórmula que está abajo yo pueda probar, pueda demostrar que efectivamente yo lo puedo escribir como múltiplo de 3.",
+349,1922.64,1925.544,Escribo como múltiplo de 3 al menos que yo pueda escribirlo como 3 por algo.,
+350,1928.107,1928.467,Algo por 3.,
+351,1931.53,1934.351, No puedo usar el K porque el K ya lo tiene usado en el exponente.,
+352,1934.411,1937.532,"Pero 3 por A, 3 por B, 3 por M, da lo mismo en la letra.",
+353,1938.112,1944.114,"O sea, toda expresión de la forma 3 por algo es múltiplo de 3.",
+354,1944.154,1952.797,"Si usted coloca 3M, o 3N, o 3J, eso representa múltiplo de L. Cualquier cosa que se multiplique por 3 le da múltiplo de L.",
+355,1952.957,1953.037,¿Ah?,
+356,1957.218,1960.579," No, porque aquí no hay igualaciones.",
+357,1961.239,1962.22,Por eso hice el ejercicio.,
+358,1962.36,1963.74,En la suma hay igualaciones.,
+359,1963.92,1966.441,En la suma usted parte de un lado y debe llegar al otro.,
+360,1967.121,1971.443,"Aquí no tiene ninguna igualdad, por lo tanto no tiene nada que llegar.",
+361,1971.783,1975.584,Solo tiene que probar que esa fórmula es un 3 por algo.,
+362,1976.284,1977.144,Es un múltiplo de 3.,
+363,1978.525,1980.485,Sabiendo que el de arriba es un múltiplo de 3.,
+364,1980.525,1981.826,"Bueno, porque ese es el truco.",
+365,1984.808,1990.352," Entonces no tendría que demostrar que la hipótesis inductiva es exactamente lo mismo que... No, no es lo mismo.",
+366,1990.392,1991.913,Tienes que usarse la hipótesis inductiva.,
+367,1991.993,2000.379,"O sea, de alguna manera yo de aquí me tengo que formar la hipótesis inductiva.",
+368,2000.68,2002.981,De alguna forma me tengo que formar la hipótesis inductiva.,
+369,2004.922,2010.726, De alguna manera yo tengo que arreglar esa expresión de manera tal de formarme la hipotesis inductiva.,
+370,2011.006,2012.887,Que me aparezca el 4 elevado a k menos 1.,
+371,2013.327,2016.029,¿Logaritmo natural?,
+372,2016.049,2018.05,Aquí no puede aplicar nada porque no hay una igualdad.,
+373,2018.27,2024.293,"Cuando no hay una igualdad no puede ni sumarle 3, ni multiplicarla por 2, ni aplicarle... No puede.",
+374,2024.513,2026.734,"No, no está igualada a nada.",
+375,2027.635,2030.076,Tiene que hacer algo con eso para llegar a la expresión 4k menos 1.,
+376,2030.136,2032.377,¿Cambiar el valor de k?,
+377,2032.417,2032.618,¿A por?,
+378,2035.199,2039.602, ¿No se puede igualar?,
+379,2041.483,2046.647,"No, pues si no usted iguala a nada, ¿a qué está igualado a nada?",
+380,2046.667,2051.41,"Esa es la diferencia con esto, porque cuando hay igualdad es mucho más fácil, porque usted parte de un lado y llega al otro.",
+381,2052.39,2059.275,"Ya sabe que tiene que llegar, porque usted tiene que probar que es un múltiplo de 3 y de alguna forma tiene que hacer aparecer este múltiplo de 3.",
+382,2068.86,2072.642," Pero insisto, tienes que hacer aparecer la hipótesis.",
+383,2073.022,2076.003,Aquí tiene que aparecer el 4 elevado a k menos 1.,
+384,2076.083,2077.584,Eso es lo que tiene que aparecer.,
+385,2077.664,2081.426,De alguna manera tengo que hacer aparecer el 4 elevado a k menos 1.,
+386,2082.086,2083.927,"Que no es decir, ah, le saco el más 1 y listo.",
+387,2083.987,2084.908,"No, no se trata de eso.",
+388,2084.948,2088.489,"O sea, de aquí yo tengo que hacer algo para que me aparezca esto.",
+389,2091.211,2093.513, Porque era un momento de usar esa hipótesis inductiva.,
+390,2095.114,2096.275,"Ya, a ver.",
+391,2096.315,2097.376,Juega con las potencias.,
+392,2097.997,2101.76,"Acuérdense, todo múltiplo de 3 es aquel que se puede multiplicar por 3, ¿no es cierto?",
+393,2101.8,2102.541,Un múltiplo de 3.,
+394,2103.062,2104.923,Todo lo que se multiplique por 3 es un múltiplo de 3.,
+395,2105.744,2108.548, ¿Qué podría uno hacer?,
+396,2108.568,2109.869,¿Cuál chiste?,
+397,2109.889,2110.33,¿Cuál chiste?,
+398,2110.35,2110.69,¿Cuál chiste?,
+399,2123.828,2126.932," Si va a ser frío con salsa, no lo haga con salsa de soya y no se coma cuatro platos.",
+400,2126.972,2128.795,¿Por qué dijiste con salsa de soya?,
+401,2128.815,2130.397,¿Por qué dijiste frío con salsa de soya?,
+402,2130.437,2131.759,"Ah, salsa de soya no, así te lo dije.",
+403,2133.642,2135.064,Eso es lo peor.,
+404,2135.164,2136.286,Y no se coma cuatro platos.,
+405,2136.646,2137.807, ¿Qué comiste?,
+406,2137.827,2138.788,¿Platos de qué?,
+407,2139.549,2145.914,"Ah, bueno, creo que le eché la culpa a la sexta.",
+408,2145.934,2147.316,¿Te comiste cuatro platos de fideos?,
+409,2148.857,2150.298,Y la sexta ya tiene la culpa.,
+410,2150.538,2152.78,"No, son los fideos.",
+411,2154.101,2156.363,"Ya, ¿cómo llegamos a la expresión?",
+412,2156.423,2158.325,¿Me están saliendo de la...?,
+413,2161.428,2161.848," ¿A quién, po?",
+414,2163.45,2165.532,¿Por qué le voy a devorar a uno?,
+415,2165.572,2166.913,"Si a uno no es múltiplo de tres, po.",
+416,2167.874,2171.718,¿Por qué le voy a devorar a uno?,
+417,2172.538,2177.583,"Sí, pero yo sé que es múltiplo de tres, pero no sé cuál múltiplo.",
+418,2177.623,2178.764,Pero no sé cuál.,
+419,2182.828,2187.932, No puedo igualarlo a un múltiplo de 3 porque debo justamente probar que es un múltiplo de 3.,
+420,2187.992,2192.796,"Entonces usted me puede decir, ah, mire que le voy a igualar a un 3 por A, por ejemplo.",
+421,2192.916,2195.839,"No, no puede porque no sabe que es un múltiplo de 3.",
+422,2195.919,2198.001,Usted tiene que probar que es un múltiplo de 3.,
+423,2198.041,2201.163,Tiene que probar que justamente le da un 3 por algo.,
+424,2201.864,2208.631," Lo único que tiene que poder hacer es jugar con esto de alguna manera, pero tiene que aparecer esto.",
+425,2227.046,2247.259," no lo puede igualar a nada no tiene ecuaciones ya, la Jage dice que acá una descomposición de potencia el 4 elevado acá más 1 acá por la descomposición el 4 elevado acá más 1 ese se puede describir como",
+426,2249.44,2254.604," 4 elevado acá, por 4 elevado a 1, por 4.",
+427,2254.744,2257.186,¿Ahí ya está igualando?,
+428,2258.086,2260.108,"No, es porque esto sí es igual.",
+429,2261.008,2262.409,No estoy igualando a lo que está haciendo.,
+430,2262.429,2263.29,"No, usted me quería igualar a 1.",
+431,2263.33,2265.231,¿Cómo va a igualar a 1 si no es igual a 1?,
+432,2265.391,2268.393,"No, que quiere igualar a 3 por algo.",
+433,2268.493,2269.594,"No, pues se tiene que probar.",
+434,2269.794,2271.455,Igualar es tomar una ecuación.,
+435,2271.715,2272.095,Igualar.,
+436,2275.559,2276.3, Escribir una ecuación.,
+437,2276.34,2277.581,¿Y usted no quiere escribir una ecuación?,
+438,2277.601,2280.325,"Pero si eso es... No, pues, hijo.",
+439,2280.505,2282.689,"Esto es una igualdad, digamos, una identidad.",
+440,2283.069,2287.195,"No, no, porque usted me quería decir esto.",
+441,2287.235,2289.358,"Pero, profe, ¿cuál es la usted algo?",
+442,2290.419,2290.82,"No, pues.",
+443,2292.181,2304.951, porque si lo igualas estás diciendo que es múltiplo de 3 y yo no sé si es múltiplo de 3 tengo que probar que efectivamente voy a poderlo escribir como un 3 por algo a eso tengo que llegar ¿de acuerdo?,
+444,2305.671,2313.717,yo tengo que desarrollar para llegar a un 3 por algo ya el 4 es múltiplo de 3,
+445,2315.298,2316.179," 4 menos 1, ¿cuánto da?",
+446,2316.199,2316.319,¿Y 3 más 1?,
+447,2316.359,2316.699,"Ya, gracias.",
+448,2316.719,2318.121,Entonces 4 escribámoslo como 3 más 1.,
+449,2318.221,2320.323,"3 más 1 es 4, ¿cierto?",
+450,2338.622,2340.423," Y si se multiplica por 3, es múltiplo de 3.",
+451,2341.023,2341.283,¿Cierto?,
+452,2341.523,2341.704,¿Sí?,
+453,2342.484,2344.845,Vamos bien.,
+454,2345.125,2347.226,"4 es 3 más 1, entonces, ¿por qué 3?",
+455,2347.446,2348.627,¿Por qué no uso 2 más 2?,
+456,2348.767,2351.348,"Porque yo quiero probar que es múltiplo de 3, entonces yo quiero que aparezca el 3.",
+457,2352.328,2352.669,¿De acuerdo?,
+458,2353.189,2353.489,Por eso.,
+459,2357.591,2360.193," Voy a multiplicar, voy a aplicar la prioridad distributiva.",
+460,2361.534,2363.436,Termino el término.,
+461,2363.476,2369.14,"Vamos a multiplicar el 4K por 3, que no es 2 elevado a K, pero recuerde que las potencias no se pueden multiplicar la fase.",
+462,2370.501,2371.562,¿Ya?,
+463,2371.602,2372.182,¿4K por 3?,
+464,2372.603,2375.625,"Sí, o 3 por 4 elevado a K, como usted quiera colocar, ¿a qué no?",
+465,2376.626,2379.908,"No multiplique, no es 2 elevado a K. Más...",
+466,2381.049,2381.129," 4 por 1, 4.",
+467,2381.189,2381.329,Menos 1.,
+468,2381.389,2382.229,"Apareció el impulso inductivo, ¿no?",
+469,2401.377,2402.037, ¿Cómo que casi?,
+470,2405.02,2407.341,Ahí está.,
+471,2410.804,2412.125,Ahí está.,
+472,2412.165,2413.146,¿Por cuánto está multiligado?,
+473,2415.028,2416.129,¿Por cuánto está multiligado?,
+474,2416.589,2418.711,Entonces multilube 3.,
+475,2418.951,2419.031,¿Ah?,
+476,2420.252,2420.792,¿Y para qué?,
+477,2421.233,2422.554,"Esto da un multilube 3, ¿no?",
+478,2423.775,2424.856,¿Importa el valor de esto?,
+479,2425.696,2425.797,No.,
+480,2425.877,2428.879,Porque cualquier cosa que tú multiligas por 3 es multilube 3.,
+481,2429.98,2431.641, ¿De acuerdo?,
+482,2432.042,2435.284,Entonces aquí aparece la hipótesis inductiva.,
+483,2435.845,2438.146,Hipótesis de inducción.,
+484,2439.067,2444.651,"Este ya está multiplicado por 3, entonces esto me queda un 3, que ya multiplico de 3.",
+485,2446.012,2447.473, Un 3 por algo.,
+486,2447.493,2454.918,"Y esto es, si usted quiere puede ir a 3 por m.",
+487,2454.958,2457.339,¿Por qué es un múltiplo de 3?,
+488,2459.3,2461.842,¿Por qué es un múltiplo de 3?,
+489,2463.563,2465.504,Porque la hipótesis dice que es un múltiplo de 3.,
+490,2465.664,2468.886,Es eso que estamos probando.,
+491,2469.186,2470.027,Esa es mi hipótesis.,
+492,2471.587,2472.987, Y ahí usted factoriza por 3.,
+493,2477.888,2487.61,"Y queda 4 elevado a M. Ah, perdón, más M. Y eso se quiere llamarle ahora N. O no, N no, ¿para qué?",
+494,2487.71,2487.911,"N, J.",
+495,2487.971,2488.031,3J.,
+496,2488.051,2489.371,Y eso es un múltiplo de 3.,
+497,2489.411,2491.391,Y eso es un múltiplo de 3.,
+498,2504.714,2505.614, Así que se verifica.,
+499,2509.175,2510.035,Así que eso es verdadero.,
+500,2510.055,2520.357,Entonces la proposición 4 elevado a n menos 1 es múltiplo de 3.,
+501,2534.644,2538.266, esta es otra forma de hacer una inducción,
+502,2541.287,2541.887, Gracias.,
+503,2568.473,2575.126," Ya, vayan a airearse porque a ver si despiertan un ratito.",
+504,2576.99,2577.932,"Ya, seguimos a las 11.",

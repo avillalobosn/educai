@@ -1,0 +1,23 @@
+\section{Conclusiones}
+\label{sc:Concl}
+El presente trabajo de título tuvo como propósito explorar el desempeño de los Large Language Models (LLMs) en el análisis de la práctica docente verbal. Para ello, se desarrolló un pipeline que integró un modelo de reconocimiento automático del habla (Whisper) para transcribir grabaciones de clases chilenas, junto con el uso de siete LLMs para clasificar interacciones verbales del profesorado según categorías previamente definidas.
+
+A lo largo del proyecto se construyó y procesó un conjunto de datos representativo del contexto educativo nacional, se ejecutaron experimentos comparativos entre distintos modelos de lenguaje y se evaluaron sus desempeños mediante métricas cuantitativas como la precisión, el F1-Score y la exactitud.
+
+Asimismo, se logró establecer un estado del arte actualizado en torno al uso de LLMs, identificando y comparando aquellos más adecuados para entornos con recursos de hardware limitados. Los resultados permitieron evaluar el rendimiento relativo entre los distintos modelos y analizar su capacidad para generalizar en tareas de clasificación pedagógica.
+
+Estos hallazgos revelaron que los modelos con capacidad de Chain-of-Thought (CoT), en especial el modelo \textbf{gpt-oss-20b}, pueden constituir una herramienta de apoyo en los procesos de evaluación y retroalimentación docente, aportando una perspectiva objetiva, rápida y reproducible para el estudio de las interacciones pedagógicas en el aula chilena. Por lo tanto, se considera la hipótesis parcialmente aprobada.
+
+No obstante, se identificaron diversas dificultades. En primer lugar, la etapa de etiquetado manual del conjunto de datos requiere ser desarrollada por expertos y complementada con un proceso de validación cruzada que refuerce la confiabilidad del ground truth. Asimismo, se observó la presencia de ambigüedad semántica en varias oraciones del corpus, lo que dificulta la asignación precisa de una categoría única y puede afectar tanto la consistencia del etiquetado manual como el rendimiento de los modelos de clasificación.
+
+Además, se recomienda que futuras versiones del dataset incluyan un mayor número de instancias correspondientes a las categorías “refuerzo positivo” y “expectativas positivas”, dado que su baja representación no permitió evaluar adecuadamente el desempeño de los modelos en dichas clases.
+
+Por último, las limitaciones de hardware representaron un desafío constante durante la experimentación. A pesar de disponer de GPU NVIDIA T4 en Kaggle, el tamaño de los modelos y los tiempos de inferencia dificultaron la ejecución de pruebas extensas y la comparación exhaustiva entre configuraciones.
+
+En cuanto a las proyecciones futuras de este trabajo, se identifican diversas líneas de desarrollo que permitirían ampliar el alcance y la robustez del sistema propuesto.
+En primer lugar, resulta fundamental que el proceso de etiquetado manual sea realizado por múltiples expertos y complementado con técnicas de validación cruzada, con el fin de aumentar la confiabilidad y consistencia del ground truth.
+De igual forma, se recomienda la construcción de un dataset más homogéneo y balanceado, que incorpore un mayor número de instancias de las categorías “refuerzo positivo” y “expectativas positivas”, actualmente subrepresentadas.
+
+Por otra parte, se considera relevante explorar dimensiones comunicativas adicionales al lenguaje verbal. Entre ellas destacan la detección de sarcasmo, entonación emocional y movimientos corporales del profesorado, los cuales constituyen indicadores esenciales en la interpretación pedagógica y podrían ser analizados mediante modelos multimodales que integren audio, texto e imagen.
+
+Asimismo, futuras investigaciones podrían evaluar el impacto del fine-tuning específico en español o en dominios educativos locales, a fin de mejorar la adaptabilidad cultural y lingüística de los modelos.

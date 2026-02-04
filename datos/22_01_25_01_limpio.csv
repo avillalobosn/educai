@@ -1,0 +1,541 @@
+Unnamed: 0,start,end,text,etiqueta
+28,186.066,190.371,La segunda parte del curso de Algera era la unidad de números naturales.,contenido de la clase
+29,192.532,197.134," Todo el mundo conoce a los naturales por los números que sirven para contar, como 1, 2, 3, 4, digamos.",contenido de la clase
+30,198.834,208.718,"Pero la idea no es presentar a los naturales de esa forma, digamos, no decir, ah, los naturales ya, 1, 2, 3, 4, estamos listos ya, se acabó la unidad 2, pasemos a la siguiente.",contenido de la clase
+31,209.498,220.342,"Sino que un poco es fundamentar cuál es la utilidad que tienen los naturales en términos, más que nada, demostrativos, de demostrar algunas cosas que son importantes.",contenido de la clase
+32,221.982,233.725," Entonces, la primera parte del curso, digamos, de la unidad de naturales es lo que se conoce como el principio de la inducción matemática.",contenido de la clase
+33,233.765,233.885,¿Ya?,otra interaccion
+34,235.525,242.687,"El cómo podemos demostrar algunas fórmulas también particulares que se generan, digamos, a través de los naturales.",contenido de la clase
+35,242.887,244.447,Para eso vamos a definir lo siguiente.,contenido de la clase
+36,244.948,248.648,"O sea, primero hay que definir los naturales, más allá del 1, 2, 3, 4, que uno conoce.",contenido de la clase
+37,249.249,250.769,Lo tenemos que definir de una manera distinta.,contenido de la clase
+38,251.95,255.413," Entonces, lo primero que uno habla acá es de conjuntos que se llaman inductivos.",contenido de la clase
+39,266.605,270.887, De ahí viene el nombre de inducción.,contenido de la clase
+40,278.852,281.253,¿Cuál es la característica de los conjuntos inductivos?,contenido de la clase
+41,281.273,283.114,"Bueno, aquí hay dos conceptos que son claves.",contenido de la clase
+42,283.175,290.859,"Primero, el que tenga el 1, el número 1, que es el que nosotros conocemos, sea parte del conjunto inductivo.",contenido de la clase
+43,291.179,298.044," Y lo siguiente es que se cumpla el concepto de sucesor, del número que sigue.",contenido de la clase
+44,298.144,310.914,"Entonces, si uno considera un subconjunto de R, entonces se dice que...",contenido de la clase
+45,314.015,315.916, Se llama subconjunto.,contenido de la clase
+46,315.976,318.376,"Para aquellos que no se acuerden, subconjunto.",contenido de la clase
+47,318.416,319.836,"Está contenido, está adentro.",contenido de la clase
+48,320.657,324.257,Se va a decir entonces que A es un conjunto inductivo.,contenido de la clase
+49,327.018,328.258,"Inductivo, no le vamos a llamar.",contenido de la clase
+50,331.899,333.979,Y así entonces se verifica lo siguiente.,contenido de la clase
+51,340.782,357.312, lo primero entonces como les decía es que este conjunto debe contener al 1 al número 1 y lo segundo esto puede ser que sea un cuantificador para todo n en r,contenido de la clase
+52,360.415,374.132," Si el n es un elemento de A, entonces el sucesor de n, el n más 1, también debe estar en A.",contenido de la clase
+53,378.476,380.997," Entonces, un conjunto inductivo cumple con esas cosas.",contenido de la clase
+54,381.738,385.64,"Entonces, ahora hay variedad, pero los naturales lógicos cumplen con eso.",contenido de la clase
+55,386.38,391.523,"Porque la realidad es uno, después viene uno, dos, tres, son todos sucesores, ¿de acuerdo?",contenido de la clase
+56,391.583,395.685,"Pero no es el único conjunto que cumple con esa gracia, o sea, hay muchos conjuntos que cumplen.",contenido de la clase
+57,396.265,406.754," A ver, si se acuerda de teoría conjunto, ¿qué pasa cuando uno intersecta un conjunto?",fomento de la participacion
+58,408.476,409.076,¿Qué se obtiene?,fomento de la participacion
+59,411.779,416.623,"Cuando uno hace la intersección de dos conjuntos, ¿qué es lo que se obtiene?",fomento de la participacion
+60,417.964,421.948,"A los dos conjuntos, aquellos elementos que están repetidos.",contenido de la clase
+61,424.19,431.837, ¿Qué pasa si usted intersecta un conjunto con su subconjunto?,fomento de la participacion
+62,437.563,439.124,"Por ejemplo, yo tengo un conjunto A.",contenido de la clase
+63,440.025,442.548,¿Cuál es el subconjunto?,contenido de la clase
+64,442.568,443.469,Está el contenido.,contenido de la clase
+65,444.27,444.99,Voy a tomar acá...,contenido de la clase
+66,447.413,460.824," Un conjunto B. Entonces acá yo estoy diciendo, miren, el conjunto B es un subconjunto de A. Está contenido en A. Entonces lo que yo estoy preguntando, bueno, ¿qué pasa con la intersección de A con B?",fomento de la participacion
+67,464.708,465.208, La clave.,contenido de la clase
+68,469.633,469.994,Pasa.,otra interaccion
+69,471.335,473.097,Ya viene nuestro skate.,otra interaccion
+70,474.559,476.841,"Que tuvo que caminar, entonces se demora más cuando camina.",otra interaccion
+71,480.785,482.945, ¿Qué pasa si yo hago la intersección de A con B?,fomento de la participacion
+72,483.465,484.186,¿Qué es lo que me da?,fomento de la participacion
+73,486.106,486.386,¿Qué da?,fomento de la participacion
+74,488.027,488.707,"De B, ¿cierto?",contenido de la clase
+75,488.727,489.828,Da el conjunto más pequeño.,contenido de la clase
+76,489.868,500.271,"Cuando uno hace una intersección, que es más lo que tenemos en común, cuando usted tiene un conjunto contenido en otro, y usted hace la intersección, entonces siempre le da el conjunto más pequeño.",contenido de la clase
+77,501.531,506.193,"Y si además, por ejemplo, yo hiciera colocar a un C acá, ¿qué sería?",fomento de la participacion
+78,506.293,507.894,A inter B inter C.,contenido de la clase
+79,510.675,511.215, ¿Qué haría C?,fomento de la participacion
+80,511.535,512.096,¿Qué haría C?,fomento de la participacion
+81,516.218,524.784,"Siempre que usted intersecta conjuntos, cuando uno es subconjunto del otro, uno está contenido en el otro, la intersección es el conjunto más pequeño.",contenido de la clase
+82,525.864,528.946,"Lo que se repite en todos, porque usted está tomando los elementos del resto.",contenido de la clase
+83,530.247,533.529,"Entonces, si por ejemplo...",contenido de la clase
+85,559.237,566.287," Mi conjunto A está formado por todos los números reales, que son mayores que menos.",contenido de la clase
+86,570.453,573.334, Y lo que yo estoy preguntando es si ese conjunto es inductivo.,contenido de la clase
+87,574.735,578.557,"O sea, si verifica estas condiciones de acá.",contenido de la clase
+88,580.758,588.303,"Reservé, tiene que verificar que el número 1, el 1, el valor, el número 1 que usted conoce, esté dentro del conjunto.",contenido de la clase
+89,588.403,598.068,"Y segundo, que si usted toma cualquier número del conjunto y a ese número usted le suma 1, el número resultante también tiene que ser parte del conjunto.",contenido de la clase
+90,600.19,607.095," Si usted toma cualquier número del conjunto y le suma 1, el valor resultante debe seguir estando dentro del conjunto.",contenido de la clase
+91,610.678,612.879,¿Cómo representamos ese conjunto de otra forma?,fomento de la participacion
+92,613.9,616.022,Los reales mayores que menos 2.,contenido de la clase
+93,616.102,618.063,¿De qué otra manera lo podríamos representar?,fomento de la participacion
+94,624.668,625.349,¿De qué manera?,fomento de la participacion
+95,625.669,631.093, ¿Cómo representamos a los números reales que son más grandes que menos dos?,fomento de la participacion
+96,632.053,634.155,¿De qué otra forma podemos representar ese conjunto?,fomento de la participacion
+97,635.596,637.037,Porque ahí está dado por comprensión.,contenido de la clase
+98,637.137,640.359,Ahí estamos dando la cualidad a los elementos de ese conjunto.,contenido de la clase
+99,642.08,644.081,Recuerde que cuando uno define conjuntos...,contenido de la clase
+100,647.404,654.551," Cuando uno define conjunto, tiene dos formas de definir conjunto, por comprensión y por extensión.",contenido de la clase
+101,656.132,660.096,Por extensión significa que usted debe nombrar...,contenido de la clase
+102,665.441,668.803," a los elementos, a identificar cuáles son.",contenido de la clase
+103,671.465,676.309,"Y por comprensión es cuando usted indica la cualidad, característica o propiedad que cumple el elemento conjunto.",contenido de la clase
+104,676.37,678.972,Entonces acá yo estoy dando la cualidad.,contenido de la clase
+105,678.992,684.256,"Yo quiero que mis números reales, son todos los números reales,",contenido de la clase
+106,685.777,688.379, Que son mayores que menos dos.,contenido de la clase
+107,689.579,692.761,¿De qué forma representamos por extensión ese conjunto?,fomento de la participacion
+108,695.042,699.624,"O sea, estoy en el estado de ni siquiera preguntarme si es inductivo.",contenido de la clase
+109,699.664,702.146,Lo primero que estoy preguntando es cómo yo represento ese conjunto.,contenido de la clase
+110,703.266,708.007," Cambiando n mayor que menos 2 por un intervalo que demuestre que... Ya, entonces, ¿cómo se va a escribir?",contenido de la clase
+111,708.067,708.247,¿Cómo?,expectativas positivas
+112,708.847,709.548,Sería... ¿Cómo?,expectativas positivas
+113,709.688,711.068,"Pero acá, si me diste la respuesta.",refuerzo positivo
+114,712.448,713.268,Eso.,otra interaccion
+115,713.308,713.708,¿Cómo un in?,expectativas positivas
+116,714.369,714.929,Un intervalo.,otra interaccion
+117,714.969,716.289,"Un intervalo, ¿cierto?",refuerzo positivo
+118,716.629,720.37,"Cuando trabajamos los reales, entonces, eso que está ahí es un intervalo.",contenido de la clase
+119,721.23,727.932,"O sea, gráficamente, lo que nosotros estamos diciendo acá, es que si usted está en la recta real, la recta real...",contenido de la clase
+120,731.193,752.286, y acá está el valor menos 2 entonces lo que usted está tomando en consideración ahí es todo del n desde aquí sin tomar al menos 2 todos los números que son mayores que n o sea nuestro conjunto A que usted tiene ahí lo puede escribir como el intervalo del menos 2 abierto al infinito,contenido de la clase
+121,755.709,758.313, Esta sería la otra manera de escribir.,contenido de la clase
+122,760.496,766.024,Este sería el conjunto por extensión.,contenido de la clase
+123,771.591,782.535," Pues recuerde que uno tiene esas dos maneras de representar el conjunto, comprensión-extensión, siempre recordando la importancia del conjunto que uno llama conjunto universo.",contenido de la clase
+124,783.375,784.496,¿Qué es el conjunto universo?,fomento de la participacion
+125,785.676,786.937,¿Todo lo cual es el que abajo?,contenido de la clase
+126,787.857,796.504, ¿Qué es el conjunto universo?,contenido de la clase
+127,798.286,801.849,¿Qué es nuestro universo relativo o conjunto de referencia?,contenido de la clase
+128,804.971,805.832,"Ya, un dominio.",refuerzo positivo
+129,805.912,808.514,"Pues sí, podría hablar de un dominio si pensamos en una función.",refuerzo positivo
+130,809.595,811.156,"Pero en general, ¿qué es el universo?",fomento de la participacion
+131,811.176,811.617,¿Qué es el universo?,contenido de la clase
+132,814.299,814.539, ¿Todo?,refuerzo positivo
+133,816.561,818.122,¿Y el universo es siempre el mismo?,fomento de la participacion
+134,820.844,821.564,Lo podemos cambiar.,contenido de la clase
+135,821.685,824.667,"El universo es el que me da el contexto del problema, ¿de acuerdo?",contenido de la clase
+136,827.029,828.81,En estadística le llaman espacio muestral.,contenido de la clase
+137,830.731,832.632, ¿De dónde yo hago el estudio?,contenido de la clase
+138,833.032,839.955,"O sea, mi universo, por ejemplo, mi universo es relativo, relativo porque yo lo puedo modificar, yo lo puedo cambiar, dependiendo de lo que yo quiera establecer.",contenido de la clase
+139,839.975,843.316,"O sea, yo podría decir, mire, mi universo es toda la Universidad Valparaíso.",contenido de la clase
+140,844.656,850.618,"Y hacer un estudio en toda la universidad, o podría cambiar mi universo y mi universo va a ser la Facultad de Ingeniería.",contenido de la clase
+141,850.758,853.379,Y todos los estudios los hago dentro de la Facultad de Ingeniería solamente.,contenido de la clase
+142,855.02,858.862, Y ustedes pasarían a ser un subconjunto de ese universo.,contenido de la clase
+143,859.062,863.345,El universo en el fondo es lo que contiene a todos los elementos del conjunto.,contenido de la clase
+144,863.385,864.425,¿Por qué es importante el universo?,contenido de la clase
+145,864.485,865.986,Porque el universo yo lo puedo modificar.,contenido de la clase
+146,866.066,868.307,Pero acá me dice que el universo es lo real.,contenido de la clase
+147,870.909,871.509,¿De qué me sirve?,contenido de la clase
+148,871.529,881.615,"Porque si yo ese universo lo cambio, y en vez de lo real yo hubiese colocado los conjuntos los enteros, yo ya no puedo representar a ese conjunto como un intervalo.",contenido de la clase
+149,884.715,891.537, Porque los reales me da lo que usted en cálculo le llamó una continuidad al intervalo.,contenido de la clase
+150,891.577,893.757,"O sea, están todos los números ahí.",contenido de la clase
+151,893.817,898.078,"Todos los reales involucran a los enteros, a los racionales, a los irracionales.",contenido de la clase
+152,898.118,900.338,Entonces yo puedo pintar toda la recta real.,contenido de la clase
+153,901.039,908.14,"Y claro, si usted trabaja con los enteros, en los enteros no están los racionales, o sea, no hay fracciones, no hay decimales, no están los irracionales.",contenido de la clase
+154,908.68,912.542," Y usted ya no puede pintar toda la recta numérica porque no está en todo, Jaime.",contenido de la clase
+155,912.582,914.904,Eso es lo que estamos diciendo.,contenido de la clase
+156,918.386,919.827,"Yo les decía que, les dije, ¿no?",contenido de la clase
+157,920.507,927.031,"Que el conjunto, yo creo que lo vamos a ir como retomando, repasando, en la medida que lo vamos citando, vamos a ir repasando cosas de lógica y conjunto.",contenido de la clase
+158,927.731,929.232,"Ya, pero vamos a lo que nos interesa.",contenido de la clase
+159,929.272,930.553,Yo quiero probar que es inductivo.,contenido de la clase
+160,930.613,933.034,¿Yo puedo asegurar que el 1 pertenece a ese conjunto?,fomento de la participacion
+161,934.115,935.656,"Sí, es cierto.",refuerzo positivo
+162,935.676,936.836,Claro.,otra interaccion
+163,938.377,939.758," Entonces dice, ¿qué debo probar?",contenido de la clase
+164,939.778,940.478,Que está el 1.,contenido de la clase
+165,940.638,944.979,"Entonces, bueno, si estamos del menos 2, el 1 es un elemento que está por ahí entre medio.",contenido de la clase
+166,945.719,950.361,Entonces se cumple que 1 está ahí.,contenido de la clase
+167,951.081,955.722,"Entonces eso es... Eso es, vamos a verlo así, verdad.",contenido de la clase
+168,956.423,958.783,Cumple la primera parte.,contenido de la clase
+169,961.924,966.866,"Si yo tomo un elemento n arbitrario, cualquiera, dentro del a...",contenido de la clase
+170,968.326,977.613," Que pertenezca a A. Por ejemplo, el menos 2 no pertenece a A. Abierto el intervalo, por lo tanto el menos 2 no pertenece al conjunto.",contenido de la clase
+171,981.856,983.557,Si yo tengo un elemento n en A.,contenido de la clase
+172,985.098,988.779, ¿Yo puedo asegurar que el elemento n más 1 también vive en A?,fomento de la participacion
+173,989.199,990.059,Sí.,otra interaccion
+174,990.099,990.359,¿Por qué?,fomento de la participacion
+175,992.94,1000.082,"Si me pregunta a mí, yo creo que va a depender si es mayor, si n es mayor que A. Ya, pero ¿mayor que qué?",fomento de la participacion
+176,1000.242,1002.762,"Los números que viven en A, ¿qué tienen que cumplir?",fomento de la participacion
+177,1002.802,1012.124,"Contarle que n sea positivamente infinito, creo que no estaría, porque si fuera n menor a menos 2, o sea, digamos, por ejemplo, menor a 1.",otra interaccion
+178,1012.585,1014.085,"Ya, pero ¿qué tienen que cumplir los elementos de A?",fomento de la participacion
+179,1019.149,1021.751," No, no, no me está respondiendo lo que yo le estoy preguntando.",otra interaccion
+180,1021.771,1031.938,Le estoy preguntando qué cualidad característica tienen que cumplir los elementos que viven en el mar.,otra interaccion
+181,1031.978,1033.099,"Eso que tienen que cumplir, ¿de acuerdo?",contenido de la clase
+182,1033.66,1040.405,"Entonces lo que yo tengo que verificar es que cualquier número que yo tome debe ser más grande que menos 2, ¿sí?",contenido de la clase
+183,1041.266,1042.186,Con eso yo verifico,contenido de la clase
+184,1043.347,1045.089, Porque acá no los puedo probar todos.,contenido de la clase
+185,1045.25,1047.692,"O sea, voy a tomar, por ejemplo, al 1.",contenido de la clase
+186,1048.253,1048.633,Ahí está el 1.,contenido de la clase
+187,1048.994,1050.015,"Si le sumo 1, me da 2.",contenido de la clase
+188,1051.297,1052.238,¿El 2 es mayor que menos 2?,contenido de la clase
+189,1053.88,1055.722,"Sí, ¿cierto?",contenido de la clase
+190,1055.782,1059.366,"Si tomo el menos 1, al menos 1 está en A, ¿cierto?",contenido de la clase
+191,1059.766,1060.787,Porque es mayor que menos 2.,contenido de la clase
+192,1060.868,1061.849,"Si le sumo 1, ¿qué me da?",contenido de la clase
+193,1063.93,1065.591, ¿Y el cero es mayor que menos dos?,fomento de la participacion
+194,1065.631,1066.131,Sí.,refuerzo positivo
+195,1066.171,1066.991,Pero hay puros de dos.,contenido de la clase
+196,1067.011,1069.292,Pero yo tengo que probar a todos.,contenido de la clase
+197,1069.512,1072.132,"Entonces, imposible que yo los pueda probar todos.",contenido de la clase
+198,1073.853,1075.693,"Entonces, yo tengo que trabajar con la condición.",contenido de la clase
+199,1075.713,1084.355,"O sea, si N está en A, si N pertenece a N en A, como un elemento de A. Entonces, ¿cuál es la característica de un tercer elemento?",fomento de la participacion
+200,1089.277,1090.017, ¿Qué es mayor que?,fomento de la participacion
+201,1090.937,1091.158,Menos 2.,contenido de la clase
+202,1092.958,1093.679,Si le sumamos 1.,contenido de la clase
+203,1097.741,1098.321,Si le sumamos 1.,contenido de la clase
+204,1099.642,1100.082,Respierta.,otra interaccion
+205,1101.803,1103.864,No hable bien.,otra interaccion
+206,1103.884,1104.724,¿Qué va a hacer si le sumamos 1?,fomento de la participacion
+207,1104.964,1110.287,"Al n. Si nosotros le sumamos 1, esto no es desigualdad, ¿cierto?",contenido de la clase
+208,1110.347,1113.788,"Si le sumamos 1 en ambos lados, entonces el n más 1...",contenido de la clase
+209,1116.19,1118.031, Me quedaría mayor que menos 1.,contenido de la clase
+210,1127.637,1132.18,"Y menos 1 en comparación con menos 2, ¿es más grande o es más pequeño?",fomento de la participacion
+211,1133.681,1134.221,Es más grande.,contenido de la clase
+212,1136.242,1142.126," Este es mayor que menos 1, pero a su vez, menos 1 es mayor que menos 2.",contenido de la clase
+213,1144.087,1148.309,Entonces quiere decir eso entonces que n más 1 es mayor que menos 2.,contenido de la clase
+214,1151.851,1157.574,"Por lo tanto, n más 1, como es más grande, perdón, me equivoqué acá, ¿no?",contenido de la clase
+215,1159.335,1160.515,"Le puse n, que era n más 1.",contenido de la clase
+216,1162.996,1171.64," Por lo tanto, n más 1 es mayor que menos 2, y como es mayor que menos 2, cumple con la condición de los elementos de A, yo puedo decir que n más 1 pertenece.",contenido de la clase
+217,1173.281,1175.182,Así que con eso yo pruebo que hay inductiva.,contenido de la clase
+218,1175.242,1175.502,Dígame.,fomento de la participacion
+219,1175.542,1179.524,"¿Y si el conjunto fuera n mayor o igual que 0, pero menor a 1?",otra interaccion
+220,1180.024,1188.068,No.,otra interaccion
+221,1188.088,1191.189,¿Cuál era la conclusión de la segunda?,otra interaccion
+222,1192.33,1192.61, Ninguna.,otra interaccion
+223,1211.666,1217.328," A ver, en estas dos condiciones se tienen que identificar ambas, ¿de acuerdo?",contenido de la clase
+224,1217.808,1220.389,Una de estas que falle y ya el conjunto no es inductivo.,contenido de la clase
+225,1220.409,1224.73,"O sea, si no está el uno, no es inductivo, aunque se pulpa el otro, ¿de acuerdo?",contenido de la clase
+226,1226.491,1227.552, O bien que falle el sucesor.,contenido de la clase
+227,1227.772,1229.974,"O sea, cualquiera de las dos que falle.",contenido de la clase
+228,1230.995,1234.078,"Tú me decías, por ejemplo, ¿qué pasa si yo coloco el n entre 0 y 1?",contenido de la clase
+229,1234.158,1235.46,Seguimos traiendo los reales.,contenido de la clase
+230,1236.881,1238.843,Y ese sería el intervalo del 0 al 1.,contenido de la clase
+231,1241.285,1241.986,Pero no está el 1.,contenido de la clase
+232,1242.727,1245.729,"Entonces uno dice, ah, b no es inductivo porque el 1 no está.",contenido de la clase
+233,1256.496,1274.262, no está el 1 y la condición del conjunto C inductivo dice que debe estar el 1 y además cada sucesor de cualquier número también tiene que estar y si perteneciera a 1 o sea fuera menor o igual que 1 y si fuera menor o igual que 1 o sea si C fuera por ejemplo el intervalo del 0 al 1,contenido de la clase
+234,1276.763,1277.764, ¿Y qué pasaría en ese caso?,otra interaccion
+235,1277.804,1283.706,"Bueno, el 1 pertenece a C. Eso es verdadero.",otra interaccion
+236,1286.927,1288.188,Veamos el término de sucesores.,otra interaccion
+237,1289.088,1289.909,¿Qué tengo que demostrar?,otra interaccion
+238,1289.929,1296.551,"Dice que si tengo un elemento en el conjunto, el que le sigue, o sea, el sucesor, también tiene que estar.",otra interaccion
+239,1296.611,1297.352,Y eso no se cumple.,contenido de la clase
+240,1299.372,1300.052, Pues tú tomas el 1.,contenido de la clase
+241,1304.754,1305.394,¿Quién es n más 1?,fomento de la participacion
+242,1309.415,1310.255,¿Quién es n más 1?,fomento de la participacion
+243,1311.036,1310.255,2.,otra interaccion
+244,1311.356,1314.777,"Y el 2 pertenece al conjunto C, entonces no verifica.",contenido de la clase
+245,1318.518,1319.659, Entonces C no es inductivo.,contenido de la clase
+246,1323.141,1328.044,¿Si fuera menor a 2?,otra interaccion
+247,1328.084,1328.384,Tampoco.,otra interaccion
+248,1329.404,1329.784,¿Menor a 2?,otra interaccion
+249,1329.824,1334.067,"Tampoco, porque tomáis el 2,9 y le sumas 1, te da 3,9.",contenido de la clase
+250,1334.347,1335.267,Te sales del conjunto.,contenido de la clase
+251,1336.448,1337.829,El conjunto no puede estar limitado.,contenido de la clase
+252,1337.929,1339.87,Entonces contarle que llega a 3 no estaría bien.,contenido de la clase
+253,1340.29,1341.431," No, no puede estar limitado.",contenido de la clase
+254,1341.771,1346.334,"Cualquier conjunto que esté limitado o acotado, no te va a servir.",contenido de la clase
+255,1346.415,1353.039,"Entonces, por eso le decía que en la segunda realidad, contarle que sea infinitamente positivo.",contenido de la clase
+256,1353.059,1355.281,Que contenga el 1 y que se vaya al infinito.,contenido de la clase
+257,1355.481,1357.923,Esa es la gracia que tienen los conjuntos inductivos.,contenido de la clase
+258,1358.143,1358.263,¿Ya?,fomento de la participacion
+259,1363.246,1363.467,¿Cierto?,otra interaccion
+260,1364.848,1365.268,¿Cierto?,otra interaccion
+261,1380.22,1382.402, por ejemplo zeta e inductivo,contenido de la clase
+262,1388.526,1392.129, El conjunto Z es inductivo.,contenido de la clase
+263,1392.149,1400.555,"Sí, ¿cierto?",contenido de la clase
+264,1400.575,1400.715,Ya.,contenido de la clase
+265,1402.257,1403.337,El conjunto es lo entero.,contenido de la clase
+266,1403.818,1405.319,Aquí ya no es la recta real.,contenido de la clase
+267,1405.999,1408.341,"Aquí están los numeritos, son puntitos nomás.",contenido de la clase
+268,1408.401,1408.721,Aquí no.,contenido de la clase
+269,1410.722,1433.829," lo dibujamos en la recta, por ejemplo, menos 2, menos 1, 0, 1, 2, 3, 4, seguimos para ambos lados, la respuesta es que sí, porque el 1 es un entero, y si usted toma cualquier n en z, obviamente n más 1 sigue siendo un entero, ¿ya?,",contenido de la clase
+270,1436.39,1436.651, ¿Por qué?,contenido de la clase
+271,1436.771,1439.635,Porque el n es un entero y la suma de dos enteros da un entero.,contenido de la clase
+272,1439.655,1441.838,Así que sigue siendo un entero.,contenido de la clase
+273,1447.386,1449.208,¿Por qué estoy probando otros conjuntos?,contenido de la clase
+274,1449.709,1451.492,"Yo le decía, bueno, a los que llegaron tarde...",contenido de la clase
+275,1454.234,1479.442," la unidad se llama números naturales pero acá el tema no es que decir ah los naturales son nuevos y los naturales son el 1, 2, 3, 4 listo, definimos los naturales y se acabó la unidad para qué seguimos, pasemos a otra no es la idea la idea justamente no es decir todo el mundo sabe que los naturales son los números para contar 1, 2, 3, 4 el tema es que queremos ver qué propiedades a partir de los naturales podemos construir qué cosas se pueden analizar",contenido de la clase
+276,1481.022,1482.543, Y uno de ellos es el principio de inducción.,contenido de la clase
+277,1483.043,1483.904,El demostrar fórmula.,contenido de la clase
+278,1483.924,1486.985,"Porque de repente usted le dice, ya deduzco la fórmula, pero ahora demuéstrala.",contenido de la clase
+279,1490.286,1492.467,"Porque no basta con una conjetura, digamos.",contenido de la clase
+280,1492.487,1494.168,Ahora trate de demostrar esa conjetura.,contenido de la clase
+281,1495.668,1498.61,"Usted voy a vaticinar algo, bueno, pero tiene que demostrarlo.",contenido de la clase
+282,1500.531,1503.735," Si usted va a hacer una investigación, también, ¿no es cierto?",contenido de la clase
+283,1504.436,1506.057,Tiene que probar sus hipótesis.,contenido de la clase
+284,1506.138,1508.74,"Usted va a plantear hipótesis cuando haga una investigación, ¿no es cierto?",contenido de la clase
+285,1508.801,1511.644,"Se presenta su proyecto de título, haga una investigación, por ejemplo.",contenido de la clase
+286,1512.305,1513.886,Usted va a plantear hipótesis.,contenido de la clase
+287,1513.926,1515.188,"Yo quiero, esta es mi hipótesis.",contenido de la clase
+288,1515.208,1516.89,"Bueno, usted tiene que verificar que se cumple.",contenido de la clase
+289,1518.871,1523.872," O decir, no, no se cumple lo que yo supuse, lo que yo supuse en realidad hicimos esto y no se cumplió.",contenido de la clase
+290,1524.413,1527.433,Eso es parte del relacionamiento científico.,contenido de la clase
+291,1527.453,1530.394,"O sea, no basta con conjeturar, decir, no, no va a pasar esto.",contenido de la clase
+292,1531.174,1531.955,"Bueno, pruébelo.",contenido de la clase
+293,1532.455,1534.215,Sobre todo con el tema de los puertos ejemplos.,contenido de la clase
+294,1536.396,1542.397,"Es como decir, mire, yo me paré en esta esquina y me puse a contar los pájaros que pasaban.",contenido de la clase
+295,1542.417,1544.598,Y me di cuenta de que,contenido de la clase
+296,1545.838,1548.581, Pasaron 500 pájaros y todos eran blancos.,contenido de la clase
+297,1550.904,1553.426,"Entonces, aquí puros pájaros blancos.",contenido de la clase
+298,1554.527,1555.308,Es una conjetura.,contenido de la clase
+299,1557.21,1559.292,Y a lo mejor pasaron 10.000 pájaros blancos.,contenido de la clase
+300,1559.312,1562.336,A lo mejor pasaron un millón de pájaros y todos eran blancos.,contenido de la clase
+301,1562.456,1563.597,Y de repente pasó uno negro.,contenido de la clase
+302,1563.977,1564.818,Y se le cayó la teoría.,contenido de la clase
+303,1567.241,1576.049," Por eso uno tiene que probar, o sea, no basta con hacer supuestos de situaciones, sino que uno tiene que esas supuestos probarlos de alguna manera o ver cómo uno justifica.",contenido de la clase
+304,1576.85,1588.801,"Entonces, hablaba de eso, o sea, los naturales más allá, que uno sabe que el 1, el 2, el 3 y el 4, lo que uno dice, mire, hay conjuntos inductivos, hay muchos conjuntos inductivos.",contenido de la clase
+305,1591.323,1597.805," Pero si uno se va dando cuenta, todos estos conjuntos inductivos son mucho mayores.",contenido de la clase
+306,1602.126,1609.008,"Por ejemplo, si uno maneja el conjunto del 1 cerrado al infinito, también una recta red, un intervalo.",contenido de la clase
+307,1609.868,1614.029,"Es un intervalo, es un intervalo, a diferencia de acá que son puros puntos.",contenido de la clase
+308,1615.029,1620.55," Esto aquí, ustedes dicen, vamos a tomar todos los valores del 1 para el 2, pero acá están todos, están todos incluidos.",contenido de la clase
+309,1621.491,1634.194,"O sea, los reales, todos los reales, o sea, los racionales, los irracionales, los enteros están también, pero están todas las fracciones, el 1 medio, el 1 cuarto, todos los decimales periódicos, la raíz del 2, la raíz del 3, todos están metidos ahí.",contenido de la clase
+310,1635.214,1637.295,"En cambio aquí arriba, por ejemplo, si yo tomara del...",contenido de la clase
+311,1640.456,1643.457," En esta recta que yo he dibujado, pero acá son puros puntos, no.",contenido de la clase
+312,1643.897,1646.118,"Aquí, por ejemplo, el 0,5 no existe.",contenido de la clase
+313,1647.058,1649.759,Aquí existen solamente estos colores que yo estoy pintando acá.,contenido de la clase
+314,1651.119,1651.919,Los otros no están.,contenido de la clase
+315,1654.46,1654.74,Entonces...,contenido de la clase
+316,1660.062,1678.43, y ese también es inductivo porque cuál es la condición del conjunto bueno si yo tomo un elemento en el intervalo uno infinito lo que yo estoy diciendo es que ese elemento debe ser mayor o igual que 1 entonces el 1 está en D,contenido de la clase
+317,1681.552,1688.8," 1 pertenece a D, y si usted toma un elemento en D, como decía recién, significa que es mayor que 1.",contenido de la clase
+318,1691.563,1698.831,"Si le sumamos 1 en ambos lados, entonces el que sigue, el n más 1, va a tener que ser mayor o igual que 2.",contenido de la clase
+319,1702.394,1724.102, por obligación y como 2 es mayor o igual que 1 entonces uno concluye que con mayor razón el n más 1 es mayor o igual que 1 por lo tanto el n más 1 pertenece a d así que luego el d inductivo,contenido de la clase
+320,1729.404,1733.447, Entonces acá hay dos conceptos que son importantes.,contenido de la clase
+321,1733.507,1743.553,"Bueno, más allá de la teoría de conjunto, el que pertenezca al 1 y que cada sucesor de cualquier número del conjunto también esté dentro del conjunto.",contenido de la clase
+322,1743.613,1745.674,Y eso le va a dar una secuencia a lo que queremos hacer.,contenido de la clase
+323,1748.216,1753.661," Entonces yo les mencionaba recién, bueno, les preguntaba a todos qué significaba intersectar conjuntos.",contenido de la clase
+324,1755.262,1759.186,Y me decían que la intersección era de aquellos elementos que estaban repetidos.,contenido de la clase
+325,1759.947,1766.813,"Entonces mi pregunta era ahora, si yo tomaba un subconjunto, un subconjunto significa un conjunto que está dentro de otro conjunto.",contenido de la clase
+326,1767.313,1778.741," Y si usted hace una intersección de un subconjunto, donde uno es el subconjunto, la intersección, o sea, lo que se repite, siempre es el conjunto más pequeño.",contenido de la clase
+327,1780.182,1780.903,El más pequeño.,contenido de la clase
+328,1782.524,1792.451,"Y después dice, mire, si yo le meto otro conjunto más chiquitito todavía, entonces la intersección de los tres es siempre el más pequeño.",contenido de la clase
+329,1792.471,1792.591,¿Sí?,otra interaccion
+330,1794.052,1812.748," Entonces, si usted compara, por ejemplo, a ver, aquí hay tres puntos nomás, pero por tomar los tres que tenemos, o sea, si yo miramos el menos dos infinito, si miramos los enteros, si miramos el intervalo del uno infinito y lo comparásemos con los naturales,",contenido de la clase
+331,1815.51,1816.191, ¿Quién es más grande?,fomento de la participacion
+332,1819.113,1820.033,¿O quién es más chico?,fomento de la participacion
+333,1823.415,1825.057,"Que es, comillas, ¿no es cierto?",contenido de la clase
+334,1825.197,1828.459,"Es el más pequeño, comillas porque son conjuntos infinitos, ¿ya?",contenido de la clase
+335,1829.099,1833.983,"Uno que nada más sea más chido porque tiene menos elementos, no sabemos eso porque no lo podemos contar, ¿de acuerdo?",contenido de la clase
+336,1834.483,1835.923," Entonces uno habla, comillas, del menor.",contenido de la clase
+337,1835.943,1844.165,"Entonces si dijera, mire, yo tengo el intervalo del menos 2 al infinito, tengo acá el conjunto Z, tengo acá el 1 infinito, y ahora voy a tomar los naturales.",contenido de la clase
+338,1845.366,1849.267,"¿Quién, comillas, es el más pequeño de todos esos?",fomento de la participacion
+339,1849.387,1849.867,Los naturales.,contenido de la clase
+340,1850.327,1850.667,¿De acuerdo?,contenido de la clase
+341,1851.407,1853.548,¿Y qué pasa si intersecto todos esos conjuntos?,fomento de la participacion
+342,1854.148,1855.288,¿Quién va a quedar entonces?,fomento de la participacion
+343,1855.788,1856.349, Los naturales.,contenido de la clase
+344,1857.069,1857.449,¿De acuerdo?,contenido de la clase
+345,1858.35,1865.055,"Entonces, de todos los conjuntos inductivos que existen, los naturales es el más, comillas, el más chiquitito.",contenido de la clase
+346,1865.075,1871.5,"O sea, si usted intercepta a todos los conjuntos inductivos, le van a dar los naturales.",contenido de la clase
+347,1871.62,1875.643,Y así se definen los naturales de una manera distinta.,contenido de la clase
+348,1876.663,1878.425,"No decir, ah, uno, dos, tres, cuatro, no.",contenido de la clase
+349,1879.345,1884.987, Los naturales se definen como la intersección de todos los conjuntos inductivos.,contenido de la clase
+350,1885.467,1889.648,"Aquí hay dos cosas que son importantes, dos propiedades en todo caso que uno las puede mencionar.",contenido de la clase
+351,1896.89,1898.311,Si ahí ves un inductivo...,contenido de la clase
+352,1917.98,1925.505," Entonces, Aureum B y Ainter B también son inductivos.",contenido de la clase
+353,1936.919,1937.9," Ya, también son hindú.",contenido de la clase
+354,1951.456,1954.018," a ver, si definimos entonces",contenido de la clase
+355,1968.791,1970.493, Si definimos el siguiente conjunto.,contenido de la clase
+356,1984.064,1984.865,Lo llamamos conjunto I.,contenido de la clase
+357,1988.267,1995.733, Aquí es formado por todos los A tales que A es inductivo.,contenido de la clase
+358,2002.077,2011.839," O sea, aquí adentro de este saco, ahí adentro de este conjunto, voy a meter a todos los conjuntos que sean inductivos.",contenido de la clase
+359,2011.899,2012.919,Todos los que sean inductivos.,contenido de la clase
+360,2012.939,2025.622,"O sea, ahí adentro va a estar este intervalo, ahí adentro va a estar el Z, ahí adentro va a estar este intervalo de acá, y todos aquellos que verifiquen con la propiedad de ser inductivos.",contenido de la clase
+361,2025.702,2025.982,Todos.,contenido de la clase
+362,2027.182,2028.942,Incluyendo a los naturales.,contenido de la clase
+363,2034.927,2044.8," Entonces, el conjunto de los números naturales",contenido de la clase
+364,2055.892,2064.64, Se define como la intersección de todos los conjuntos inductivos.,contenido de la clase
+365,2089.211,2092.192, de todos los conjuntos industriales.,contenido de la clase
+366,2102.237,2114.525," Por ejemplo, si intersecta el menos 2 infinito que está ahí con el Z, con el 1 infinito y con cualquier conjunto, se empieza a tomar todos los elementos que van a estar en común.",contenido de la clase
+367,2115.326,2117.367,Todos ellos son los naturales.,contenido de la clase
+368,2123.93,2143.577, como se nota esto ya sabemos que los conjuntos N que son los naturales se define como la intersección de todos los conjuntos A tales que A pertenece al conjunto de los inductivos,contenido de la clase
+369,2145.719,2148.681, La intersección de todos los A que son inductivos.,contenido de la clase
+370,2148.961,2149.882,Eso estamos diciendo ahí.,contenido de la clase
+371,2150.022,2152.544,Esa es la escritura matemática.,contenido de la clase
+372,2152.584,2156.027,"Lo de arriba, lo que está escrito en símbolo abajo es lo que estamos definiendo arriba.",contenido de la clase
+373,2157.088,2161.472,N entonces es la intersección de todos los A que son inductivos.,contenido de la clase
+374,2162.553,2163.093,Así se escribe.,contenido de la clase
+375,2165.534,2167.775, Esta es otra forma de definir los naturales.,contenido de la clase
+376,2167.795,2173.357,"O sea, más allá de que uno sepa que los elementos son el 1, el 2, el 3, el 4, el 5, el 6, el 7.",contenido de la clase
+377,2175.558,2180.659,"Pero la idea de la inducción, de la inductividad, nace entonces a través de lo que hemos definido acá.",contenido de la clase
+378,2185.261,2188.342,"Por lo tanto, entonces, los naturales, como decía recién...",contenido de la clase
+379,2196.124,2206.326," Es el, y puedo decir comillas, menor de los conjuntos inductivos.",contenido de la clase
+380,2208.867,2209.907,Es el más pequeño de todos.,contenido de la clase
+381,2222.153,2227.456," Es el menor de los conjuntos inductivos, el más pequeño de los conjuntos.",contenido de la clase
+382,2227.476,2230.718,"De todos los inductivos nos trae el menor, porque insisto, menor entre comillas, porque...",contenido de la clase
+383,2232.559,2244.085," No podemos contar, el conjunto es infinito, imposible saber cuántos elementos tiene, pero uno intuitivamente puede decir si es más chico porque tiene menos elementos, aunque sean infinitos.",contenido de la clase
+384,2253.93,2258.013," Entonces, una cantidad de propiedades que uno puede verificar.",contenido de la clase
+385,2258.033,2265.219,"Entonces, a partir de los conjuntos inductivos, nace este principio que uno llama el principio de inducción.",contenido de la clase
+386,2266.821,2275.568,Y la gracia que tiene este principio de inducción es justamente probar una cierta propiedad para todos los valores naturales.,contenido de la clase
+387,2278.811,2289.298," Y lo que uno usa, usa justamente este concepto de tener este, comillas, primer elemento que verifica la condición y que después todos los sucesores de él también la verifican.",contenido de la clase
+388,2290.659,2295.542,"Es una manera de generar, pero yo decía, bueno, ¿cómo pruebo, por ejemplo, algo sin mi conjunto de infinitos?",contenido de la clase
+389,2295.562,2302.687,"O sea, si usted se acuerda, cuando habíamos problemas de cuantificador, el para todo, o el existe, pero particularmente cuando es el para todo,",contenido de la clase
+390,2303.848,2307.572, Cuando dice que hay que probar que todos los elementos cumplen con una cierta característica.,contenido de la clase
+391,2307.592,2312.077,"Y si el conjunto es infinito, usted no tiene cómo probarlo uno por uno.",contenido de la clase
+392,2312.557,2316.141,"O sea, si el conjunto tiene tres elementos, usted agarra una tablita y prueba la propiedad.",contenido de la clase
+393,2319.184,2324.409,"Si usted dice, por ejemplo, en los reales, mire, yo quiero probar que x cuadrado más uno es mayor que cero.",contenido de la clase
+394,2325.63,2340.971, a lo mejor tratar de argumentar de alguna manera posible que permita probar para todo X en R por ejemplo se cumple eso entonces tengo que buscar una manera de argumentar donde yo involucre a todos los reales porque son infinitos,contenido de la clase
+395,2342.372,2348.095," Ah, pero el profe diría que si usted toma el 1 y le eleva al cuadrado y le suma y le da 2, es positivo.",contenido de la clase
+396,2348.255,2350.116,"Ya, pero el 1.",contenido de la clase
+397,2350.176,2354.037,"No, es que yo tomé el 3 y lo elevé al cuadrado y después le sumé 1 y me dio 10.",contenido de la clase
+398,2354.498,2356.439,"Ya, ok, el 1 y el 3.",contenido de la clase
+399,2358.319,2360.22, Le quedan infinitos más que probar todavía.,contenido de la clase
+400,2361.48,2363.52,"Ah, aquí yo tomé el menos 2, ya, tiene 3.",contenido de la clase
+401,2363.8,2371.322,"Aquí tomé el menos 1 medio, medio, ya, medio rayado, medio, ya tiene 5, pero son infinitos.",contenido de la clase
+402,2373.123,2376.423,No puede irlos probando uno por uno porque jamás va a terminar de hacerlo.,contenido de la clase
+403,2376.463,2384.045,Entonces usted tiene que buscar una estrategia que le permita demostrarlos para todos sin tener que estar probando los uno por uno.,contenido de la clase
+404,2384.805,2386.786,"Esa es la idea, digamos, cuando uno hace una demostración.",contenido de la clase
+405,2388.948,2392.253," Entonces, el concepto de la inducción, ¿qué dice?",contenido de la clase
+406,2392.313,2398.963,"Mire, yo verifico que se cumple el primer elemento de los naturales, yo verifico que cumple el uno.",contenido de la clase
+407,2400.465,2401.527,Verifico que cumple el uno.,contenido de la clase
+408,2402.548,2404.989," Entonces el 1 cumple, listo.",contenido de la clase
+409,2405.21,2405.99,Ya tengo listo el 1.,contenido de la clase
+410,2406.27,2408.552,Y después hago una prueba de la siguiente forma.,contenido de la clase
+411,2409.272,2416.136,"Asumo que yo agarro un N cualquiera, o sea, asumo que un N cualquiera que yo tome verifica la propiedad.",contenido de la clase
+412,2417.777,2419.178,La asumimos que la verifica.,contenido de la clase
+413,2419.958,2420.379,Cualquiera.,contenido de la clase
+414,2421.559,2426.703,Y lo que usted tiene que probar es que el sucesor de él también la cumple.,contenido de la clase
+415,2428.263,2432.265," O sea, si este R la verifica, yo pruebo que el que sigue la cumple.",contenido de la clase
+416,2433.125,2438.307,"Y si usted verifica eso, que todos los sucesores cumplen, entonces, ¿qué significa?",contenido de la clase
+417,2438.347,2445.169,"Como usted ya probó el 1, el sucesor del 1 tiene que cumplir, porque usted ya probó que todos los sucesores cumplen.",contenido de la clase
+418,2445.83,2448.47,"Pero ya que verificó el 1, entonces, ¿cuál es el sucesor del 1?",contenido de la clase
+419,2448.851,2448.911,El 2.,contenido de la clase
+420,2450.411,2470.528, cumple por qué porque éste ya provoca el sucesor cumple y si cumple el 2 cumple el sucesor el 3 y si cumple el 3 cumple el sucesor el 4 y si cumple el 4 cumple el sucesor el 5 y ya está en todo y ahí usted los prueba todos los naturales los naturales no los enteros no los reales los naturales en eso consiste el principio de inducción,contenido de la clase
+421,2473.991,2477.874," Eso es lo que uno trata de hacer cuando hace inducción, es eso.",contenido de la clase
+422,2493.008,2493.148, Gracias.,otra interaccion
+423,2519.45,2541.199, entonces la inducción matemática es un proceso un procedimiento que permite demostrar,contenido de la clase
+424,2552.104,2561.849, que permite demostrar proposiciones de la siguiente forma ¿quiere una proposición?,contenido de la clase
+425,2561.869,2563.01,¿quiere una proposición?,fomento de la participacion
+426,2563.09,2569.335, ¿Qué es lo que era una preposición?,fomento de la participacion
+427,2569.355,2569.415,¿Ah?,otra interaccion
+428,2569.435,2570.216,¿Qué era una preposición?,fomento de la participacion
+429,2572.497,2574.099,"¿Qué era una preposición, Cristian?",fomento de la participacion
+430,2574.619,2575.72,"¿Qué era una preposición, Cristian?",fomento de la participacion
+431,2592.753,2593.614, ¿Quiere una proposición?,fomento de la participacion
+432,2600.361,2601.181,¿Quiere una proposición?,fomento de la participacion
+433,2603.223,2606.126,Es lo primero que le enseñaron cuando hizo fundamento de matemática.,contenido de la clase
+434,2609.909,2612.492, ¿Qué es una proposición?,contenido de la clase
+435,2612.552,2616.275,"Una propuesta, nada que ver.",otra interaccion
+436,2616.295,2621.019,No es una propuesta.,contenido de la clase
+437,2625.983,2628.504, ¿Qué es una proposición?,fomento de la participacion
+438,2640.15,2642.751,"Si digo hola, ¿es una proposición?",fomento de la participacion
+439,2643.772,2644.052,¿Por qué?,fomento de la participacion
+440,2644.712,2645.153,¿Por qué no?,refuerzo positivo
+441,2646.553,2646.853,¿Por qué no?,refuerzo positivo
+442,2648.775,2649.175, Pero ¿por qué no?,refuerzo positivo
+443,2650.938,2651.298,¿Por qué no?,refuerzo positivo
+444,2652.76,2653.461,"Yo dije, hola.",contenido de la clase
+445,2653.922,2654.903,¿Por qué no una proposición?,fomento de la participacion
+446,2661.773,2662.193,Si yo digo...,fomento de la participacion
+447,2663.715,2664.815, ¿Vicente está durmiendo?,contenido de la clase
+448,2666.036,2667.776,¿Es buena proposición o no?,fomento de la participacion
+449,2668.497,2668.777,¿Por qué?,fomento de la participacion
+450,2668.797,2670.958,"Ah, bueno, ¿qué es una proposición entonces?",fomento de la participacion
+451,2671.938,2676.519,"No, no, no, sácame los propuestas y la hipótesis.",expectativas positivas
+452,2676.539,2677.64,¿Qué es una proposición?,fomento de la participacion
+453,2684.602,2685.964, Algo que puede ser falso o verdadero.,otra interaccion
+454,2686.024,2686.864,Exactamente.,refuerzo positivo
+455,2687.205,2693.77,"Una oración, una frase o sentencia en la cual usted puede establecer un único valor de verdad entre dos opciones, verdadero o falso.",contenido de la clase
+456,2693.81,2694.431,"O sea, un booleano.",otra interaccion
+457,2694.831,2699.756,"Ah, bueno, pues, bueno informático, el álgebra de la bola es importante, ¿no?",refuerzo positivo
+458,2700.837,2704.079,"Ya, pues, ustedes van a hacer después matemáticas discretas más adelante.",contenido de la clase
+459,2705.38,2705.501, Ya.,otra interaccion
+460,2707.062,2708.603,Álgera de Bull.,otra interaccion
+461,2708.643,2709.163,Bullia.,otra interaccion
+462,2709.203,2710.004,Falso verdadero.,otra interaccion
+463,2710.244,2711.645,"Ah, álgera de Bull.",otra interaccion
+464,2711.665,2714.368,"Pero falso verdadero, los 1 y 0, por ejemplo, los códigos 1 y 0.",contenido de la clase
+465,2715.448,2716.91,"También, encendido, apagado.",contenido de la clase
+466,2716.93,2720.172,Acuérdense que vimos circuitos lógicos también en álgeras.,contenido de la clase
+467,2721.333,2726.135," Entonces, cuando yo hago una proposición, ¿qué puede ser?",contenido de la clase
+468,2726.255,2728.315,¿Verdadero o puede ser falso?,contenido de la clase
+469,2728.956,2730.136,No tengo otra alternativa.,contenido de la clase
+470,2730.936,2736.018,"Pero aquí le agregamos entonces un cuantificador, que es el cuantificado universal, que es el para todo.",contenido de la clase
+471,2738.519,2740.52,Y si yo quiero demostrar que esto es cierto...,contenido de la clase
+472,2742.541,2751.949," Lo que tengo que verificar entonces es que esta expresión, que se dice llamada la función funcional P, que depende de la variable n, debe cumplirse para todos los naturales.",contenido de la clase
+473,2753.25,2753.53,Todos.,contenido de la clase
+474,2753.65,2757.273,"O sea, para el 1, para el 2, para el 3, para el 4, para el 5, para el 6, para el 7, para el 8, para el 9, para el 10.",contenido de la clase
+475,2758.074,2758.434,Me cansé.,contenido de la clase
+476,2758.514,2759.355,Para todos los que siguen.,contenido de la clase
+477,2763.779,2764.159,¿Qué es?,contenido de la clase
+478,2765.4,2777.064, despertó acá tu bien me parece ya ahora que despertó me va a preguntar yo entonces no entendía por qué explicarle y eso fue hace como 10 años atrás,otra interaccion
+479,2787.487,2788.608, Puede ser como cinco pizarras.,otra interaccion
+480,2788.668,2790.63,"Pero es obvio que el 2 es mayor que 1, ¿no?",otra interaccion
+481,2790.71,2791.53,"El 2 es mayor que 1, ¿no?",otra interaccion
+482,2791.77,2792.611,El 2 es mayor que 1.,otra interaccion
+483,2792.751,2793.452,Eso fue lo que puse.,otra interaccion
+484,2793.472,2794.713,Se llama propiedad transitiva.,contenido de la clase
+485,2809.043,2811.464, Entonces hay que probarlo para todos los naturales.,contenido de la clase
+486,2814.566,2815.426,"Ahora, ¿cómo se hace?",contenido de la clase
+487,2815.466,2817.427,¿Cuál es el razonamiento para probar?,fomento de la participacion
+488,2818.848,2819.168,¿Cómo se hace?,fomento de la participacion
+489,2829.813,2834.296, Entonces uno va justamente a hacer este mismo razonamiento de los conjuntos inductivos.,contenido de la clase
+490,2852.889,2853.829,¿Qué vamos a hacer primero?,contenido de la clase
+491,2853.869,2854.53,Lo que yo decía.,contenido de la clase
+492,2854.57,2857.492,¿Qué vamos a hacer?,contenido de la clase
+493,2861.216,2873.251, lo que usted quiere demostrar es esta función proposicional que tiene acá esto va a ser una función proposicional que significa alguna propiedad en particular y yo quiero probar que se verifica para todos los números naturales todos,contenido de la clase
+494,2874.552,2877.133," Vale decir que si yo reemplazo el n por 1, se verifica.",contenido de la clase
+495,2877.193,2878.713,"Si reemplazo el n por 2, se verifica.",contenido de la clase
+496,2878.753,2880.293,"Si reemplazo el n por 3, se verifica.",contenido de la clase
+497,2880.353,2882.154,"Si reemplazo el n por 4, se verifica.",contenido de la clase
+498,2882.454,2884.174,"Si reemplazo el n por 5, se verifica.",contenido de la clase
+499,2884.214,2886.635,"Si reemplazo el n por 40, se verifica.",contenido de la clase
+500,2886.675,2888.495,"Si reemplazo el n por 100, se verifica.",contenido de la clase
+501,2888.935,2891.436,Pero debo probarlos para todos.,contenido de la clase
+502,2892.936,2894.216,Y eso es imposible.,contenido de la clase
+503,2894.297,2899.198,No puedo estar evaluando uno por uno porque los naturales son un conjunto que es infinito.,contenido de la clase
+504,2902.099,2904.841, Por eso uno tiene que buscar una estrategia de prueba.,contenido de la clase
+505,2905.001,2909.645,"O sea, una forma que me permita hacer la prueba con todos, sin evaluarlos todos.",contenido de la clase
+506,2910.625,2911.226,Sin evaluarlos.,contenido de la clase
+507,2912.067,2913.107,Y ese es el principio de introducción.,contenido de la clase
+508,2915.95,2916.31,Entonces...,contenido de la clase
+509,2929.5,2957.752, entonces lo primero que usted va a hacer es lo siguiente se verifica entonces que la función proporcional y ahí le llamamos Pn es entonces válida o verdadera,contenido de la clase
+510,2959.392,2972.719," para n igual 1 si, se dio reemplazo en 1",contenido de la clase
+511,2975.281,2983.33," Lo que estamos diciendo entonces es decir que si la función puede funcionar pero usted la reemplaza en igual 1, a usted le da algo que es cierto.",contenido de la clase
+512,2984.271,2993.302,"Entonces usted, recordando los naturales, y ahora vamos a lo básico, estos son los naturales,",contenido de la clase
+513,2994.503,3012.402, el infinito para allá sigue mucho entonces tiene esa propiedad y dice ya la verifique para el 1 y se me cumplió entonces este elemento de aquí está listo como dicen ustedes está verificado,contenido de la clase
+514,3014.223,3014.643, ¿Está listo?,contenido de la clase
+515,3016.524,3018.985,"Yo podría probar el 2, podría hacerlo uno por uno, pero no es la idea.",contenido de la clase
+516,3019.005,3020.746,No es la idea que usted lo haga uno por uno.,contenido de la clase
+517,3022.146,3025.308,"Ese es el primer paso, que se cumple para el primer.",contenido de la clase
+518,3025.688,3030.81,"Y el segundo paso es verificar, y ahí usted hace un supuesto.",contenido de la clase
+519,3031.17,3037.533,"Suponiendo que se cumple para un n cualquiera, yo quiero probar que el que siga ese también cumple.",contenido de la clase
+520,3038.213,3039.474,Pero ahí usted hace un supuesto.,contenido de la clase
+521,3044.596,3055.303, se supone como verdadero se supone que P es verdadero,contenido de la clase
+522,3062.267,3087.133, Y se debe demostrar para todos los sucesores B.,contenido de la clase
+523,3098.842,3102.506," La mejor manera de hacerlo es hacerlo no así, tal cual.",contenido de la clase
+524,3102.586,3104.729,"En el fondo estamos diciendo, mire, para todo n en n...",contenido de la clase
+525,3107.951,3130.368," p de n implica el p valor en n más 1 el fondo sería tomarlo de esa manera eso no se ve muy bonito pero esa es la manera de asimilar esta es la hipótesis, la tesis, una implicancia bueno, asumo que este es variable verdadero y debo demostrar para el que sigue entonces uno lo que hace es lo siguiente ¿ya?",contenido de la clase
+526,3131.208,3154.62, uno no hace esto sino que lo hace de la siguiente manera de una forma más tradicional de hacerlo entonces uno dice bueno se asume válido la función proporcional p de n para un n igual a k,contenido de la clase
+527,3159.543,3167.947, Acá aparece un natural.,contenido de la clase
+528,3168.147,3170.948,Y después entonces se demuestra.,contenido de la clase
+529,3174.71,3181.893,"Y se demuestra, se asume valio, se asume una hipótesis.",contenido de la clase
+530,3181.933,3183.594,Esto se llama hipótesis inductiva.,contenido de la clase
+531,3193.48,3208.752, y se demuestra para un n igual k más 1 ese va a ser el procedimiento lo que más se hace digamos yo asumo que cualquier natural k en z k en n entonces,contenido de la clase
+532,3216.598,3218.601, Yo supongo que para cualquier caso se verifica.,contenido de la clase
+533,3231.06,3243.603," Entonces, bueno, la lógica de esto es eso, es la siguiente, o sea, yo asumo que, si es que asumo, como hipótesis, que se cumple para cualquier numerito, yo demuestro que se cumple para el que sigue.",contenido de la clase
+534,3243.643,3249.745,"Si eso es cierto, entonces lo que yo estoy diciendo es que todos los sucesores de cualquier natural cumplen.",contenido de la clase
+535,3251.266,3263.837," Entonces, como cumple cualquier sucesor, y usted ya verificó el 1, entonces digo, mire, si n igual k se verifica, entonces verifico para el que sigue.",contenido de la clase
+536,3265.339,3265.619,¿De acuerdo?,contenido de la clase
+537,3265.639,3267.921,Eso es lo que estamos diciendo.,contenido de la clase
+538,3270.323,3271.403, Pero usted ya verificó el 1.,contenido de la clase
+539,3272.884,3279.426,"Entonces, si eso es cierto, entonces si K vale 1, entonces te prueba para el 2.",contenido de la clase
+540,3282.968,3284.088,Y esto como un siglo.,contenido de la clase
+541,3285.709,3290.291,"Se cumple el 2, entonces el 2 se cumple el 2, entonces se cumple el 3.",contenido de la clase
+542,3290.891,3291.231,¿Por qué?,contenido de la clase
+543,3291.672,3294.573,"Porque si cumple un número, cumple todos los sucesores de ese número.",contenido de la clase
+544,3295.293,3301.394," Como usted ya estaba listo, porque usted ya lo había verificado, entonces yo metí el 1, y dice la realidad, se cumple para el 2.",contenido de la clase
+545,3302.795,3305.115,"Como se cumple para el 2, se cumple para el 3.",contenido de la clase
+546,3305.595,3307.496,"Como se cumple para el 3, se cumple para el 4.",contenido de la clase
+547,3307.556,3310.817,"Como se cumple para el 4, se cumple para el 5, para el 5, para el 6, y así.",contenido de la clase
+548,3310.897,3314.938,Y usted va a estar probando todo.,contenido de la clase
+549,3314.958,3319.259,¿Qué distingue esto de los métodos de demostración normales que se han enseñado antes?,otra interaccion
+550,3319.339,3320.879,"Por ejemplo, el método directo.",otra interaccion
+551,3320.939,3324.24,"Porque el método directo es tomar una expresión, desarrollarla y llegar a otra.",contenido de la clase
+552,3325.52,3347.511, es un método directo por ejemplo para una fórmula pero en la cual esa forma de probar es cuando tú toma esa expresión y la desarrolla el método de indirecto contra recibe con lo mismo pero tomar las negaciones de los alimentos,contenido de la clase
+553,3349.513,3354.139, Acá lo que estamos dando a probar es que se verifica en todo un conjunto los naturales.,contenido de la clase
+554,3354.78,3357.544,No es una propiedad así como el cuadrado del binomio.,contenido de la clase
+555,3364.834,3387.95, y uno quiere lo que aprovecha es demostrar algunas conjeturas que son importantes porque las van a usar más de alguna botella y no solo en este curso sino que después en cálculo integral y serie por ejemplo en serie van a volver a tomar esto mismo y en algún momento va a haber ciertas fórmulas que usted va a tener que utilizar porque tiene que manejarla pero de donde salen las fórmulas como se demuestran por ejemplo,contenido de la clase
+556,3391.012,3391.172, Gracias.,otra interaccion
+557,3412.61,3414.412, Los más usuales son las sumas.,contenido de la clase
+558,3414.993,3417.296,"Perdón, aquí borré el 1 ahí.",contenido de la clase
+559,3427.203,3438.588, Esta es la fórmula más conocida en los naturales.,contenido de la clase
+560,3461.863,3468.409, estos son resultados que van a usar mucho esto se conoce como la suma de los primeros naturales,contenido de la clase
+561,3473.852,3476.454, Esto es la suma de los primeros N naturales.,contenido de la clase
+562,3476.854,3485.499,"Entonces estamos demostrando aquí, estamos pidiendo probar, que para calcular la suma de los N primeros naturales, yo lo puedo hacer con esa fórmula que está acá al lado.",contenido de la clase
+563,3494.384,3500.669," La suma de los N primeros naturales, entonces se puede determinar con la fórmula que está ahí al aire.",contenido de la clase
+564,3511.516,3537.756, se llama la suma de los primeros n naturales la idea es que si yo quiero usted podría sumar lo que nosotros estamos diciendo es que esta fórmula me permite calcular la suma en vez de estar sumando uno por uno yo puedo trabajar la forma por ejemplo si yo quiero sumar del 1 al 6,contenido de la clase
+565,3541.339,3544.921," Claro, es una suma chiquitita, pero sumamos que suma hasta el 2 millones.",contenido de la clase
+566,3546.902,3554.687,"Pero, por ejemplo, para ponerlo en un número pequeño, si sumamos lo dice los 6 millones de cargos, usted no podría sumar a mano, dice 1 más 2, 3, 3 más 3, 6, 6 más 4, 10, 10 más 5, 15, y eso da 21.",contenido de la clase
+567,3561.471,3576.287," sumado a mano pero si uso la fórmula del lado la fórmula que está al otro lado esta, dice para n igual 6 porque ese fue el último n el n es el último número que estoy sumando yo digo esto es 6",contenido de la clase
+568,3577.949,3599.214, por 6 más 1 sobre 2 entonces si yo en la fórmula reemplazo el último número entonces me queda 6 por 7 dividido en 2 y eso da 21 entonces en vez de estar 1 más 2 más 3 más 4 asomándolo 1 por 1,contenido de la clase

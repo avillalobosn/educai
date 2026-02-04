@@ -1,0 +1,22 @@
+\section{Solución Propuesta}
+\label{sec:SP}
+
+Para abordar la problemática descrita, este trabajo de título propone el uso de un pipeline compuesto de herramientas basadas en Deep Learning, como son las ASR para la transcripción de lo dicho por el profesor (ver ~\ref{ssc:asr}), y las LLMs para clasificarlos en varias categorías predefinidas (ver~\ref{ssc:clasif}, \ref{ssc:LLM}).
+
+El sistema propuesto seguirá un pipeline de tres etapas principales:
+\begin{enumerate}
+    \item \textbf{Transcripción de Audio a Texto:} Se utilizarán modelos de Reconocimiento Automático del Habla (ASR, por sus siglas en inglés) para convertir el audio de las clases grabadas en texto plano, divididas en oraciones. 
+    \item \textbf{Clasificación de Interacciones Verbales:} Se aplicarán Large Language Models, los cuales actuaran como clasificadores de texto, para analizar las oraciones y etiquetarlas basado en lo que se indica Portafolio Docente (ej. "Promoción de la participación"). 
+    \item \textbf{Evaluación y Validación de los Modelos:} El rendimiento de los modelos usados se medirá comparando sus clasificaciones automáticas con las anotaciones realizadas por el autor de este documento en un conjunto de datos de clases remediales de Verano (ver ~\ref{ssc:dataset-audio-profesor}). Se utilizarán métricas estándar como la precisión (accuracy), F1-score y recall para cuantificar su efectividad y fiabilidad. Además, se realizará una comparación directa entre los modelos para determinar cuál presenta un mejor desempeño relativo bajo los mismos criterios de evaluación.
+    %\item \textbf{Mejora del prompt:} Usando como base el \textbf{Chain-of-Thought} generados por los modelos con tal capacidad (en especial \textit{gpt-oss-20b} \cite{openai2025gptoss120bgptoss20bmodel}), se harán mejoras al prompt base. Posteriormente, se ejecutarán nuevamente los pasos 2 y 3 con el nuevo prompt.
+\end{enumerate}
+% agregar parte para enfatizar probar la eficacia de los modelos
+\subsection{Importancia del trabajo}
+\label{ssec:IT}
+
+La implementación exitosa de este proyecto representa una contribución significativa en varias dimensiones clave:
+\begin{itemize}
+    \item \textbf{Exploración de LLMs en la Categorización Educativa:} Este trabajo permite evaluar de manera sistemática el potencial de los Large Language Models (LLMs) como clasificadores de interacciones verbales en el aula, un ámbito en el que su aplicación aún es incipiente. Su análisis aportará evidencia empírica sobre la eficacia, limitaciones y ventajas de estas tecnologías frente a enfoques tradicionales.
+    \item \textbf{Aporte a la Formación y Evaluación Docente:} La automatización del análisis de interacciones ayudara a transformar los procesos de retroalimentación, haciéndolos más eficientes, objetivos y escalables. Los docentes podrían recibir un análisis detallado de sus prácticas pedagógicas en mucho menos tiempo, facilitando la reflexión crítica y la mejora continua. Así mismo, podría apoyar a los programas de formación inicial y continua de profesores, ofreciendo un método basado en evidencia para el desarrollo de competencias comunicativas en el aula.
+    \item \textbf{Relevancia para el Contexto Nacional:} Evaluar el desempeño de los LLMs en el contexto chileno es clave para determinar su capacidad de adaptación a las particularidades lingüísticas, los modismos y las dinámicas culturales propias del aula local. Esta validación permitirá establecer si estas tecnologías, desarrolladas principalmente en otros entornos, mantienen su eficacia en Chile o requieren ajustes específicos para alcanzar un nivel de precisión y aplicabilidad adecuado en el sistema educativo nacional.
+\end{itemize}

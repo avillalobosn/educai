@@ -1,0 +1,9 @@
+\section{Pruebas y experimentación}
+\label{sc:pruebas-experimentacion}
+Con el objetivo de validar el funcionamiento de los modelos mencionados en la subsección ~\ref{sc:tecnicas_analisis}, se diseñaron una serie de experimentos ejecutados en la plataforma \textbf{Kaggle}. Las pruebas permitieron verificar tanto el proceso de inferencia como la capacidad del modelo para clasificar interacciones docentes en las categorías previamente definidas. 
+Para presentar los resultados de manera estructurada, esta sección se divide en tres subsecciones: la primera aborda los experimentos realizados con modelos que poseen capacidades de \textit{Chain-of-Thought} (CoT)~\ref{ssc:pruebas-experimentacion-cot}; la segunda, aquellos ejecutados sin dichas capacidades~\ref{ssc:pruebas-experimentacion-sin-cot}; y la tercera, dedicada al modelo \textbf{gpt-oss-20b}~\ref{ssc:pruebas-experimentacion-gpt}, el cual se ejecutó localmente mediante \textbf{Ollama}, dado que se encuentra cuantizado en formato \textbf{MXFP4}.
+
+\input{resultados/experimentacion/exp_cot.tex}
+\input{resultados/experimentacion/exp_sin_cot.tex}
+\input{resultados/experimentacion/exp_gpt.tex}
+\newpage

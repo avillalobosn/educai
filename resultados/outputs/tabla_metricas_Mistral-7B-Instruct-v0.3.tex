@@ -1,0 +1,20 @@
+Durante la limpieza de datos y posterior a la normalización de datos (ver ~\ref{sc:analisis-de-resultados}), se identificaron y excluyeron \textbf{9 instancias} cuyas etiquetas no pertenecían a las categorías válidas, con el fin de garantizar la consistencia del análisis.
+
+\begin{table}[H]
+\centering
+\caption{Métricas por categoría - Mistral-7B-Instruct-v0.3}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Categoría} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} & \textbf{Support} \\ \hline
+Contenido de la clase & 0.8370 & 0.2763 & 0.4154 & 409 \\
+Expectativas positivas & 0.0000 & 0.0000 & 0.0000 & 4 \\
+Fomento de la participacion & 0.1155 & 0.7069 & 0.1985 & 58 \\
+Otra interaccion & 0.3000 & 0.1277 & 0.1791 & 47 \\
+Refuerzo positivo & 0.1333 & 0.1538 & 0.1429 & 13 \\
+\hline
+\textbf{Accuracy} & \multicolumn{4}{c}{0.3051 (531)} \\
+\textbf{Macro avg} & 0.2772 & 0.2529 & 0.1872 & 531 \\
+\textbf{Weighted avg} & 0.6872 & 0.3051 & 0.3610 & 531 \\ \hline
+\end{tabular}
+\label{tab:metricas_Mistral-7B-Instruct-v0.3}
+\end{table}

@@ -1,0 +1,54 @@
+% mostrar los resultados conseguidos!
+{
+\newcommand{\model}{Mistral-7B-Instruct-v0.3}
+\subsection*{Resultados del modelo \textbf{\model}}
+
+\subsubsection*{Métricas de tiempo}
+Se midió el tiempo de ejecución necesario para que el modelo generara el razonamiento (\textit{CoT}) y la respuesta.  
+La Figura \ref{fig:tiempo_distribucion_\model} muestra la distribución de estos tiempos y permite identificar la tendencia central y la dispersión. Por otro lado, la Figura \ref{fig:boxplot_\model} presenta un \textit{boxplot} que ayuda a visualizar la presencia de posibles valores atípicos en los tiempos de respuesta.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/metricas_tiempo_\model.png}
+        \caption{Distribución de tiempos de respuesta del modelo \model}
+        \label{fig:tiempo_distribucion_\model}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/boxplot_tiempo_\model.png}
+        \caption{Boxplot de tiempos de respuesta del modelo \model}
+        \label{fig:boxplot_\model}
+    \end{subfigure}
+    \caption{Análisis de tiempos de respuesta del modelo \textbf{\model}}
+    \label{fig:tiempo}
+\end{figure}
+
+\subsubsection*{Heatmap de métricas}
+Se construyó un \textit{heatmap} de la matriz de confusión para analizar el desempeño del modelo \model en cada categoría.  
+La Figura \ref{fig:heatmap_\model} muestra la intensidad de aciertos y errores, mientras que la Tabla \ref{tab:metricas_\model} resume métricas como precisión, exhaustividad (\textit{recall}) y F1-score.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/heatmap_confusion_\model.png}
+    \caption{Heatmap de la matriz de confusión para el modelo \model}
+    \label{fig:heatmap_\model}
+\end{figure}
+
+\input{resultados/outputs/tabla_metricas_\model.tex}
+
+\subsubsection*{Distribución de etiquetas}
+Finalmente, se comparó la distribución de etiquetas entre el dataset manual y el generado por el modelo \model, lo cual se puede apreciar en la Figura \ref{fig:distribucion_\model}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/distribucion_etiquetas_\model.png}
+    \caption{Distribución de etiquetas: manual vs. modelo \textbf{\model}}
+    \label{fig:distribucion_\model}
+\end{figure}
+}
+
+\subsubsection*{Análisis preliminar}
+El modelo tiende a, en un 66\% de los casos, a confundir \texttt{contenido de la clase} con \texttt{fomento de la participación}. Por otra parte, también tiende a confundir \texttt{fomento de la participación} con \texttt{contenido de la clase} en un 28\% de los casos. Finalmente, el modelo tiende a confundir en un 64\% de los casos \texttt{otra interacción} con \texttt{fomento de la participación}. 

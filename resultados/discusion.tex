@@ -1,0 +1,43 @@
+\section{Discusión de resultados}
+\label{sc:discusion-resultados}
+En esta sección se interpretan y discuten los resultados obtenidos en el análisis de los modelos. 
+\subsection{Análisis de tiempos de respuesta}
+\label{ssc:analisis_tiempos_inferencia}
+Los modelos \textbf{Mistral-7B-Instruct-v0.3}, \textbf{llama3.1-8B-Instruct}, ambos sin \textbf{CoT} y \textbf{gpt-oss-20b} destacan por sus tiempos promedio inferiores a 10 segundos, evidenciando un desempeño ágil y estable. Por otro lado, los modelos con \textbf{Chain-of-Thought} ( \textbf{DeepSeek-R1-0528-Qwen3-8B}, \textbf{Qwen3-8B}, \textbf{Qwen3-4B}, \textbf{Qwen3-0.6B} presentan una mayor dispersión, con tiempos promedio entre 20 y 40 segundos, y una cantidad considerable de valores atípicos que alcanzan hasta los 100 segundos, especialmente en \textbf{DeepSeek-R1-0528-Qwen3-8B} y \textbf{Qwen3-8B}.
+
+A pesar de emplear \textbf{Chain-of-Thought}, el modelo \textbf{gpt-oss-20b} muestra un tiempo medio de inferencia inferior al de otros modelos con CoT. Esto se explica por su ejecución mediante la plataforma \textbf{Ollama} y su cuantización en formato \textbf{MXFP4}, lo que reduce el consumo de VRAM y acelera la inferencia sin afectar significativamente la calidad de las predicciones.
+
+En términos generales, los resultados sugieren una correlación positiva entre el uso de \textbf{Chain-of-Thought} y el incremento en los tiempos de inferencia. Sin embargo, esta relación está mediada por factores como la cuantización empleada (\textbf{BF16} o \textbf{MXFP4}) y la arquitectura de ejecución utilizada (\textbf{Transformers} u \textbf{Ollama}), demostrando que la eficiencia final depende tanto del diseño del modelo como de las optimizaciones implementadas en su entorno de inferencia.
+\subsection{Uso del español en el \textbf{Chain-of-Thought} (CoT)}
+\label{ssc:discusion-cot}
+Se observó que aproximadamente el 80\% de las cadenas de pensamiento (\textbf{Chain-of-Thought}) generadas por el modelo \textbf{DeepSeek-R1-0528-Qwen3-8B} estaban redactadas en español, mientras que solo el 40\% de las producidas por \textbf{gpt-oss-20b} correspondían a dicho idioma. Los demás modelos con capacidad de generar \textbf{CoT} produjeron razonamientos exclusivamente en inglés, con la excepción de \textbf{Qwen3-8B}, que generó uno en español. Esto puede atribuirse a que los modelos fueron entrenados principalmente con datasets en inglés y, por lo tanto, tiende a utilizar este idioma en sus razonamientos intermedios. 
+Aun que este sea un problema menor, es importante considerar la posibilidad de que el usuario final quiera tener acceso al \textbf{Chain-of-Thought}, y en ese caso, el uso del inglés puede dificultar la comprensión.
+\subsection{Consistencia del output}
+\label{ssc:discusion-consistencia}
+Se observó que los modelos sin capacidad de \textbf{Chain-of-Thought}, con excepción de \textbf{Qwen3-0.6B}, presentan una mayor proporción de salidas que no corresponden a las cinco definidas anteriormente. Asimismo, el modelo \textbf{DeepSeek-R1-0528-Qwen3-8B} exhibe un porcentaje de errores considerable, a pesar de contar con el doble de parámetros que \textbf{Qwen3-4B}. Finalmente, tanto \textbf{gpt-oss-20b} como \textbf{Qwen3-8B} no presentaron respuestas fuera de las categorías predefinidas.
+\subsection{Desempeño de los modelos}
+\label{ssc:discusion-acc-f1}
+Los modelos sin \textbf{CoT} son los que peor desempeño poseen, tanto en exactitud porcentual como F1 promedio. El modelo \textbf{llama3.1-8B-Instruct} logro un porcentaje de exactitud del \textbf{19.28\%} y un F1 promedio de \textbf{0.2520}, mientras que \textbf{Mistral-7B-Instruct-v0.3} consiguió un \textbf{30.51\%} y \textbf{0.3610}, respectivamente. 
+Por otro lado, los modelos \textbf{gpt-oss-20b} y \textbf{qwen3-8B} lograron resultados similares, con un porcentaje de exactitud del \textbf{75.74\%} y \textbf{73.42\%}, además de un F1 promedio de \textbf{0.7518} y \textbf{0.7393}.
+%los modelos con cot poseen la mayor metrica de acc y weighted f1
+\subsection{Desempeño general por categoría}
+\label{ssc:discusion-categorias}
+El análisis de la matrices de confusión (ver \ref{sc:analisis}) reveló que los modelos un desempeño desigual entre las diferentes categorías. La categoría "Contenido de la clase" fue la mejor clasificada entre los modelos \textbf{gpt-oss-20b}, \textbf{DeepSeek-R1-0528-Qwen3-8B}, \textbf{qwen3-8B} y \textbf{qwen3-4B} (valores de 0.8712, 0.7541, 0.8533 y 0.7785, respectivamente). Tal indica que los modelos son efectivos a la hora de identificar interacciones relacionadas con el contenido
+académico.\newline 
+Por otra parte, También cabe recalcar que los modelos mencionados anteriormente tienden a confundir "Contenido de la clase" categoría con "otra interacción", lo que se puede explicar por la falta de contexto que posee el modelo a generar la respuesta. En contraste, la categoría "Expectativas positivas" tuvo un desempeño nulo, con un F1-score de 0.00 para tales modelos. Esto podría deberse a la escasez de ejemplos en el dataset para esta categoría específica.\newline
+La categoría "Fomento de la participación" mostró un desempeño moderado, con un F1-score promedio de 0.40, indicando que los modelos tienen cierta capacidad para identificar interacciones que buscan involucrar a los estudiantes, pero aún hay margen de mejora. Aún que tal se puede explicar por la falta de información en el mismo prompt, como es el tiempo entre el final de la oración y la siguiente, es necesario revisar el CoT del modelo con mayor rendimiento, siendo \textbf{gpt-oss-20b}, para poder entender de porque el modelo tiende a confundirlo con "contenido de la clase" un  38\% de las ocasiones.\newline
+La categoría "Refuerzo positivo" también tuvo un desempeño bajo entre los cuatro modelos, con un F1-score promedio de 0.21605, lo que sugiere que los modelos tienen dificultades para reconocer interacciones que buscan motivar o alentar a los estudiantes.\newline
+Con respecto a los modelos no mencionados (\textbf{qwen3-0.6b}, \textbf{Mistral-7B-Instruct-v0.3} y \textbf{Llama3.1-8B-Instruct}), no se explorará el desempeño individual por categoría, debido a  tanto al pobre desempeño que poseen (~\ref{ssc:discusion-acc-f1}) y la poca consistencia de sus outputs (~\ref{ssc:discusion-consistencia}).
+\subsection{Chain-of-Thought del modelo \textbf{gpt-oss-20b}}
+\label{ssc:discusion-gpt}
+Para entender porque el modelo tiende a confundir ciertas categorias, como "Contenido de clase" con "Otra interacción" o "Fomento de la participación" con "Contenido de la clase", se revisó el \textbf{Chain-of-Thought} generado por \textbf{gpt-oss-20b} (revisar Apéndice \ref{app:cot}) en las oraciones incorrectamente categorizadas. Tal revisión nos trajo las siguientes conclusiones:
+\begin{itemize}
+    \item El modelo tiende a pensar que un alumno esta hablando para la oración en cuestión, por lo que las etiqueta como "otra interacción".
+    \item El modelo, al no poseer contexto previo de la clase, tiende a etiquetar instancias de "otra interacción" con "contenido de la clase".
+    \item El modelo busca etiquetar oraciones correspondientes a "fomento de la participación" de forma correcta, pero no lo hace puesto a que no posee mayor información. Aun así, una razón de por ello es que el modelo menciona que tal categoria corresponde a oraciones que "explicitamente le pregunta a los estudiantes que hagan preguntas o participen", por lo que es necesario modificar el prompt.
+\end{itemize}
+\subsection{Con respecto a la hipótesis}
+Los resultados obtenidos con los modelos, en especial \textbf{gpt-oss-20b}, permiten rechazar la hipótesis nula \textbf{H0} de la \textbf{RQ1}~\ref{ssc:Hipo}, ya que el mejor modelo alcanzó un F1-score promedio de 0.7518. Aun así, cabe recalcar que el modelo tuvo un rendimiento formidable, con un tiempo de inferencia menor que los otros modelos con \textbf{CoT} y una consistencia de output perfecta.
+%mencionar que posee su tiempo de inferencia de mucho mas rapida que el otro modelo con performance similar
+%mencionar que en la categoria "contenido de clase" posee un excelente rendimiento
+%revisar en que parte se podria poner extractos de cot para analizarlos

@@ -1,0 +1,45 @@
+\section{Datasets}
+\label{sc:Datasets}
+%Ajustar nombre de sección según corresponda
+\iffalse
+\subsection{Videos de clases}
+%mencionar que este pipeline fue propeusto en \ref{fig:pipeline_metodologico}%
+\label{ssc:dataset-videos}
+\begin{itemize}
+    \item \textbf{Origen:} Clases remediales de matemáticas impartidas en la Universidad de Valparaíso %agregar ramo, rango de fechas en que se impartio, etc%
+    \item \textbf{Recolección:} El video de la clase fue grabado por medio de 
+    %AGREGAR CAMARA DE VIDEO USADO%
+    ubicada al fondo de la sala de clases y colgando del techo. 
+    \item \textbf{Formato:} Los videos se encuentran en formato .mp4
+    \item \textbf{Almacenamiento:} Los videos son guardados en la red interna de la Universidad de Valparaíso por medio de OwnCloud \cite{owncloud2024}.
+    \item \textbf{Preprocesamiento:} %agregar que se quito, como se ordeno, limpieza en general
+\end{itemize}
+\fi
+%en vola agregar para los datos de audio y texto?
+\subsection{Audio de profesor}
+\label{ssc:dataset-audio-profesor}
+\begin{itemize}
+    \item \textbf{Origen:} Clases remediales de matemáticas impartidas en la Universidad de Valparaíso. %agregar %
+    \item \textbf{Recolección:} El audio del profesor fue grabado por medio de un micrófono tipo solapa, fijado cerca del cuello.
+    \item \textbf{Formato:} El audio se encuentra en formato .wav, y posee una duración de 60 minutos.
+    \item \textbf{Almacenamiento:} Los audios del profesor son guardados en la red interna de la Universidad de Valparaíso por medio de OwnCloud \cite{owncloud2024}.
+    \item \textbf{Preprocesamiento:} Para disminuir tiempo de transcripción y evitar datos sucios, se cortarán segmentos que no aporten a la etapa de evaluación docente, como la entrada y salida de clases.
+\end{itemize}
+Además, el proceso de recolección, almacenamiento y uso de los datos audiovisuales fue revisado y aprobado por el Comité de Ética de la Facultad de Ingeniería de la Universidad de Valparaíso, garantizando el cumplimiento de las normativas institucionales sobre confidencialidad, consentimiento informado y resguardo de la identidad de los participantes.
+\subsection{Texto transcrito}
+\label{ssc:dataset-texto}
+\begin{itemize}
+    \item \textbf{Origen:} Texto transcrito del audio mencionado en ~\ref{ssc:dataset-audio-profesor} por medio de Whisper.
+    \item \textbf{Formato:} El texto se encuentra en formato \texttt{.csv}.
+    \item \textbf{Tamaño:} El conjunto de datos original contiene \textbf{540 filas}. 
+    \item \textbf{Estructura:} El archivo cuenta con las siguientes columnas principales, generadas por el modelo Whisper:
+        \begin{itemize}
+            \item \texttt{start}: Tiempo de inicio del fragmento en segundos.
+            \item \texttt{end}: Tiempo de término del fragmento en segundos.
+            \item \texttt{text}: Transcripción del audio correspondiente a ese fragmento.
+        \end{itemize}
+    \item \textbf{Almacenamiento:} Al igual que los audios del profesor (~\ref{ssc:dataset-audio-profesor}), estos se encuentran guardados en la red interna de la Universidad de Valparaíso por medio de OwnCloud.
+    \item \textbf{Preprocesamiento:} Debido a que la transcripción de audio a texto es propensa a errores, más aún con las particularidades del español chileno, se ejecuta una revisión manual exhaustiva del texto generado. Este proceso incluye la corrección de errores de transcripción y  la estandarización de la puntuación para delimitar correctamente las oraciones.
+\end{itemize}
+%scv y parquet (lo mismo que csv pero compriido)
+

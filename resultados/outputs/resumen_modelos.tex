@@ -1,0 +1,40 @@
+\subsection{Resumen comparativo de modelos}
+\label{ssc:resumen-comparativo-modelos}
+\subsubsection{Comparativa de tiempos de inferencia}
+\label{ssc:resumen_tiempos_inferencia}
+En la Figura \ref{fig:boxplot_todos_modelos} se presenta un \textit{boxplot} comparativo que muestra la distribución y presencia de valores atípicos en los tiempos de inferencia para cada modelo evaluado. Se aprecia una clara variabilidad entre arquitecturas, reflejando diferencias significativas en la eficiencia de ejecución.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.9\textwidth]{imagenes/boxplot_todos_modelos.png.png}
+    \caption{Distribución de tiempos de inferencia por modelo.}
+    \label{fig:boxplot_todos_modelos}
+\end{figure}
+\subsubsection{Comparativa del uso del inglés en el \textbf{Chain-of-Thought} (CoT)}
+\label{ssc:resumen-ingles-cot}
+La Figura \ref{fig:lenguajes_cot_modelos} presenta la distribución de lenguajes en el \textbf{Chain-of-Thought} (\textbf{CoT}) de cada modelo.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.9\textwidth]{imagenes/lenguajes_cot_modelos.png}
+    \caption{Distribución de lenguajes por modelo.}
+    \label{fig:lenguajes_cot_modelos}
+\end{figure}
+\subsubsection{Comparativa de la Consistencia del output}
+\label{ssc:resumen-consistencia-output}
+Después de aplicar un proceso de normalización a las respuestas (pasarlo a minusculas, eliminar tildes y símbolos especiales), varios modelos sufrieron un porcentaje de filas perdidas, debido a que el output normalizado no es acorde a una de las cinco categorias validas definidas anteriormente. La Figura \ref{fig:porcentaje_fuera_categoria} muestra el porcentaje de respuestas rechazadas para cada modelo.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.9\textwidth]{imagenes/porcentaje_fuera_categoria.png}
+    \caption{Porcentaje de respuestas fuera de las categorías definidas para cada modelo post normalización.}
+    \label{fig:porcentaje_fuera_categoria}
+\end{figure}
+\subsubsection{Comparativa del \textbf{accuracy} y \textbf{weighted F1} de cada modelo}
+\label{ssc:comparativa-acc-f1}
+En la Figura \ref{fig:exactitud_vs_weightedf1} se muestra una comparativa del desempeño de los modelos en términos de exactitud y \textit{Weighted F1 Score}, mostrando diferencias en la capacidad de clasificación equilibrada frente a la precisión general.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{imagenes/exactitud_vs_weightedf1.png}
+    \caption{Comparación del desempeño de los modelos según exactitud y \textit{Weighted F1 Score}.}
+    \label{fig:exactitud_vs_weightedf1}
+\end{figure}
+
+

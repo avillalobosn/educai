@@ -1,0 +1,32 @@
+\section{Metodología}
+\label{met}
+Para la ejecución de este proyecto de título, que combina la investigación aplicada y el desarrollo tecnológico, se ha optado por una metodología ágil basada en los principios de \textbf{Kanban} \cite{AHMAD201896}. La naturaleza exploratoria de este trabajo, donde los resultados de una etapa (p. ej., el rendimiento de un modelo de transcripción) influyen directamente en las decisiones y prioridades de las siguientes, hace que los modelos de desarrollo predictivos, como el modelo en cascada, sean inadecuados.
+
+Kanban es especialmente idóneo para este contexto por las siguientes razones:
+
+\begin{itemize}
+    \item \textbf{Visualización del Flujo de Trabajo:} El tablero Kanban permitirá visualizar de manera clara y continua todas las fases del proyecto, desde la \textit{Recolección de Datos} y \textit{Preprocesamiento} hasta la \textit{Evaluación} y \textit{Análisis de Resultados}. Esto facilita la identificación de cuellos de botella y asegura una gestión transparente del progreso.
+
+    \item \textbf{Enfoque en el Flujo Continuo:} Kanban se centra en un flujo de trabajo continuo. Esto es ideal para un proyecto de investigación donde las tareas tienen duraciones variables e impredecibles. Por ejemplo, la preparación de un dataset puede requerir varios días, mientras que un experimento de fine-tuning puede ser más corto. Kanban permite que las tareas avancen a su propio ritmo tan pronto como se libera la capacidad para ello.
+
+    \item \textbf{Flexibilidad y Adaptabilidad:} El backlog de tareas en Kanban puede ser reorganizado fácilmente en cualquier momento. Si un experimento inicial sugiere que una arquitectura de modelo no es prometedora, se puede repriorizar el trabajo para explorar una alternativa sin tener que esperar el fin de un ciclo predefinido. Esta capacidad de adaptación es esencial para responder eficientemente a los hallazgos de la investigación.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=0.48\textwidth]{imagenes/agile.png}
+        \caption{Modelo ágil representado gráficamente. Fuente: \cite{tpointtech2025agile}}
+        \label{fig:agile_model}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=0.85\textwidth]{imagenes/Abstract_Kanban_Board.png} % or .pdf
+        \caption{Ejemplo de tablero Kanban con cuatro columnas y tarjetas distribuidas según el estado de las tareas. Fuente: \cite{falco2023kanban}}
+        \label{fig:kanban_board}
+    \end{subfigure}
+    \caption{Representaciones visuales de la metodología propuesta.}
+    \label{fig:metodologias}
+\end{figure}

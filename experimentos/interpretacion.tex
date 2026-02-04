@@ -1,0 +1,25 @@
+\section{Interpretación de resultados}
+\label{sc:interpretacion}
+La interpretación para cada modelo se estructurará de la siguiente manera:
+
+\begin{enumerate}
+    \item \textbf{Análisis Cuantitativo Agregado:}
+        Se calcularán las métricas de Accuracy, Precision, Recall y F1-Score de forma global (promedio ponderado) sobre todo el dataset. Un F1-Score global alto (por ejemplo, superior a 0.80) se considerará una primera evidencia para apoyar la hipótesis alternativa ($H_0$) ~\ref{ssc:Hipo}, indicando que el modelo tiene un rendimiento general robusto.
+
+    \item \textbf{Análisis Cuantitativo por Categoría:}
+    El rendimiento se desglosará para cada una de las categorías definidas en el marco de clasificación (~\ref{ssc:marco_clasificacion}). Esto permitirá identificar:
+    \begin{itemize}
+        \item \textbf{Categorías de alto rendimiento:} Aquellas que el modelo clasifica con alta precisión y recall.
+        \item \textbf{Categorías de bajo rendimiento:} Aquellas donde el modelo comete errores frecuentes.
+    \end{itemize}
+
+    \item \textbf{Análisis Visual mediante Matriz de Confusión:}
+    Se generará una matriz de confusión para visualizar los patrones de error del modelo. El análisis de esta matriz se centrará en responder preguntas como:
+    \begin{itemize}
+        \item ¿Cuáles son los pares de categorías que el modelo confunde con más frecuencia? (Por ejemplo, ¿confunde "Refuerzo Positivo" con "Expectativas Positivas"?)
+        \item ¿Hay categorías que actúan como "sumideros" de errores, es decir, donde muchas otras clases son incorrectamente clasificadas?
+    \end{itemize}
+    Esta visualización es clave para entender la naturaleza de los errores más allá de los números.
+\end{enumerate}
+
+

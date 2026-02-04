@@ -1,0 +1,9 @@
+\prefacesection{Resumen}
+El presente trabajo de título tuvo como propósito explorar el uso de modelos de lenguaje de gran escala (Large Language Models, LLMs) para el análisis automatizado de la práctica docente verbal en aulas chilenas. Ante la lentitud, costo y subjetividad de los procesos actuales de evaluación docente —como el Portafolio Docente— se propuso un enfoque basado en aprendizaje profundo que permite clasificar de manera objetiva y eficiente las interacciones del profesorado con el alumnado.
+
+El sistema desarrollado se estructuró en un pipeline compuesto por tres etapas: (1) transcripción de grabaciones de clases mediante el modelo Whisper; (2) clasificación automática de las oraciones transcritas con diversos LLMs —entre ellos DeepSeek-R1-0528-Qwen3-8B, Qwen3-8B, gpt-oss-20b, Mistral-7B-Instruct-v0.3 y Llama-3.1-8B-Instruct—; y (3) evaluación del desempeño de los modelos mediante métricas cuantitativas como precisión, F1-Score y exactitud, contrastando sus resultados con anotaciones humanas.
+
+Los experimentos evidenciaron que los modelos con razonamiento explícito (Chain-of-Thought) tienden a ofrecer mejor coherencia y consistencia en sus salidas, aunque con mayor tiempo de inferencia. Asimismo, los modelos abiertos como Qwen3-8B y gpt-oss-20b demostraron un rendimiento competitivo, validando su aplicabilidad en contextos educativos con recursos computacionales limitados.
+
+Como resultado, se obtuvo una herramienta capaz de analizar de forma granular la práctica docente verbal, facilitando una retroalimentación más objetiva y oportuna. Este trabajo sienta las bases para futuras investigaciones orientadas a la integración del análisis multimodal (verbal y no verbal), la detección de sarcasmo y la construcción de datasets más homogéneos y representativos, con el objetivo de fortalecer los procesos de formación y evaluación del profesorado en el sistema educativo chileno
+

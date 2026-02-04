@@ -1,0 +1,25 @@
+\section{Software utilizado}
+\label{sc:software-utilizado}
+Se usarán las siguientes herramientas de Software para correr los LLM mencionados en ~\ref{sc:tecnicas_analisis}.:
+\begin{itemize}
+    \item \textbf{Python} ~\cite{python3}, puesto a que todas las librerías que se mencionarán posteriormente son escritas en este lenguaje de programación.
+    \item \textbf{Kaggle}, plataforma que proporciona acceso gratuito a GPUs (dos NVidia T4, ver ~\ref{sc:hardware-utilizado}), lo cual permite correr modelos de hasta 12B de parametros con quantización BF16 ~\cite{bf16}. Además, ofrece una integración sencilla con \textbf{Jupyter Notebooks} ~\cite{jupyter_notebook}, facilitando el desarrollo y prueba del modelo. Los notebooks se encuentran disponibles en el \textbf{Apéndice~\ref{app:kaggle}}.%Véase el notebook \textit{MyLLMFineTuning.ipynb}\footnote{\url{https://www.kaggle.com/psychotropia/myllmfineTuning}}.%
+    \item Modulos varios de \textbf{Hugging Face}, siendo el más importante \textit{transformers} ~\cite{hf_transformers}, el cual nos entrega herramientas para correr los modelos en sí..
+    \item \textbf{Ollama}, la cual nos permitirá correr el modelo gpt-oss-20b por medio de la quantización mxpf4 ~\cite{mxfp4}.
+    \item \textbf{pytorch} para las librerías generales para Deep Learning.
+\end{itemize}
+Con respecto a las herramientas de Software, y otros, usados para la generación del documento:
+\begin{itemize}
+    \item \textbf{Markdown}, para anotar reuniones, tablas Kanban, etc.
+    \item \LaTeX{} para el documento en sí.
+    \item \textbf{Vim} y \textbf{Visual Studio Code} para la edición de texto fuera de \textbf{Kaggle}. En especial, \textbf{Vim} me ha permitido trabajar en entornos limitados en capacidad de procesamiento, como se dara a conocer en la sección ~\ref{sc:hardware-utilizado}.
+    \item \textbf{GitHub} para tanto el versionamiento de archivos \LaTeX{} y \textbf{Markdown}, como la posibilidad de trabajar usando los dos notebooks que se mencionarán en la sección ~\ref{sc:hardware-utilizado}.
+\end{itemize}
+
+La figura ~\ref{fig:software} muestra el stack usado para correr los LLMs.
+\begin{figure}[h] % You can use [h], [t], [b], or [!htbp] for positioning
+    \centering
+    \includegraphics[width=0.8\textwidth]{imagenes/software} % Change to your image filename
+    \caption{Herramientas de software usados para correr los LLMs}
+    \label{fig:software}
+\end{figure}

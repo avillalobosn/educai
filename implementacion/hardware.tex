@@ -1,0 +1,8 @@
+\section{Hardware utilizado}
+\label{sc:hardware-utilizado}
+Para correr los modelos mencionados en la subsección ~\ref{sc:tecnicas_analisis}, se hara uso de las dos tarjetas de video NVIDIA Tesla T4 ~\cite{nvidia-tesla-t4} con 16 GB de VRAM DDR6 cada una. Esta tarjetas posee las nucleos CUDA ~\cite{cuda-guide} necesarios para correr LLMs, y usados en el par entregado, la cantidad de VRAM neceasaria para correr los modelos a usar. Finalmente, tal par de T4s es entregada de forma gratuita (pero por una cantidad limitada de tiempo) en el servicio nube de \textbf{Kaggle}.
+
+Se utilizarón dos notebooks personales para la realización de este documento: un HP Victus 15 (Intel Core i5-11400H, 16 GB RAM, RTX 3060 Laptop GPU con 6GB de VRAM) con Windows 11 Home, y un Asus VivoBook S406U (Intel Core i5-8250U, 8 GB RAM, gráfica integrada Intel UHD Graphics 620). Como se puede apreciar, ninguno de estos dos notebooks son capaces de correr la mayoría de modelos (a excepción de \textbf{Qwen3-0.6B}), puesto a que 6GB de VRAM no son suficientes para cargar
+los demás modelos.
+
+Referirse a la figura ~\ref{fig:software} para ver como se usara las NVIDIA Tesla T4.

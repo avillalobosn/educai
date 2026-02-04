@@ -1,0 +1,38 @@
+\section{Objetivos}
+\label{sec:obj}
+
+\subsection{Objetivo General}
+\label{sc:OG}
+\begin{itemize}
+    \item Evaluar la efectividad de los Large Language Models (LLMs) en la clasificación automática de interacciones verbales del profesorado en transcripciones de clases chilenas, con el fin de determinar su viabilidad como herramienta de apoyo para el análisis de prácticas pedagógicas.
+\end{itemize}
+
+\subsection{Objetivos Específicos}
+\label{sc:OE}
+\begin{enumerate}
+    \item Establecer un estado del arte sobre técnicas de Procesamiento del Lenguaje Natural (NLP) para la clasificación de texto.
+    \begin{itemize}
+        \item Investigar y comparar modelos de lenguaje de gran escala (LLMs) aplicables a la clasificación de texto en dominios educativos.
+        \item Analizar metodologías de evaluación docente, como el Portafolio Docente chileno, para definir un conjunto de categorías de interacción verbal relevantes para el análisis.
+    \end{itemize}
+
+    \item Construir y preprocesar un conjunto de datos de clases chilenas para el entrenamiento y evaluación del sistema.
+    \begin{itemize}
+        \item Recopilar grabaciones de clases del contexto educativo chileno.
+        \item Transcribir el audio de las clases a texto utilizando herramientas de Reconocimiento Automático del Habla (ASR).
+        \item Etiquetar manualmente un subconjunto de las transcripciones según las categorías de interacción verbal definidas, creando así el \textit{ground truth} para validación de los modelos.
+    \end{itemize}
+
+    \item Comparar Large Language Models para la clasificación de las interacciones verbales del profesorado.
+    \begin{itemize}
+        \item Seleccionar los modelos más adecuados basándose en la revisión del estado del arte, tomando en cuenta limitaciones de tanto hardware como de presupuesto.
+        \item Desarrollar un \textit{pipeline} de software que tome como entrada una transcripción de clase y la procese con el modelo.
+        \item Ejecutar los modelo sobre el conjunto de datos, con el fin de realizar la clasificación automática y recopilar tanto los resultados como métricas relevantes (tiempo, lenguaje del CoT, persistencia del output, etc).
+    \end{itemize}
+
+    \item Evaluar sistemáticamente el rendimiento y la fiabilidad de los modelos.
+    \begin{itemize}
+        \item Medir la precisión de los modelos, utilizando métricas estándar (\textit{Accuracy}, \textit{F1-Score}, \textit{Recall}, \textit{Precision}) comparando sus predicciones con las etiquetas manuales del conjunto de datos de prueba.
+        \item Analizar los resultados para identificar las fortalezas y debilidades de los modelos, determinando en qué categorías de interacción tiene un mejor o peor desempeño.
+    \end{itemize}
+\end{enumerate}

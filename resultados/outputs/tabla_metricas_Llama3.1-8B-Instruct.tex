@@ -1,0 +1,20 @@
+Durante la limpieza de datos y posterior a la normalización de datos (ver ~\ref{sc:analisis-de-resultados}), se identificaron y excluyeron \textbf{42 instancias} cuyas etiquetas no pertenecían a las categorías válidas, con el fin de garantizar la consistencia del análisis.
+
+\begin{table}[H]
+\centering
+\caption{Métricas por categoría - Llama3.1-8B-Instruct}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Categoría} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} & \textbf{Support} \\ \hline
+Contenido de la clase & 0.7683 & 0.1667 & 0.2739 & 378 \\
+Expectativas positivas & 0.0000 & 0.0000 & 0.0000 & 4 \\
+Fomento de la participacion & 0.2386 & 0.3684 & 0.2897 & 57 \\
+Otra interaccion & 0.2308 & 0.0652 & 0.1017 & 46 \\
+Refuerzo positivo & 0.0305 & 0.6923 & 0.0584 & 13 \\
+\hline
+\textbf{Accuracy} & \multicolumn{4}{c}{0.1928 (498)} \\
+\textbf{Macro avg} & 0.2536 & 0.2585 & 0.1447 & 498 \\
+\textbf{Weighted avg} & 0.6326 & 0.1928 & 0.2520 & 498 \\ \hline
+\end{tabular}
+\label{tab:metricas_Llama3.1-8B-Instruct}
+\end{table}

@@ -1,0 +1,14 @@
+\section{Estrategia de implementación}
+\label{sc:estrategia-implementacion}
+\subsection{Ejecutar el modelo}
+\label{ssc:estrategia-implementacion-correr-modelo}
+El código para correr cada modelo (a excepción del modelo \textbf{gpt-oss-20b}, los cuales se darán a conocer en~\ref{ssc:pruebas-experimentacion-gpt}) mencionado en~\ref{sc:tecnicas_analisis} en \textbf{Kaggle}, se dividirá en los siguientes pasos:
+\begin{enumerate}
+    \item \textbf{Instalación de paquetes:} Instalamos el modulo \textbf{transformers}, el cual nos entrega las herramientas necesarias para correr los LLMs.
+    \item \textbf{Descargar y cargar el modelo:} Por medio del modulo \textbf{AutoModelForCausalLM} que nos entrega el paquete \textbf{transformers}, descargamos y cargamos el modelo a correr. Posteriormente, y por medio del mismo paquete, cargamos el tokenizador, correspondiente al modelo en cuestión, usando el modelo \textbf{AutoTokenizer}.
+    \item \textbf{Creación del prompt:} Le damos un estilo de prompt con roles de system y user, lo cual corresponderán a las instrucciones y oración a analizar, correspondientemente. 
+    \item \textbf{Etapa de tokenizacin:} Aplicamos el chat template correspondiente al modelo al prompt para que pueda leerlo, y procedemos a tokenizarlo por medio de los modulos que nos entrega el paquete \textbf{tokenizer}.
+    \item \textbf{Importación y limpieza:} Cargamos el dataset ya etiquetado (oración y su categoría correspondiente).
+    \item \textbf{Correr el modelo:} Corremos el modelo, oración por oración, y recolectamos la siguiente informacion para cada run: la oración, el Chain-of-Thought (si es que el modelo lo genera), la respuesta del modelo y el tiempo que demoro en correr.
+\end{enumerate}
+

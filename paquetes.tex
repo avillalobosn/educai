@@ -1,0 +1,85 @@
+\documentclass[12pt,letterpaper]{report}
+
+\marginparsep 0pt
+\textwidth 6in
+\topmargin 0pt
+\headsep .5in
+\textheight 9.2in
+\voffset = 0pt
+\hoffset = 0pt
+\marginparwidth = 0pt \oddsidemargin = 0pt \sloppy
+
+%Dimensiones de la página
+\usepackage[left=2.5cm,top=3cm,right=2.5cm,bottom=2.5cm]{geometry}
+%Sangría
+\setlength{\parindent}{1cm}
+
+%Numeracion
+\pagenumbering{arabic}
+
+\usepackage{templateICI}
+\usepackage{amsmath,amsfonts}
+\usepackage{graphicx}
+%\usepackage[pdftex]{graphics}
+%\usepackage[dvips]{epsfig}
+%\usepackage{times}
+\usepackage[utf8]{inputenc}
+%\usepackage[dvips]{graphicx}
+\usepackage[usenames]{color}
+\usepackage[spanish]{babel}
+\newcommand{\ie}{i.e.}
+\newcommand {\out}[1]{}
+\newtheorem{definicion}{Definicion}
+%\usepackage[dvips]{epsfig}
+\usepackage{rotating}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{pdflscape}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\renewcommand{\shorthandsspanish}{}
+
+
+% Configuración para mostrar bien los acentos y la ñ en listings
+\lstset{
+  inputencoding=utf8,
+  extendedchars=true,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
+           {ñ}{{\~n}}1 {Ñ}{{\~N}}1,
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{blue},
+  commentstyle=\color{red},
+  breaklines=true
+}
+
+%\usepackage[style=ieee,dashed=false]{biblatex}
+\renewcommand{\shorthandsspanish}{}
+
+\addto\captionsspanish{
+\def\listtablename{Índice de tablas}
+\def\tablename{Tabla}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\sloppy
+
+% --- Comando personalizado para mostrar trazas de razonamiento ---
+\newcommand{\CoTExample}[4]{
+\begin{tcolorbox}[colback=gray!5, colframe=gray!40, title={Ejemplo de traza de razonamiento (\textit{CoT})}]
+\textbf{Entrada:} ``#1''\\
+\textbf{Predicción:} \texttt{#2}\\
+\textbf{Etiqueta real:} \texttt{#3}\\[0.3em]
+\textbf{Razonamiento del modelo:}\\
+\small
+#4
+\end{tcolorbox}
+}
+

@@ -1,0 +1,96 @@
+\section{Diseño de experimentos}
+\label{sc:diseno_experimentos}
+
+Para validar empíricamente la hipótesi propuesta en la sección~\ref{ssc:Hipo}, se ha diseñado un experimento cuantitativo que evalúa el rendimiento de los modelos de lenguaje grande (LLM) (revisar ~\ref{sc:tecnicas_analisis}) en una tarea de clasificación de interacciones verbales por el profesorado hacia los alumnos en varias categorías. A continuación, se detallan las variables, la población, el procedimiento experimental y los instrumentos de evaluación. %cambiar clasificacion de texto por algo mas relevante%
+
+\subsection{Definición de Variables}
+\begin{itemize}
+    \item \textbf{Variable Independiente:} 
+    \begin{enumerate}
+        \item Los modelos mencionados en la subsección ~\ref{sc:tecnicas_analisis}.
+    \end{enumerate}
+    \item \textbf{Variable Dependiente:} La precisión los modelos en la clasificación de interacciones verbales. Esta variable se medirá cuantitatívamente mediante las métricas de rendimiento F1-Score, Accuracy, Precision y Recall. También se tomarán otras medidas, como son la consistencia del output de los modelos, o el tiempo que demora en conseguir cada respuesta.
+\end{itemize}
+
+\subsection{Población y Muestra}
+\begin{itemize}
+    \item \textbf{Población:} La totalidad de las interacciones verbales contenidas en las grabaciones de clases de nivelación (remediales) de la Universidad de Valparaíso (ver~\ref{ssc:dataset-audio-profesor}).
+    \item \textbf{Muestra:} Se seleccionará un subconjunto representativo de estas clases. El audio será transcrito y segmentado en oraciones, que constituirán las unidades de análisis. Cada oración será etiquetada manualmente por el autor según el marco de clasificación definido en la subsección~\ref{ssc:marco_clasificacion}, creando así el \textit{ground truth} del experimento.
+\end{itemize}
+
+\subsection{Procedimiento Experimental}
+El experimento seguirá un procedimiento estructurado en dos fases principales: inferencia y evaluación.
+
+\begin{enumerate}
+    \item \textbf{Inferencia del modelo}: Usando el dataset etiquetado en su totalidad, se utlizarán los modelos (revisar ~\ref{sc:tecnicas_analisis}) para predecir la categoria de cada oración.
+    \item \textbf{Evaluación de los modelos:} Las predicciones de los modelos se compararán con las etiquetas del \textit{ground truth}. 
+\end{enumerate}
+
+\subsection{Instrumentos de Medición y Clasificación}
+
+\subsubsection{Marco de Clasificación}
+\label{ssc:marco_clasificacion}
+Para estandarizar el análisis, se ha definido un marco de clasificación basado en indicadores de buenas prácticas pedagógicas. Las categorías a identificar son las siguientes:
+
+\begin{itemize}
+    \item \textbf{Contenido de la clase:} El/la profesor/a presenta, explica o desarrolla los temas de la asignatura. \textit{Ejemplo: "hoy vamos a trabajar fracciones"}.
+    \item \textbf{Refuerzo Positivo:} El/la profesor/a utiliza expresiones de validación o aliento. \textit{Ejemplos: "muy bien", "excelente respuesta", "buena pregunta"}.
+    \item \textbf{Expectativas Positivas:} El/la profesor/a expresa confianza en las capacidades del estudiante. \textit{Ejemplo: "yo sé que tú puedes"}.
+    \item \textbf{Fomento de la Participación:} El/la profesor/a anima explícitamente a los estudiantes a hacer preguntas o participar. \textit{Ejemplo: "¿alguna duda?", "¿se entiende?"}.
+    \item \textbf{Otra Interacción:} Cualquier oración que no corresponda a las categorías anteriores (ej. instrucción directa, explicación de materia, etc.).
+\end{itemize}
+
+\subsubsection{Diseño del Prompt de Clasificación}
+\label{ssc:prompt_design}
+Para guiar al LLM durante la inferencia, se construirá un prompt estructurado siguiendo la técnica de \textit{few-shot learning}. El prompt contendrá:
+\begin{enumerate}
+    \item \textbf{Instrucción de la Tarea:} Una descripción clara del rol del modelo ("Eres un evaluador docente experto.") y la tarea a realizar ("Tienes que poner la siguiente oración, proveniente de una clase hacia un grupo de alumnos, en una categoría.").
+    \item \textbf{Definición de Categorías:} Una lista de las categorías y una breve descripción de cada una, similar a la presentada en~\ref{ssc:marco_clasificacion}.
+    \item \textbf{Ejemplos (Few-shot):} Dos o tres ejemplos de oraciones ya clasificadas para mostrarle al modelo el formato de respuesta esperado.
+    \item \textbf{Oración a Clasificar:} La oración del conjunto de prueba que debe ser analizada.
+    \item \textbf{Especificación del Formato de Salida:} Una instrucción final que obliga al modelo a responder únicamente con el nombre de la categoría en un formato predefinido y sin texto adicional. Por ejemplo: Solo responder con una pura categoría que mas pertenece a la oración".
+\end{enumerate}
+En caso de utilizar modelos con capacidades de \textit{Chain-of-Thought} (CoT), se añadirá una instrucción adicional para que el modelo razone en español.  % TODO: agregar referencia a paper que hable sobre esto%
+%agregar aca qeu el prompt no usa ref de tiempo, contexto previo de la clase u oraciones anteriores%
+El prompt en cuestión se puede observar en ~\ref{app:prompt}.
+% TODO: Podría ser relevante citar a [Maiti et al., 2025] si su análisis sobre prompts para GPT-4o ofrece lineamientos aplicables.
+
+\subsubsection{Métricas de Rendimiento}
+El rendimiento se evaluará utilizando métricas estándar para tareas de clasificación multiclase. Las predicciones del modelo se evaluarán contra el \textit{ground truth} para cada categoría y de forma agregada (promedio ponderado). Las métricas principales serán:
+
+\begin{itemize}
+    \item \textbf{Accuracy:} Proporción de predicciones correctas sobre el total.
+    \begin{equation}
+        \label{eq:accuracy}
+        Accuracy = \frac{TP + TN}{TP + TN + FP + FN}
+    \end{equation}
+
+    \item \textbf{Precision:} De todas las veces que el modelo predijo una categoría, ¿cuántas veces acertó? Es una medida de la calidad de las predicciones.
+    \begin{equation}
+        \label{eq:precision}
+        Precision = \frac{TP}{TP + FP}
+    \end{equation}
+
+    \item \textbf{Recall (Sensibilidad):} De todas las interacciones que realmente pertenecían a una categoría, ¿cuántas fue capaz de encontrar el modelo? Es una medida de la exhaustividad.
+    \begin{equation}
+        \label{eq:recall}
+        Recall = \frac{TP}{TP + FN}
+    \end{equation}
+
+    \item \textbf{F1-Score:} La media armónica de Precision y Recall. Es especialmente útil cuando hay un desbalance de clases (algunas categorías son mucho más frecuentes que otras).
+    \begin{equation}
+        \label{eq:f1-score}
+        F1-Score = 2 \cdot \frac{Precision \cdot Recall}{Precision + Recall}
+    \end{equation}
+
+    \item \textbf{Weighted F1-Score:} Es una extensión del F1-Score que considera el peso de cada clase según su frecuencia en el conjunto de datos.
+Permite obtener una medida global del rendimiento del modelo incluso cuando las clases están desbalanceadas, otorgando mayor influencia a las categorías más frecuentes.
+\begin{equation}
+    \label{eq:weighted-f1}
+    Weighted\text{-}F1 = \frac{\sum_{i=1}^{N} n_i \cdot F1_i}{\sum_{i=1}^{N} n_i}
+\end{equation}
+
+\end{itemize}
+
+En donde TP, FP, TN y FN corresponden a Verdaderos Positivos, Falsos Positivos, Verdaderos Negativos y Falsos Negativos, respectivamente.
+

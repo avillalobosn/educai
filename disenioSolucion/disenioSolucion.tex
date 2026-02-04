@@ -1,0 +1,60 @@
+\section{Solución del problema}
+\label{sc:Solucion}
+
+Para abordar los objetivos de investigación planteados, se propone una metodología de investigación aplicada y cuantitativa, estructurada en tres fases principales:
+\begin{enumerate}
+    \item Recolección y preparación de datos.
+    \item Modelación e implementación del sistema de clasificación.
+    \item Evaluación y análisis de resultados. 
+\end{enumerate}
+\subsection{Modelación de la Solución del Problema}
+\label{ssc:modelacion_solucion}
+El sistema propuesto se concibe como un pipeline de procesamiento secuencial que transforma el registro de audio de una clase en un análisis clasificado de las interacciones verbales del docente. La Figura \ref{fig:pipeline_metodologico} ilustra el flujo de trabajo completo, desde la recolección de los datos brutos hasta la evaluación final del rendimiento de los modelos a probar. Se usara como base el framework de clasificación de texto planteado en \cite{wang2024adaptablereliabletextclassification}. %agregar que metodos de finetuning se usaran%
+
+El proceso inicia con la recolección de clases grabadas. De estos registros, se extrae el audio, el cual es luego procesado por un modelo de Reconocimiento Automático del Habla (ASR) para generar una transcripción textual. Esta transcripción se segmenta en unidades de análisis (oraciones individuales), que sirven como entrada para el Modelo de Lenguaje Grande (LLM).
+
+El LLM, guiado por un prompt de clasificación, analiza cada oración y asigna una etiqueta correspondiente a una de las categorías de interacción pedagógica predefinidas. Paralelamente, un conjunto de estas oraciones es etiquetado manualmente por el autor para crear un conjunto de datos de validación (ground truth), siguiendo las categorías pedagógicas definidas en la subsección~\ref{ssc:marco_clasificacion}. Finalmente, las etiquetas generadas por el LLM se comparan con las etiquetas manuales para evaluar el rendimiento del sistema mediante métricas de clasificación estándar. Este proceso se repite para cada LLM a probar.
+
+Cabe recalcar que, si bien en la Subsección \ref{ssc:diar} se identificó la diarización de hablantes como una herramienta relevante para el problema a resolver, esta se excluyó por el pobre desempeño de tales herramientas y el uso de micrófono tipo solapa \label{ssc:dataset-audio-profesor} significa que la mayoría del audio vendrá del profesor.
+\section{Técnicas de análisis}
+\label{sc:tecnicas_analisis}
+\subsection{Descripción de Técnicas de Análisis}
+\begin{itemize}
+    \item \textbf{ASR:} Se mantiene el uso de Whisper \cite{whisper} para la transcripción de audio a texto.
+    \item \textbf{LLM}: Se utilizarán los siguientes modelos: \textbf{DeepSeek-R1-0528-Qwen3-8B}, \textbf{gpt-oss-20b}, \textbf{Qwen3-8B}, \textbf{Qwen3-4B}, \textbf{Qwen3-0.6B}, \textbf{Llama-3.1-8B-Instruct} y \textbf{Mistral-7B-Instruct-v0.3}. Estos modelos fueron seleccionados debido a su compatibilidad y capacidad para ejecutarse eficientemente utilizando las dos GPU \textbf{NVIDIA T4} entregadas por Kaggle (ver ~\ref{sc:software-utilizado} y ~\ref{sc:hardware-utilizado}). Además, han demostrado un desempeño sólido en tareas de clasificación y etiquetado de texto en categorías, así como en otras tareas de comprensión y análisis del lenguaje natural, lo que los hace adecuados para los objetivos del presente estudio. 
+\end{itemize}
+\subsection{Descripción de procesos}
+\label{ssc:desc-procesos}
+Los datos primarios consistirán en grabaciones de video de clases de nivelación (remediales) impartidas durante el período de verano en la universidad. Se asegurara la anonimización de todos los datos para proteger la identidad y privacidad de los involucrados. El producto de esta etapa será un corpus de archivos audiovisuales listos para ser procesados. Tales videos y los datos procesados de estos (audios extraidos de los videos y los archivos generados por Whisper) serán almacenados dentro de los servidores de la Universidad.
+
+Posteriormente, se ejecutan las siguientes etapas automatizadas y manuales:
+\begin{enumerate}
+    \item \textbf{Transcripción y Segmentación:} Se procesan los archivos de audio con el modelo Whisper.  La salida textual será segmentada en oraciones individuales, que constituirán las unidades de análisis.
+    \item \textbf{Etiquetado Manual:} El autor etiquetó manualmente cada oración de un subconjunto de los datos transcritos, generando así el dataset de validación utilizado en los experimentos. Se reconoce que el etiquetado realizado por un único individuo (el autor) constituye una limitación metodológica significativa, ya que introduce un potencial sesgo subjetivo. Idealmente, este proceso debió ser realizado por múltiples expertos en pedagogía con un cálculo de fiabilidad inter-anotador (Inter-Annotator Agreement) \cite{Artstein2017}. El problema de identificación de hablante se hace más evidente en ~\ref{ssc:discusion-gpt}, puesto que el modelo \textbf{gpt-oss-20b}, en su \texttt{Chain-of-Thought}, tiende a asumir que el hablante es un alumno, siendo que es un profesor, o viceversa. 
+    \item \textbf{Inferencia y Clasificación Automática:} Se iterará sobre las oraciones del conjunto de prueba. Para cada oración, se construirá un prompt (combinando la instrucción y la oración) y se enviará al LLM. La respuesta del modelo (la etiqueta predicha) será registrada y almacenada. El prompt base se puede observar en ~\ref{app:prompt}, modificado para modelos sin capacidades de Chain-of-Thought (CoT), mediante la eliminación de la instrucción "debes razones en español".
+    \item \textbf{Evaluación Cuantitativa:} Las predicciones del LLM se compararán con las etiquetas del ground truth. Se calcularán las siguientes métricas de rendimiento para cada categoría y de forma agregada (promedio ponderado):
+    \begin{itemize}
+        \item \textbf{Accuracy:} Proporción total de predicciones correctas.
+        \item \textbf{Precision:} Capacidad del modelo para no etiquetar una muestra negativa como positiva.
+        \item \textbf{Recall:} Capacidad del modelo para encontrar todas las muestras positivas.
+        \item \textbf{F1-Score:} Media armónica de la precisión y el recall, útil para datasets con clases desbalanceadas.
+    \end{itemize}
+\end{enumerate}
+
+Los resultados de la evaluación se presentarán mediante visualizaciones claras para facilitar su interpretación:
+\begin{itemize}
+    \item \textbf{Matriz de Confusión:} Para visualizar el rendimiento detallado por cada categoría, identificando fácilmente qué clases son confundidas por el modelo.
+    \item \textbf{Gráficos de Barras:} Para comparar el F1-Score u otras métricas entre las diferentes categorías de interacción, permitiendo identificar las fortalezas y debilidades del modelo.
+    \item \textbf{Tabla de Análisis de Errores:} Se presentarán ejemplos específicos de clasificaciones correctas e incorrectas para realizar un análisis cualitativo que complemente los resultados cuantitativos.
+\end{itemize}
+
+\newpage
+\begin{landscape}
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.6\paperheight,keepaspectratio]{imagenes/pipeline_lr.png}
+  \caption{Pipeline propuesto}
+  \label{fig:pipeline_metodologico}
+\end{figure}
+\end{landscape}
+

@@ -1,0 +1,21 @@
+\subsection{Pruebas Modelos sin CoT}
+\label{ssc:pruebas-experimentacion-sin-cot}
+La siguiente serie de experimentos se realizaron para los modelos \textbf{Llama-3.1-8B-Instruct} y \textbf{Mistral-7B-Instruct-v0.3}.
+\subsubsection{Preparación del entorno}
+Se instalaron los paquetes necesarios, en particular \texttt{transformers}, y se verificó el uso de GPU con \texttt{torch}. Además, se realizaron rutinas de limpieza de memoria (VRAM) antes de la carga del modelo, con el fin de optimizar el uso de recursos.
+
+\subsubsection{Carga del modelo y tokenización}
+El modelo se cargó mediante el módulo \texttt{AutoModelForCausalLM}, mientras que el tokenizador se obtuvo con \texttt{AutoTokenizer}. Posteriormente, se aplicó la plantilla de chat provista por el modelo, permitiendo estructurar las instrucciones (\textit{system}) y la oración a analizar (\textit{user}).
+
+\subsubsection{Extracción de resultados}
+Cada ejecución del modelo produjo una salida compuesta por la respuesta del modelo:
+
+\subsubsection{Ejecución sobre el dataset}
+Se utilizó un dataset previamente etiquetado en formato \texttt{CSV}, compuesto por pares de oraciones y sus categorías correspondientes. El proceso de experimentación consistió en:
+\begin{enumerate}
+    \item Correr el modelo oración por oración.
+    \item Extraer la categoría asignada por el modelo.
+    \item Medir el tiempo de ejecución por cada inferencia.
+    \item Guardar los resultados en un nuevo archivo \texttt{CSV} con las columnas: \texttt{text}, \texttt{respuesta} y \texttt{tiempo}.
+\end{enumerate}
+

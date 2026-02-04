@@ -1,0 +1,16 @@
+\subsection{Hipótesis}
+\label{ssc:Hipo}
+
+El objetivo de este proyecto de título es determinar si un LLM  no afinado puede clasificar las interacciones del profesorado en categorías pedagógicas predefinidas con un nivel de precisión comparable al de un análisis experto, superando las limitaciones de los métodos manuales. 
+
+Para ello, se plantean la siguiente pregunta de investigación y su hipótesis, junto con los criterios numéricos y estadísticos que se emplearán para evaluar su cumplimiento. Las decisiones se basarán en las métricas estándar de clasificación (\textit{macro-F1}), en comparación con las anotaciones de expertos humanos.
+
+\begin{itemize}
+    \item \textbf{RQ1:} ¿Puede un LLM sin afinamiento clasificar las interacciones del profesorado en categorías pedagógicas predefinidas con un desempeño comparable al de un experto humano? \\
+    \textbf{H0:} El LLM sin afinamiento no alcanza un desempeño comparable al de un experto humano.\\
+    \textbf{Criterio de evaluación:} Se considerará que RQ1 se cumple si el LLM sin afinamiento satisface la siguiente condición:
+    \begin{enumerate}
+        \item \textit{Umbral absoluto:} \(\text{F1-Score}_{\text{LLM}} \ge 0.75\). 
+    \end{enumerate}
+    
+\end{itemize}

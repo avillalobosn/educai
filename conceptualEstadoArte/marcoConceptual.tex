@@ -1,0 +1,36 @@
+\section{Marco Conceptual}
+\label{sc:marco_conceptual}
+
+%agregar para evaluaciones docente
+\textit{Machine Learning} es una rama de la inteligencia artificial que proporciona a los sistemas la capacidad de aprender y mejorar a partir de la experiencia de forma automática, sin necesidad de ser programados explícitamente. Es la tecnología clave que permite a las aplicaciones analizar datos y funcionar de manera inteligente. \cite{Sarker2021}%generaod por gemini 2.5 pro revisar si es necesario agregar mas!%
+\newline
+\newline
+\textit{Deep Learning} es una subdisciplina del Machine Learning (ML) que utiliza redes neuronales con múltiples capas (arquitecturas profundas) para aprender representaciones de datos de manera jerárquizada. Este es capaz de aprender y extraer automáticamente características significativas directamente de los datos brutos \cite{Alzubaidi2021}. 
+\newline
+\newline
+\textit{Procesamiento Natural del Lenguaje} es un campo que abarca el procesamiento y entendimiento computacional de los lenguajes humanos. Se basa cada vez más en métodos de computación impulsados por datos, como la estadística, la probabilidad y, sobre todo, el machine learning y el deep learning \cite{NLP}. Dentro de esta rama se encuentra la \textit{Clasificación de Texto}, el cual se basa en categorizar texto en atributos predefinidos o en clases basadas en el contenido del texto en sí \cite{kostina2025largelanguagemodelstext}. Tal se usa en el analisis de sentimientos para determinar el tono emocional (positiva, neutral o negativa) o para detectar si un mensaje es spam o no. %en vola agregar citas%
+\newline
+\newline
+\textit{Reconocimiento Automático del Habla} es el proceso de convertir una señal de audio del habla humana en una representación de texto. El objetivo es que una máquina "escuche" y transcriba el lenguaje hablado a palabras escritas, de la manera más precisa posible \cite{whisper}.
+\newline
+%revisar si es necesario que tenga las metricas de evaluacion
+\subsection{Large Language Models}
+Un Modelo de Lenguaje Grande (LLM) es un sistema de inteligencia artificial de escala masiva, entrenado en vastas cantidades de datos de texto (cientos de gigabytes o terabytes). Su función principal es procesar, comprender y generar texto de manera coherente y similar a la humana, generalizando su conocimiento a una amplia gama de tareas sin necesidad de un entrenamiento específico para cada una. Tales modelos han sido usados en diversas tareas, como resumir, traducir, escribir código, etc \cite{naveed2024comprehensiveoverviewlargelanguage}. Para entender mejor su funcionamiento y aplicación, se presentan algunas de sus características clave:
+\begin{itemize}
+    \item \textit{Prompt}: es la entrada de texto que se le proporciona a un LLM para guiarlo a generar una respuesta.
+    \item \textit{Prompt Engineering}: Es la disciplina de diseñar, construir y refinar cuidadosamente las instrucciones (prompts) que se le proporcionan a un Modelo de Lenguaje Grande (LLM) para guiarlo hacia la generación de resultados deseados, precisos y relevantes \cite{bsharat2024principledinstructionsneedquestioning}. Entre las prácticas mas relevantes se encuentran:
+        \begin{itemize}
+            \item \textit{Zero-shot}: Es una técnica de prompting donde se le pide al modelo que realice una tarea sin proporcionarle ningún ejemplo previo de cómo resolverla. El modelo debe entender y ejecutar la instrucción basándose únicamente en su conocimiento pre-entrenado y la descripción de la tarea proporcionada en el prompt. \cite{radford2019language}
+            \item \textit{Few-shot}: Es una técnica de prompting en la que, además de la instrucción de la tarea, se le proporcionan al modelo un pequeño número de ejemplos de entrada y salida (input/output). Estos ejemplos actúan como una demostración en contexto (in-context learning), ayudando al modelo a comprender mejor el formato y la lógica de la respuesta esperada.\cite{DBLP:journals/corr/abs-2005-14165}
+            \item \textit{Chain-of-Thought}: Es una técnica de prompting avanzada que consiste en instruir al modelo no solo para que dé una respuesta final, sino también para que explique el proceso de razonamiento lógico, paso a paso, que lo llevó a esa conclusión \cite{wei2023chainofthoughtpromptingelicitsreasoning}.
+        \end{itemize} 
+    \item \textit{Finetuning}: Es el proceso de tomar un LLM pre-entrenado (que ya tiene un conocimiento general del lenguaje) y continuar su entrenamiento con un conjunto de datos mucho más pequeño y específico. El objetivo es especializar al modelo para una tarea concreta (ej. responder preguntas médicas) o para alinearlo con valores humanos (ej. ser útil, honesto e inofensivo) \cite{naveed2024comprehensiveoverviewlargelanguage}.
+    \item \textit{Benchmarks}: Son conjuntos de datos y tareas de evaluación estandarizados que se utilizan para medir y comparar el rendimiento de diferentes LLMs de manera objetiva y reproducible. Estos benchmarks prueban habilidades específicas como el conocimiento (MMLU) \cite{hendryckstest2021, hendrycks2021ethics}, habilidades matemáticas (MATH-500) \cite{hendrycksmath2021} y la generación de código (LiveCodeBench) \cite{jain2024livecodebench}.
+    \item \textit{Distillation}: La destilación es un proceso en el que el conocimiento y las capacidades de razonamiento de un modelo de lenguaje grande y potente (el "modelo profesor") se transfieren a un modelo mucho más pequeño y eficiente (el "modelo estudiante"). Esto se logra utilizando las respuestas y los procesos de pensamiento generados por el modelo profesor como datos de entrenamiento para ajustar (fine-tune) el modelo estudiante \cite{deepseekai2025deepseekr1incentivizingreasoningcapability}.
+    \item \textit{Parameters}: son las variables internas (conocidas como "pesos" y "sesgos") de un modelo de red neuronal que se aprenden y ajustan durante el proceso de entrenamiento. Representan el conocimiento que el modelo ha extraído de los datos. El número de parámetros (ej. 175 mil millones en GPT-3) es la medida principal del "tamaño" y la capacidad de un LLM. Esto implica que, a mayor cantidad de parámetros, mayor será el requerimiento computacional para ejecutar el modelo, tanto en términos de memoria como de procesamiento \cite{naveed2024comprehensiveoverviewlargelanguage}. 
+    \item \textit{Context Length}: Es la cantidad máxima de tokens (unidades de texto, que pueden ser palabras o partes de palabras) que un LLM puede procesar como entrada en una sola vez. Cualquier información que esté más allá de esta "ventana de contexto" es ignorada por el modelo para esa consulta específica \cite{naveed2024comprehensiveoverviewlargelanguage}.
+    \item \textit{Token}: es la unidad fundamental en la que se divide el texto antes de ser procesado por un LLM \cite{naveed2024comprehensiveoverviewlargelanguage}.
+\end{itemize}
+
+%en vola agregar para reinforcement learnig y mixture of experts
+``

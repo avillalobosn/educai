@@ -1,0 +1,272 @@
+\section{Estado del Arte}
+\label{sc:EA}
+% buscar paper sosbre uso de LLMs en chat bot assistants
+% buscar benchmarks de llms
+%ej resumen paper
+%Smith et al. (2020) abordan la evaluación docente automatizada mediante el análisis de expresiones faciales y tono de voz usando redes neuronales convolucionales. Su enfoque se basa en un dataset grabado en escuelas de EE. UU., y logran una precisión del 85% al predecir niveles de engagement estudiantil. Sin embargo, su modelo no considera gestos corporales ni interacciones espaciales, limitando su aplicabilidad en entornos más dinámicos o contextos multiculturales como el chileno.
+\subsection{Evaluación docente usando análisis multimodal}
+\label{ssc:eval}
+Lee et al. \cite{Lee2024}, en su artículo titulado "I see you: Teacher Analytics with GPT-4 Vision-Powered Observational Assessment", exploran el uso de Modelos de Lenguaje de Gran Escala (LLMs) con capacidades de procesamiento de imágenes, como GPT-4V, para apoyar el proceso de evaluación docente mediante análisis observacional automatizado. Concluyen que el uso de tales modelos logra un alto nivel de precisión para evaluar habilidades en el dominio conductual (psicomotor) y ofrece explicaciones detalladas para cada evaluación, alineadas con criterios específicos de rúbricas. No obstante, el uso de estos modelos está limitado por la duración de los videos y la velocidad de procesamiento, lo que dificulta su aplicación en evaluaciones en tiempo real. Además, y según los propios investigadores, la naturaleza de caja negra de los sistemas de inteligencia artificial actuales dificulta comprender cómo se generan las evaluaciones, lo cual puede provocar escepticismo respecto a su capacidad para reflejar con precisión los objetivos de aprendizaje. Finalmente, los investigadores destacan que estos modelos tienen el potencial de funcionar como un asistente de observación meticuloso y una ayuda imparcial para la toma de decisiones en contextos de aprendizaje auténtico, mejorando la precisión y objetividad de las evaluaciones.
+
+Por otra parte, se reconoce que los modelos presentan limitaciones para captar aspectos cualitativos del aula, incluyendo interacciones humanas más complejas como la comunicación emocional o afectiva. Por otra parte, aunque no hacen entrega de los prompts que usan, sí describen en detalle la estructura general del sistema de evaluación, el cual se basa en el uso de rúbricas específicas y en una técnica de prompt chaining integrada con LangChain. Finalmente, los investigadores hacen mención del alto costo de uso de GPT-4V. %agregar footnote de prompt chaining y Langchain
+\newline
+
+TeachLivE\texttrademark \cite{teachlive} es una plataforma de simulación diseñada para la formación docente, en la cual los participantes interactúan con avatares controlados por actores humanos entrenados. Este entorno semiestructurado permite a los futuros profesores practicar habilidades pedagógicas específicas, como la gestión del aula, la formulación de preguntas, y la regulación del tiempo de participación estudiantil, en un contexto controlado y reproducible. Para ello, se uso una
+Microsoft Kinect V2 para capturar datos de seguimiento corporal, los cuales se usaron en el software Visual Gesture Builder para etiquetar los movimientos de forma automática. 
+
+\subsection{Classificación de Texto usando LLMs}
+\label{ssc:clasif}
+Miranda et al. \cite{Miranda2024} presentaron en la 43ª Conferencia Internacional de la \textit{Chilean Computer Science Society} (SCCC) un estudio en el que utilizaron modelos de lenguaje grandes (LLMs), en especial GPT-3.5 y GPT-4 por medio de \textit{Zero-Shot Learning}, para  identificar contribuciones relevantes en el proceso de Planning Poker. Se encontró que GPT-4 posee una mayor precisión que GPT-3.5 (91\,\% frente a 76\,\%), aunque su \textit{recall} fue menor (48\,\% frente a 55\,\%).
+%agregar footnote de Planning Poker
+Si bien el estudio sugiere que herramientas como GPT pueden ser útiles para el análisis de colaboración en contextos ágiles, también destaca la importancia de considerar sus limitaciones, especialmente en términos de cobertura. Además, el experimento se basó en clasificaciones previas realizadas por expertos humanos mediante una respuesta binaria (``Sí'' o ``No''). Finalmente, el \textit{prompt}  utilizado para el experimento está disponible en un repositorio de GitHub; sin embargo, el estudio no hace referencia a qué técnica o lineamiento metodológico se utilizó para su elaboración.
+\newline
+
+Savenka et al. \cite{savelka2023}, en el artículo titulado Efficient Classification of Student Help Requests in Programming Courses Using Large Language Models, presentado en el taller Generative AI for Education de NeurIPS 2023, investigan la viabilidad del uso de modelos de lenguaje grande (LLMs), específicamente GPT-3.5 y GPT-4, para clasificar automáticamente solicitudes de ayuda de estudiantes en cursos introductorios de programación en universidades de Estados Unidos y Nueva Zelanda.
+
+En ensayos zero-shot, ambos modelos mostraron rendimientos comparables en la mayoría de las categorías, con precisiones entre el 66\% y 77\%. Al aplicar fine-tuning sobre GPT-3.5 utilizando solo 100 ejemplos etiquetados, el modelo alcanzó una precisión del 84.3\%, acercándose a la consistencia de los anotadores humanos, quienes alcanzaron una precisión promedio del 87.5\%. En general, el estudio demuestra el potencial de los LLMs para automatizar la clasificación de necesidades estudiantiles, reduciendo la carga manual y facilitando el desarrollo de asistentes educativos más personalizados. En general, aun que el estudio demuestra la efectividad de GPT-4 y el fine-tuning para automatizar la clasificación de necesidades estudiantiles en programación, los autores mencionan que tales resultados pueden variar en otros contextos, como son otros esquemas de clasificación o un lenguaje diferente al inglés.
+\newline
+
+Kostina et al. ~\cite{kostina2025largelanguagemodelstext}, en su artículo titulado \textit{Large Language Models for Text Classification: Case Study and Comprehensive Review}, investigan la efectividad de los modelos de lenguaje de gran escala (LLMs), en particular \textit{GPT-4 Turbo} y \textit{LLaMA 3}, para la tarea de clasificación de texto en un contexto multiclase. El estudio se centra en predecir la ubicación geográfica del lugar de trabajo a partir de reseñas escritas, y analiza cómo distintas estrategias de \textit{prompting} influyen en el rendimiento de los modelos, evaluado mediante la métrica F1.
+
+Los resultados indican que \textit{GPT-4 Turbo} alcanzó un puntaje F1 del 87.6\% al emplear una combinación de técnicas como \textit{Few-Shot} (FS), \textit{Chain of Thought} (CoT), \textit{Role-Playing} (RP) y \textit{Naming the Assistant} (NA), siendo estas dos últimas utilizadas de manera conjunta. Le sigue \textit{LLaMA 3} (70B), que obtuvo un F1 del 86.8\% utilizando únicamente las estrategias \textit{Zero-Shot} (ZS) y CoT. 
+
+No obstante, los autores advierten que el uso de RP y NA puede en algunos casos disminuir la efectividad general del modelo, posiblemente debido a una sobrecarga contextual o distracción del objetivo de la tarea. En cambio, las estrategias CoT y FS mostraron consistentemente un impacto positivo en el rendimiento, especialmente en modelos de menor tamaño, lo que sugiere su aplicabilidad como técnica de mejora general en escenarios con recursos computacionales limitados.
+\newline
+
+Wang et al. \cite{wang2024adaptablereliabletextclassification}, en el artículo titulado Adaptable and Reliable Text Classification using Large Language Models, introducen un framework para la clasificación de texto por medio del uso de LLMs. Se encontró que, después de aplicar fine-tuning, el modelo Qwen-7B consiguio un ACC de 0.8338, 0.9713, 0.8400, 0.9938 y un F1 de 0.8433, 0.9713, 0.8302 y 0.9937 para datasets de tweets, económicos, e-commerce y spam, respectivamente .  
+Sin embargo, los investigadores recalcan que los LLMs tienden a arrojar \textit{outputs} anómalos, algunos de los cuales pueden presentar limitaciones a la hora de responder a un \textit{prompt}. Para cuantificar esta inestabilidad, proponen una métrica denominada \textbf{U/E rate (Uncertainty/Error Rate)}, que mide la frecuencia con la cual el modelo se rehúsa a clasificar un contenido (incertidumbre) o entrega respuestas erróneas o irrelevantes (error). Esta métrica se define como:
+
+\[
+\text{U/E} = \frac{U + E}{N}
+\]
+
+donde $U$ representa la cantidad de salidas inciertas, $E$ la cantidad de salidas erróneas y $N$ el total de muestras evaluadas. Esta métrica permite evaluar de forma más integral la confiabilidad de los LLMs más allá de métricas tradicionales como \textit{accuracy} y F1.
+\newline
+
+El usuario \textit{usmanmalik57}, en su artículo titulado \textit{Benchmarking DeepSeek R1 for Text Classification and Summarization}, publicado en \url{www.daniweb.com} \cite{usmanmalik2025deepseek}, evalúa el desempeño del modelo DeepSeek-R1-Distill-Qwen-32B en tareas de clasificación de texto y resumen automático. En su análisis, reporta una \textit{accuracy} del 87\% para la clasificación de texto, y un rendimiento moderado en las métricas ROUGE utilizadas para evaluar la calidad del resumen (rouge1: 0.368321, rouge2: 0.102507 y rougeL: 0.183425). Además, proporciona instrucciones detalladas para la replicación del benchmark. No obstante, destaca que los resultados generados por el modelo no son completamente consistentes entre ejecuciones, lo que evidencia cierta inestabilidad. Cabe señalar que el estudio no contempla el uso de técnicas de \textit{fine-tuning}, lo cual podría haber influido en el desempeño observado.
+\newline
+
+El usuario \textit{usmanmalik57}, en su artículo titulado \textit{Qwen 2.5-72b Vs. Llama 3.3-70b for Text Classification and Summarization }, publicado en \url{www.daniweb.com} \cite{usmanmalik2025qwenllama}, evalúa el desempeño de los modelos Qwen 2.5-72b y LLaMa 3.3-70b en tareas de clasificación de texto y resumen automático por medio del metodo zero-shot. En su análisis, reporta una \textit{accuracy} del 79\% para la clasificación de texto en ambos modelos, y un rendimiento moderado en las métricas ROUGE utilizadas para evaluar la calidad del resumen (rouge1: 0.398943 rouge2: 0.117526 y rougeL: 0.207681 para qwen2.5-72b, y rouge1: 0.329450, rouge2: 0.091876 y rougeL: 0.181219 para LLaMa3.3-70b). Además, proporciona instrucciones detalladas para la replicación del benchmark. %agregar conclusion%
+\newline
+\newline
+En la tabla \ref{tab:resumen_estudios_llm_long} se encuentra el resumén de la subsección \ref{ssc:clasif}.
+\newpage
+
+\begin{landscape} % Inicia el entorno de página horizontal
+\footnotesize % Reduce el tamaño de la fuente para toda la tabla
+\pagestyle{empty}
+\begin{longtable}{@{}l l L{3cm} L{3.5cm} L{4.5cm} L{5cm}@{}}
+% --- Encabezado de la tabla ---
+% Se repetirá en cada página
+\caption{Resumen de Estudios sobre Clasificación de Texto usando LLMs (Multipágina)}\label{tab:resumen_estudios_llm_long}\\
+\toprule
+\textbf{Estudio} & \textbf{LLM Utilizado} & \textbf{Tarea/Dominio} & \textbf{Metodología} & \textbf{Resultados Clave} & \textbf{Insight / Limitación Principal} \\
+\midrule
+\endfirsthead
+% --- Encabezado para las páginas siguientes ---
+\multicolumn{6}{c}%
+{{\tablename\ \thetable{} -- continuación de la página anterior}} \\
+\toprule
+\textbf{Estudio} & \textbf{LLM Utilizado} & \textbf{Tarea/Dominio} & \textbf{Metodología} & \textbf{Resultados Clave} & \textbf{Insight / Limitación Principal} \\
+\midrule
+\endhead
+
+% --- Pie de página para todas las páginas excepto la última ---
+\midrule
+\multicolumn{6}{r}{{Continúa en la siguiente página...}} \\
+\endfoot
+
+% --- Pie de página para la última página ---
+\bottomrule
+\endlastfoot
+
+% --- Contenido de la tabla ---
+\multirow{2}{*}{\cite{Miranda2024}} 
+    & GPT-4 & \multirow{2}{=}{Clasificación de contribuciones en Planning Poker} & \multirow{2}{*}{Zero-Shot Learning} & \textit{Accuracy}: 91\,\%, \textit{Recall}: 48\,\% & Mayor precisión que GPT-3.5, pero con menor cobertura. \\ 
+    \cmidrule(l){2-2} \cmidrule(l){5-6}
+    & GPT-3.5 & & & \textit{Accuracy}: 76\,\%, \textit{Recall}: 55\,\% & El estudio no detalla la metodología utilizada para la creación del prompt. \\ 
+\midrule
+
+\multirow{3}{*}{\cite{savelka2023}} 
+    & GPT-4 & \multirow{3}{=}{Clasificación de solicitudes de ayuda de estudiantes en cursos de programación} & \multirow{2}{*}{Zero-Shot} & \textit{Accuracy}: entre 66\,\% y 77\,\% & Rendimiento base comparable al de GPT-3.5. \\
+    \cmidrule(l){2-2} \cmidrule(l){5-6}
+    & GPT-3.5 & & & \textit{Accuracy}: entre 66\,\% y 77\,\% & \multirow{2}{=}{El fine-tuning con pocos ejemplos mejora significativamente el rendimiento.} \\
+    \cmidrule(l){2-2} \cmidrule(l){4-5}
+    & GPT-3.5 & & Fine-Tuning (con 100 ejemplos) & \textit{Accuracy}: 84.3\,\% & \\ 
+\midrule
+
+\multirow{2}{*}{\cite{kostina2025largelanguagemodelstext}} 
+    & GPT-4 Turbo & \multirow{2}{=}{Clasificación multiclase \newline de reseñas de trabajo (ubicación laboral)} & FS + CoT + RP + NA & \textit{F1-Score}: 87.6\,\% & La combinación de múltiples técnicas de prompting maximiza el rendimiento del modelo. \\
+    \cmidrule(l){2-2} \cmidrule(l){4-6}
+    & LLaMA 3 (70B) & & ZS + CoT & \textit{F1-Score}: 86.8\,\% & CoT y FS demuestran ser consistentemente beneficiosos. En contraste, Role-Playing (RP) y Naming the Assistant (NA) pueden degradar el rendimiento. \\ 
+\midrule
+
+\cite{wang2024adaptablereliabletextclassification}
+    & Qwen-7B & Clasificación de texto en múltiples dominios (tweets, e-commerce, spam, etc.) & Fine-Tuning & F1-Scores entre 0.83 y 0.99 dependiendo del dataset. & Introduce la métrica \textbf{U/E Rate (Uncertainty/Error Rate)} para cuantificar la inestabilidad y falta de confiabilidad de los LLMs. \\ 
+    \midrule
+
+\multirow{2}{*}{\cite{usmanmalik2025deepseek,usmanmalik2025qwenllama}} 
+    & DeepSeek-R1 Distill (32B) & Clasificación de texto y resumen & Zero-Shot & \textit{Accuracy}: 87\,\% (Clasificación) & El modelo muestra inestabilidad, con resultados no consistentes entre ejecuciones. No se empleó fine-tuning. \\ 
+    \cmidrule(l){2-6}
+    & \begin{tabular}[t]{@{}l@{}}Qwen 2.5 (72B) y \\ LLaMA 3.3 (70B)\end{tabular} & Clasificación de texto y resumen & Zero-Shot & \textit{Accuracy}: 79\,\% (Clasificación) & Ambos modelos tienen un rendimiento idéntico en clasificación. Qwen 2.5 muestra un rendimiento superior en tareas de resumen automático. \\
+\end{longtable}
+\end{landscape} % Finaliza el entorno de página horizontal
+
+\pagestyle{headings}
+\subsection{Reconocimiento Automático del Habla}
+\label{ssc:asr}
+El modelo \textit{Whisper}, desarrollado por OpenAI \cite{whisper}, es un sistema de reconocimiento automático del habla (ASR) multilingüe y multitarea entrenado con 680.000 horas de datos supervisados. Destaca por su capacidad para transcribir, traducir y detectar el idioma de manera robusta en distintos idiomas y condiciones acústicas. Sin embargo, aunque este modelo posee un Word Error Rate (WER) de un 5.6\% para el español, no existe evidencia de que Whisper haya sido entrenado con la fonética chilena, por lo que es posible que dicha tasa sea mayor en este contexto.
+\newline
+\newline
+El modelo \textit{Whisper Small ES-CL}, desarrollado por Roberto Castro-Vexler \cite{castrovexler_whisper_escl_2023}, es una versión afinada de \textit{openai/whisper-small} entrenada sobre el dataset chileno de OpenSLR. Alcanzó una tasa de error de palabras (WER) de 5{,}93\% y una pérdida de validación de 0{,}1552.
+
+\begin{table}[H]
+\centering
+\caption{Comparación de modelos ASR (Reconocimiento Automático del Habla)}
+\label{tab:comparacion_asr}
+\begin{tabular}{|p{3.5cm}|p{2.5cm}|p{3.5cm}|p{2.5cm}|p{4cm}|}
+\hline
+\textbf{Modelo} & \textbf{Código Abierto} & \textbf{Entrenamiento / Dataset} & \textbf{WER Español} & \textbf{Observaciones} \\
+\hline
+\textit{Whisper (OpenAI)}~\cite{whisper} & Sí & 680.000 horas multilingües supervisadas & 5.6\% (español) & Multilingüe y multitarea. Sin evidencia de entrenamiento con fonética chilena. Puede tener errores regionales. \\
+\hline
+\textit{Whisper Small ES-CL}~\cite{castrovexler_whisper_escl_2023} & Sí & Versión afinada de \textit{whisper-small} con dataset chileno (OpenSLR) & 5.93\% (chileno) & Modelo específico para español chileno. Mejora esperada en fonética regional. Pérdida de validación: 0.1552. \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Diarización}
+\label{ssc:diar}
+\textit{pyannote.audio}, desarrollado por Hervé Bredin~\cite{Bredin23}, es un conjunto de herramientas de código abierto escrito en Python para el proceso de diarización de hablantes. Su enfoque se basa en tres etapas principales: primero, la segmentación de hablantes mediante una ventana deslizante (local); segundo, la generación de representaciones neuronales (embeddings) para cada segmento de hablante (también a nivel local); y tercero, la agrupación jerárquica aglomerativa (a nivel global) para identificar los distintos participantes.
+
+En los benchmarks más representativos de un entorno de clase, \textit{pyannote.audio} presenta un porcentaje de confusión (\textit{Conf\%}) y de omisión (\textit{Miss\%}) de 4.0\% y 4.4\% respectivamente en el benchmark AISHELL-4, y de 5.7\% y 9.5\% en el benchmark AMI, lo que evidencia un desempeño competitivo para aplicaciones educativas.
+\newline
+\newline
+Park et al y NVIDIA \cite{park2024sortformerseamlessintegrationspeaker}, en su artículo titulado Sortformer: Seamless Integration of Speaker Diarization and ASR by Bridging Timestamps and Tokens, proponen un novedoso modelo neuronal llamado Sortformer. Este modelo aborda el problema de la permutación en la diarización de hablantes mediante una nueva función de pérdida denominada Sort Loss, que organiza las predicciones según el orden de llegada de las intervenciones, permitiendo así resolver la asignación de hablantes sin recurrir a Permutation Invariant Loss (PIL). 
+
+En tareas de diarización, se reportan DERs tan bajos como 5.87\% en el dataset CALLHOME-part2 y 6.49\% en DIHARD3, utilizando la pérdida híbrida con postprocesamiento de timestamps.
+
+Sin embargo, los autores señalan varias limitaciones. El modelo muestra un rendimiento decreciente en escenarios con cinco o más hablantes, lo que restringe su aplicabilidad en entornos altamente concurridos. Además, Sortformer presenta dificultades para manejar intervenciones muy breves o superpuestas, lo cual puede afectar la calidad de la diarización en conversaciones más dinámicas. Finalmente, si bien el modelo puede entrenarse de forma conjunta con ASR, su dependencia en arquitecturas específicas como Canary limita su generalización inmediata a otros sistemas de reconocimiento automático de voz. Además, según la página de HuggingFace del mismo modelo, \textit{Sortformer} la duración máxima de los audios a diarizar esta sujeta a la memoria disponible de la GPU utilizada; por ejemplo, en una RTX A6000 de 48 GB, el límite se encuentra en aproximadamente 12 minutos. Finalmente, dado que el modelo fue entrenado con conjuntos de datos públicos compuestos principalmente por habla en inglés, su desempeño puede verse afectado al aplicarse sobre audio en otros idiomas o en contextos fuera del dominio original, como grabaciones con ruido de fondo.
+
+\begin{table}[H]
+\centering
+\caption{Comparación de herramientas para diarización de hablantes}
+\label{tab:comparacion_diarizacion}
+\begin{tabular}{|p{3cm}|p{3cm}|p{3.5cm}|p{3cm}|p{3.5cm}|}
+\hline
+\textbf{Herramienta / Modelo} & \textbf{Código Abierto} & \textbf{Enfoque Técnico} & \textbf{Rendimiento en Benchmarks} & \textbf{Limitaciones y Observaciones} \\
+\hline
+\textit{pyannote.audio}~\cite{Bredin23} & Sí & Segmentación + Embeddings + Clustering jerárquico aglomerativo & \textbf{AISHELL-4}: Conf 4.0\%, Miss 4.4\% \newline \textbf{AMI}: Conf 5.7\%, Miss 9.5\% & Buen rendimiento educativo. No se menciona límite de hablantes, pero puede requerir ajuste fino para otros dominios. \\
+\hline
+\textit{Sortformer}~\cite{park2024sortformerseamlessintegrationspeaker} & Sí & Modelo neuronal con \textit{Sort Loss} para evitar PIL; integración con ASR & \textbf{CALLHOME-part2}: DER 5.87\% \newline \textbf{DIHARD3}: DER 6.49\% & Bajo rendimiento con más de 5 hablantes o turnos breves/superpuestos. Limitado a duración de audio según GPU (12 min en RTX A6000). Dominio limitado al inglés y ambientes controlados. \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\subsection{Large Language Models}
+\label{ssc:LLM}
+\textit{DeepSeek-R1} es un modelo de lenguaje de gran escala (\textit{Large Language Model}, LLM) de código abierto desarrollado por la startup china DeepSeek~\cite{deepseekai2025deepseekr1incentivizingreasoningcapability}. Está diseñado para abordar tareas complejas como razonamiento lógico, resolución de problemas matemáticos y generación de código. El modelo se basa en una arquitectura densa de hasta 685 mil millones de parámetros, de los cuales 37 mil millones son activados durante la inferencia. Además, admite contextos de hasta 128{,}000 tokens, lo que le permite manejar entradas extensas con coherencia contextual.
+
+Su entrenamiento combina una fase inicial basada exclusivamente en aprendizaje por refuerzo desde cero (\textit{Reinforcement Learning from Scratch}) con una etapa posterior de preentrenamiento supervisado, lo cual mejora la legibilidad, estabilidad y coherencia de las respuestas generadas. Según los autores, \textit{DeepSeek-R1} alcanza un rendimiento comparable al modelo OpenAI-o1 en tareas de razonamiento, superando a otros LLMs de código abierto en varios benchmarks.
+
+Una de las ventajas más destacadas del modelo es su naturaleza completamente abierta, lo que permite su ejecución local y la posibilidad de aplicar técnicas de \textit{fine-tuning} sin necesidad de depender de APIs externas. Además, gracias a su entrenamiento con refuerzo (\textit{Reinforcement Learning}), el modelo tiende a generar respuestas de tipo “pensamiento en voz alta” mediante estrategias de \textit{Chain of Thought} (CoT), lo cual no solo mejora el razonamiento paso a paso, sino que también facilita el diseño de \textit{prompts} más efectivos y el proceso de depuración de tareas complejas.
+
+No obstante, el modelo presenta algunas limitaciones. Dado que ha sido desarrollado bajo lineamientos alineados con las políticas del Partido Comunista Chino (CCP), se ha observado la aplicación de filtros o censura frente a temas políticamente sensibles, como la masacre de Tiananmen~\cite{lu2025deepseek}. Asimismo, el modelo ha mostrado dificultades al generar salidas en formatos estructurados como JSON, y su rendimiento puede degradarse ante ligeras variaciones en los \textit{prompts}. Finalmente, debido a las altas demandas computacionales de la versión completa, se recomienda utilizar versiones destiladas como \textit{DeepSeek-R1-Distill-Qwen-32B} o hasta \textit{Deepseek-R1-0528-Qwen3-8B}, que conservan capacidades de razonamiento mediante \textit{Chain of Thought} y son más adecuadas para entornos con recursos limitados.%agregar parametros, context length y parametros activados%
+\newline
+\newline
+\textit{GPT-4o} es un modelo de lenguaje de gran escala de OpenAI~\cite{openai2024gpt4ocard}, el cual mantiene una inteligencia equivalente a la de \textit{GPT-4}~\cite{openai2024gpt4technicalreport}, pero con mejoras significativas en velocidad y eficiencia. Es dos veces más rápido y un 50\% más económico de operar que \textit{GPT-4 Turbo}, y admite contextos de hasta 128{,}000 tokens. Además, ha demostrado avances en capacidades multilingües, soportando más de 50 idiomas y alcanzando una puntuación de 88.7 en el benchmark MMLU, superando los 86.5 de \textit{GPT-4}.
+
+No obstante, \textit{GPT-4o} presenta varias limitaciones. Aunque ha mejorado en la generación de salidas estructuradas como JSON, aún puede mostrar inconsistencias en la sintaxis cuando se le solicitan formatos anidados o complejos. Asimismo, por tratarse de un modelo cerrado operado exclusivamente a través de API, se ha documentado que tiende a presentar un comportamiento conocido como \textit{adulación} \cite{delvalle2025chatgpt, sycophancy}, en el cual ofrece respuestas excesivamente complacientes, elusivas o genéricas ante preguntas sensibles, críticas o mal formuladas, lo que puede dificultar su aplicación en contextos de investigación más exigentes. %mejorar ultima parte para incluir contexto educativo para evaluar performance de profesor%
+
+Además, el acceso al modelo requiere conexión constante con los servidores de OpenAI, y su uso mediante la API conlleva un costo variable dependiendo del número de tokens procesados, lo que puede representar una barrera económica para aplicaciones a gran escala o para su integración en sistemas locales.
+\newline
+\newline
+\textit{GPT-5}~\cite{openai2025gpt5} es el modelo de lenguaje insignia de OpenAI, siendo un sucesor directo a \textit{GPT-4o} y con mejoras significativas con respecto a su predecesor. Aun así, y al igual que con el modelo anterior, el acceso a este requiere conexión constante con los servidores de OpenAI, y su uso mediante la API conlleva un costo variable dependiendo del número de tokens procesados.
+\newline
+\newline
+\textit{gpt-oss-120b} y \textit{gpt-oss-20b} ~\cite{openai2025gptoss120bgptoss20bmodel} son dos modelos de lenguaje de gran escala de código abierto desarrollados por OpenAI. Ambos modelos son transformers \textit{Mixture-of-Experts} (MoE) autoregresivos en base a las arquitecturas GPT-2 y GPT-3, con 116.8 y 20.9 billones de parámetros, respectivamente. Por otra parte, los pesos del modelo han sido quantizados a 4.25 bits por parámetro, lo que permite que el modelo de 20B pueda ejecutarse con solo 16GB de memoria. Además, soporta contextos de hasta 131.072 tokens , lo que le permite procesar entradas extensas con razonamiento paso a paso.
+
+El entrenamiento se llevó a cabo sobre billones de tokens de texto, con un fuerte énfasis en dominios STEM, programación y conocimiento general. Posteriormente, se aplicaron técnicas de \textit{post-training} basadas en razonamiento de cadena de pensamiento (\textit{Chain of Thought}, CoT) y aprendizaje por refuerzo, lo que potencia sus capacidades de razonamiento. 
+
+En cuanto a su desempeño multilingüe, \textit{gpt-oss-20b} fue evaluado en la variante en español del benchmark \textit{MMMLU}~\cite{hendrycks2021measuringmassivemultitasklanguage}, un conjunto de exámenes de nivel universitario traducidos profesionalmente. Los resultados muestran que el modelo alcanza un rendimiento del 79.7\%. Tal refleja que, a pesar de su menor tamaño, \textit{gpt-oss-20b} logra una capacidad competitiva en español, especialmente en contextos académicos, consolidándose como una alternativa abierta y eficiente para tareas de razonamiento multilingüe.
+
+Una ventaja clave del modelo es su carácter completamente abierto, lo cual que permite su ejecución local. No obstante, presenta limitaciones importantes: su precisión factual es menor que la de modelos cerrados de última generación, mostrando tasas más altas de alucinación en preguntas de conocimiento general. 
+
+\textit{Qwen3} es una familia de modelos de lenguaje de gran escala (\textit{Large Language Models}, LLMs) de código abierto desarrollada por Alibaba Cloud~\cite{qwen3}. Está diseñada para ofrecer alto rendimiento y eficiencia en una amplia gama de tareas, y cuenta con soporte para 119 lenguas y dialectos. La colección incluye dos modelos basados en la arquitectura \textit{Mixture-of-Experts} (MoE), con hasta 235 mil millones de parámetros, de los cuales solo 22 mil millones se activan por inferencia, utilizando 8 expertos entre 128 posibles por token. Además, se publicaron seis modelos densos, con tamaños que van desde 0.6 hasta 32 mil millones de parámetros. A partir de los 4 mil millones de parámetros, todos los modelos admiten contextos de hasta 128{,}000 tokens, lo que les permite manejar entradas extensas con coherencia contextual.
+
+El entrenamiento de Qwen3 se basó en un corpus multilingüe diverso que abarca 119 lenguas y alcanza los 26 trillones de tokens. Durante la fase de post-entrenamiento, se aplicó un enfoque centrado en el desarrollo de habilidades de razonamiento, empleando un conjunto de datos etiquetado para enseñar estrategias de \textit{Chain of Thought} (CoT). Posteriormente, se integró entrenamiento por refuerzo (\textit{Reinforcement Learning}) con el fin de estabilizar las respuestas generadas. Una etapa adicional, denominada \textit{Thinking Mode Fusion}, permitió equilibrar las capacidades de razonamiento con la generación directa de respuestas más breves o pragmáticas, combinando así modos de “pensar” y “no pensar”. Finalmente, los modelos se destilaron en cinco versiones densas y una basada en MoE.
+
+Una de las principales ventajas de Qwen3 radica en su naturaleza completamente abierta, lo que permite su ejecución local y el uso de técnicas de \textit{fine-tuning} sin necesidad de depender de servicios externos. Gracias a su entrenamiento especializado, los modelos tienden a generar respuestas de tipo “pensamiento en voz alta” a través de estrategias CoT, lo cual facilita tanto el razonamiento paso a paso como el diseño de \textit{prompts} más efectivos y procesos de depuración interpretables. Además, mediante la técnica de \textit{Thinking Mode Fusion}, es posible limitar el tiempo dedicado al pensamiento. Según sus autores, la versión distilada \textit{Qwen3-32B} ofrece un rendimiento comparable al modelo \textit{OpenAI-o3-mini (medium)} en tareas de razonamiento lógico y resolución de problemas.
+
+Sin embargo, a pesar de que el documento original no explicita limitaciones técnicas, es relevante considerar ciertos aspectos. Al haber sido desarrollado por una empresa sujeta a las políticas del Partido Comunista Chino (CCP), existe la posibilidad de aplicación de filtros o censura frente a tópicos políticamente sensibles. Asimismo, no se dispone de evidencia suficiente sobre su capacidad para generar salidas en formatos estructurados como JSON, ni sobre su robustez frente a pequeñas variaciones en los \textit{prompts}. Finalmente, debido a los elevados requerimientos computacionales de las versiones completas, se recomienda emplear versiones destiladas como \textit{Qwen3-32B}, que conservan capacidades de razonamiento avanzadas mediante CoT y resultan más adecuadas para entornos con recursos limitados.
+%ta todo chamullao fakjsndasd arreglarlo en vola agregar que en el paper no se mencionan limitaciones, a diferencia %
+\newline
+\newline
+\textit{Llama 3} es una familia de modelos de lenguaje de gran escala (\textit{Large Language Models}, LLMs) de código abierto desarrollada por el equipo de IA de Meta~\cite{grattafiori2024llama3herdmodels}. Esta colección, denominada la "manada Llama 3", está diseñada para ofrecer un rendimiento de vanguardia en tareas de multilingüismo, codificación, razonamiento y uso de herramientas. La familia incluye varios modelos densos, con tamaños de 8, 70 y 405 mil millones de parámetros. El modelo más grande, Llama 3 405B, es un transformador denso que admite una ventana de contexto de hasta 128,000 tokens, lo que le permite procesar y mantener coherencia en entradas de texto muy extensas.
+
+El entrenamiento de Llama 3 se articula en dos fases principales: pre-entrenamiento y post-entrenamiento. Para el pre-entrenamiento, se utilizó un corpus de aproximadamente 15 trillones de tokens multilingües, casi 10 veces más datos que en Llama 2, con un enfoque riguroso en la calidad y curación de los datos. El entrenamiento del modelo 405B requirió cerca de 50 veces más cómputo que su predecesor. Durante la fase de post-entrenamiento, se aplicaron múltiples rondas de ajuste supervisado (SFT), muestreo por rechazo (RS) y optimización de preferencia directa (DPO) para alinear los modelos con las preferencias humanas, mejorar su capacidad para seguir instrucciones y reforzar habilidades específicas.
+
+Una de las ventajas clave de Llama 3 es su carácter abierto, destacando la publicación de los pesos del modelo de 405B, lo que fomenta la innovación y el escrutinio por parte de la comunidad investigadora. A diferencia de otros enfoques, Llama 3 opta por una arquitectura de transformador denso en lugar de \textit{Mixture-of-Experts} (MoE) para maximizar la estabilidad del entrenamiento a gran escala. Según sus autores, Llama 3 405B ofrece un rendimiento comparable a modelos líderes como GPT-4o y Claude 3.5 Sonnet en una amplia gama de benchmarks académicos.
+
+Aunque el documento detalla un desarrollo exhaustivo, también expone ciertas limitaciones y consideraciones. A diferencia de otros modelos diseñados para el razonamiento explícito, Llama 3 no genera trazas de pensamiento (\textit{Chain of Thought}) de forma nativa en sus respuestas, lo que puede dificultar la depuración de prompts y la interpretación de su proceso de razonamiento, resultando en respuestas de menor calidad para tareas complejas. Asimismo, los elevados requerimientos computacionales de sus versiones más potentes (70B y 405B) representan un desafío práctico. Para contextos con recursos limitados, esto podría implicar depender únicamente del modelo de 8B, cuyo rendimiento, aunque sólido para su tamaño, es considerablemente inferior.
+\newline
+\newline
+\textit{Mistral-7B-Instruct-v0.3} es un modelo de lenguaje de gran escala de código abierto desarrollado por Mistral AI~\cite{jiang2023mistral7b}. Consta de 7 mil millones de parámetros y ha sido diseñado para lograr un balance entre rendimiento y eficiencia computacional. A pesar de su menor tamaño, el modelo supera de manera consistente a \textit{LLaMA 2-13B} en todos los benchmarks evaluados, y alcanza resultados comparables o superiores al modelo \textit{LLaMA 1-34B} en tareas de razonamiento, matemáticas y generación de código.
+
+Además de la versión base, los autores han publicado \textit{Mistral 7B-Instruct}, un modelo ajustado con datos de instrucciones que logra superar a \textit{LLaMA 2-13B Chat} tanto en evaluaciones automáticas como en pruebas humanas, y se posiciona como una de las mejores alternativas abiertas para interacción conversacional. En el benchmark \textit{MMLU}, por ejemplo, \textit{Mistral 7B} alcanza un 60.1\%, superando de forma amplia a \textit{LLaMA 2-7B} (44.4\%) y \textit{LLaMA 2-13B} (55.6\%).
+
+No obstante, \textit{Mistral 7B} también presenta limitaciones. Aunque su rendimiento es sobresaliente en razonamiento, matemáticas y programación, en tareas de conocimiento general muestra una capacidad de compresión de información más baja en comparación con modelos de mayor tamaño, debido a su número limitado de parámetros. Asimismo, su robustez depende en gran medida de la calidad de los datos de ajuste y de los \textit{prompts} empleados. Aun con estas restricciones, el modelo representa un avance significativo en la creación de LLMs eficientes, accesibles y de alto rendimiento.
+
+\begin{landscape}
+\begin{longtable}{|p{3.4cm}|p{2.5cm}|p{2.5cm}|p{3cm}|p{2.5cm}|p{2.5cm}|}
+\caption{Comparación entre modelos de lenguaje de gran escala (LLMs)}
+\label{tab:comparacion_llms} \\
+
+\hline
+\textbf{Modelo} & \textbf{Código Abierto} & \textbf{Paga / Gratuito} & \textbf{Parámetros (Total / Activos)} & \textbf{Ventana de Contexto} & \textbf{Características Distintivas} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Modelo} & \textbf{Código Abierto} & \textbf{Paga / Gratuito} & \textbf{Parámetros (Total / Activos)} & \textbf{Ventana de Contexto} & \textbf{Características Distintivas} \\
+\hline
+\endhead
+
+\hline
+\endfoot
+
+\hline
+\endlastfoot
+
+\textit{DeepSeek-R1} & Sí & Gratuito & 685B & 128,000 tokens & CoT nativo, ejecución local, entrenamiento con RL \\
+\hline
+\textit{DeepSeek-R1-Distill-Qwen-32B} & Sí & Gratuito & 32B (denso) & 128,000 tokens & Versión destilada eficiente, CoT, apto para entornos limitados \\
+\hline
+\textit{DeepSeek-R1-0528-Qwen3-8B} & Sí & Gratuito & 8B (denso) & 128,000 tokens & Versión destilada eficiente, CoT, apto para entornos limitados \\
+\hline
+\textit{GPT-4o} & No & Paga (API) & No especificado & 128,000 tokens & Multilingüe (50+), rendimiento superior, comportamiento “glazing” \\
+\hline
+\textit{Qwen3-235B-MoE} & Sí & Gratuito & 235B / 22B (8/128 expertos) & 128,000 tokens (desde 4B) & CoT, Thinking Mode Fusion, soporte para 119 lenguas \\
+\hline
+\textit{Qwen3-32B (Denso)} & Sí & Gratuito & 32B & 128,000 tokens & Versión destilada eficiente, razonamiento avanzado \\
+\hline
+\textit{Qwen3-16B (Denso)} & Sí & Gratuito & 16B & 128,000 tokens & Versión destilada eficiente, razonamiento avanzado \\
+\hline
+\textit{Qwen3-8B (Denso)} & Sí & Gratuito & 8B & 128,000 tokens & Versión destilada eficiente, razonamiento avanzado \\
+\hline
+\textit{Qwen3-4B (Denso)} & Sí & Gratuito & 4B & 128,000 tokens & Versión destilada eficiente, razonamiento avanzado \\
+\hline
+\textit{Qwen3-0.6B (Denso)} & Sí & Gratuito & 0.6B & 128,000 tokens & Versión destilada eficiente, razonamiento avanzado \\
+\textit{Llama 3-405B} & Sí & Gratuito & 405B & 128,000 tokens & Comparable a GPT-4o, no genera CoT nativamente \\
+\hline
+\textit{Llama 3-70B} & Sí & Gratuito & 70B & No especificado & Alta calidad, accesible para quienes no pueden usar 405B \\
+\hline
+\textit{Llama 3-8B} & Sí & Gratuito & 8B & No especificado & Opción liviana para recursos limitados \\
+\hline
+\textit{Mistral-7B-Instruct-v0.3} & Sí & Gratuito & 7B & 4,000 tokens & Modelo eficiente de código abierto, supera a LLaMA 2-13B, rendimiento competitivo en razonamiento, matemáticas y generación de código \\
+\hline
+\textit{gpt-oss-20b} & Sí & Gratuito & 20.9B (MoE) & 131,072 tokens & Modelo de código abierto basado en arquitectura GPT, cuantizado a 4.25 bits; razonamiento mediante CoT y aprendizaje por refuerzo, competitivo en tareas multilingües \\
+\hline
+\end{longtable}
+\end{landscape}

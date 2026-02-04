@@ -1,0 +1,470 @@
+\subsection{Pruebas y experimentación con el modelo no afinado}
+
+Cargamos el dataset etiquetado por el modelo no afinado **resultados\_no\_entrenado.csv** y el dataset etiquetado de forma manual **22\_01\_25\_01\_limpio.csv**.
+
+\begin{lstlisting}[language=Python]
+import pandas as pd
+
+manual_csv = "22_01_25_01_limpio.csv"
+no_entrenado_csv = "resultados_no_entrenado.csv"
+
+df_manual = pd.read_csv(manual_csv)
+df_no_entrenado =  pd.read_csv(no_entrenado_csv)
+
+# dir de imagenes
+imagenes = "C:\Users\hotal\OneDrive\Documentos\UV\Semestre 11\seminario1\tesis\imagenes"
+\end{lstlisting}
+Las columnas del dataset original son las siguientes:
+- **Unnamed: 0**: columna residual generada por el modulo csv de Python.
+- **start**: Tiempo en segundos. Indica el inicio de la oración.
+- **end**: Tiempo en segundos. Indica el final de la oración.
+- **text**: Oración dicha por el profesor.
+- **etiqueta**: Categorizada de forma manual por un humano. Las categorías son las siguientes:
+    - **contenido de la clase**: El/la profesor/a presenta, explica o desarrolla los temas de la asignatura.
+    - **otra interaccion**: Cualquier oración que no corresponda a las categorías anteriores
+    - **fomento de la participacion**: El/la profesor/a anima explícitamente a los estudiantes a hacer preguntas o participar.
+    - **refuerzo positivo**: El/la profesor/a utiliza expresiones de validación o aliento.
+    - **expectativas positivas**: El/la profesor/a expresa confianza en las capacidade del estudiante.
+
+Con respecto al dataset generado por el LLM, sus columnas son las siguientes:
+- **text**: Oración dicha por el profesor.
+- **cot**: Chain-Of-Thought generada por el modelo antes de entregar una respuesta. Esta nos dará indicios del porque eligió la categoría para cada oración. 
+- **respuesta**: Respuesta dada por el modelo. Se espera que esta sea igual a una de las cinco categorías del dataset anterior. 
+- **tiempo**: Tiempo en segundos. Cuanto demoro el modelo en generar el CoT y la respuesta en conjunto.
+
+Revisamos cada set para confirmar que se cargaron de forma correcta
+
+\begin{lstlisting}[language=Python]
+print("Dataset etiquetado de forma manual")
+print(df_manual.columns)
+print(df_manual)
+
+
+print("Dataset etiquetado por el modelo no entrenado")
+print(df_no_entrenado.columns)
+print(df_no_entrenado)
+\end{lstlisting}
+\begin{verbatim}
+Dataset etiquetado de forma manual
+Index(['Unnamed: 0', 'start', 'end', 'text', 'etiqueta'], dtype='object')
+     Unnamed: 0     start       end  \
+0            28   186.066   190.371   
+1            29   192.532   197.134   
+2            30   198.834   208.718   
+3            31   209.498   220.342   
+4            32   221.982   233.725   
+..          ...       ...       ...   
+535         564  3511.516  3537.756   
+536         565  3541.339  3544.921   
+537         566  3546.902  3554.687   
+5
+\end{verbatim}
+Calculemos cuanto tiempo demoro en correr el modelo para las 540 oraciones, junto a otras metricas relacionadas al tiempo.
+
+\begin{lstlisting}[language=Python]
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Supongamos que df_no_entrenado["tiempo"] son valores numéricos (ej: segundos o ms)
+
+# 1️⃣ Estadísticas básicas
+metricas = df_no_entrenado["tiempo"].describe(percentiles=[0.25, 0.5, 0.75, 0.95])
+print("=== Métricas descriptivas ===")
+print(metricas)
+
+# 2️⃣ Gráfico de distribución (histograma)
+plt.hist(df_no_entrenado["tiempo"], bins=20, edgecolor="black")
+plt.title("Distribución de tiempos")
+plt.xlabel("Tiempo")
+plt.ylabel("Frecuencia")
+plt.show()
+
+# 3️⃣ Boxplot para ver outliers
+plt.boxplot(df_no_entrenado["tiempo"], vert=False)
+plt.title("Boxplot de tiempos")
+plt.xlabel("Tiempo")
+plt.show()
+
+\end{lstlisting}
+\begin{verbatim}
+=== Métricas descriptivas ===
+count    540.000000
+mean      35.064357
+std       10.333913
+min       16.129769
+25%       28.796176
+50%       33.321083
+75%       39.138281
+95%       53.592758
+max      102.874490
+Name: tiempo, dtype: float64
+
+\end{verbatim}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+Hay una distribución tipo campana en los tiempos de generación de respuesta del modelo. Revisaremos si esta esta relacionada con la cantidad de palabras o letras de la oración que se le entrego al modelo.
+
+\begin{lstlisting}[language=Python]
+# Add a column with text length (characters)
+df_no_entrenado["text_length"] = df_no_entrenado["text"].str.len()
+
+# Or: number of words
+df_no_entrenado["word_count"] = df_no_entrenado["text"].str.split().str.len()
+
+# Correlation (Pearson by default)
+corr_char = df_no_entrenado["text_length"].corr(df_no_entrenado["tiempo"])
+corr_words = df_no_entrenado["word_count"].corr(df_no_entrenado["tiempo"])
+
+print(f"Correlation (characters vs tiempo): {corr_char:.4f}")
+print(f"Correlation (words vs tiempo): {corr_words:.4f}")
+
+import matplotlib.pyplot as plt
+
+# Scatterplot characters vs tiempo
+plt.scatter(df_no_entrenado["text_length"], df_no_entrenado["tiempo"], alpha=0.6)
+plt.title("Text length (chars) vs Tiempo")
+plt.xlabel("Text length (characters)")
+plt.ylabel("Tiempo")
+plt.show()
+
+# Scatterplot words vs tiempo
+plt.scatter(df_no_entrenado["word_count"], df_no_entrenado["tiempo"], alpha=0.6, color="orange")
+plt.title("Word count vs Tiempo")
+plt.xlabel("Word count")
+plt.ylabel("Tiempo")
+plt.show()
+
+
+
+\end{lstlisting}
+\begin{verbatim}
+Correlation (characters vs tiempo): 0.0600
+Correlation (words vs tiempo): 0.0660
+
+\end{verbatim}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+Al ver el CoT generado por el modelo, uno se da cuenta de forma automática que este esta pensando en inglés, siendo que le pedimos en el mismo prompt que pensara en español. COntemos cuantas hay en inglés y en español.
+
+\begin{lstlisting}[language=Python]
+import langid
+
+# Detectar idioma del CoT
+df_no_entrenado["cot_idioma"] = df_no_entrenado["cot"].apply(lambda x: langid.classify(str(x))[0])
+
+# Contar ocurrencias por idioma
+conteo_idiomas = df_no_entrenado["cot_idioma"].value_counts()
+
+print(conteo_idiomas)
+
+conteo_idiomas.plot(kind="pie", autopct="%1.1f%%", colors=["skyblue", "salmon"])
+plt.title("Distribución porcentual de CoT por idioma")
+plt.ylabel("")  # quitar etiqueta extra
+plt.show()
+
+\end{lstlisting}
+\begin{verbatim}
+cot_idioma
+es    440
+en    100
+Name: count, dtype: int64
+
+\end{verbatim}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+Por otra parte, hay varias respuesta outliers generadas por el modelo, referentes al tiempo tomado en generarlas. Tales las guardaremos (PERO NO QUITAREMOS) del dataframe **df\_no\_entrenado** al dataframe **df\_outliers**
+Tales outliers serán definidos por la regla de Tukey: Q3 + 1.5·IQR
+
+\begin{lstlisting}[language=Python]
+Q1 = df_no_entrenado["tiempo"].quantile(0.25)
+Q3 = df_no_entrenado["tiempo"].quantile(0.75)
+IQR = Q3 - Q1
+
+# Definir límites
+lower_bound = Q1 - 1.5 * IQR
+upper_bound = Q3 + 1.5 * IQR
+
+# Filtrar outliers
+df_outliers = df_no_entrenado[(df_no_entrenado["tiempo"] < lower_bound) | 
+                              (df_no_entrenado["tiempo"] > upper_bound)]
+
+# Cantidad de outliers
+n_outliers = len(df_outliers)
+
+# Porcentaje sobre el total
+pct_outliers = n_outliers / len(df_no_entrenado) * 100
+
+# Resumen estadístico solo de los outliers
+stats_outliers = df_outliers["tiempo"].describe()
+
+# Valores mínimo y máximo de los outliers
+min_outlier = df_outliers["tiempo"].min()
+max_outlier = df_outliers["tiempo"].max()
+
+# Mostrar resultados
+print("Porcentaje sobre el total: {:.2f}%".format(pct_outliers))
+print("\nResumen estadístico:")
+print(stats_outliers)
+df_outliers
+\end{lstlisting}
+\begin{verbatim}
+Porcentaje sobre el total: 3.89%
+
+Resumen estadístico:
+count     21.000000
+mean      67.892708
+std       14.293820
+min       54.654865
+25%       56.907916
+50%       61.537638
+75%       82.115308
+max      102.874490
+Name: tiempo, dtype: float64
+
+\end{verbatim}
+Para poder hacer el análisis de clasificación multiclase, necesitamos saber la **oración** en cuestión, la **etiqueta** anotada de forma manual y la **respuesta** generada por el modelo. También requeriremos de la columna **cot** (Chain-of-Thought) y del **tiempo** (en segundos) en lo que demoro en correr el modelo para generar la respuesta. Por lo tanto, quitaremos la columna del primer dataset **'Unnamed: 0'**. Posteriormente, uniremos los dos datasets por medio del index. Tal significa que no necesitaremos la columna **text** del primer dataset, puesto a que su contenido por fila
+
+\begin{lstlisting}[language=Python]
+df_manual.drop(['Unnamed: 0', 'text'], axis = 1, inplace = True)
+print(df_manual.columns)
+merged = df_manual.join(df_no_entrenado)
+merged
+\end{lstlisting}
+\begin{verbatim}
+Index(['start', 'end', 'etiqueta'], dtype='object')
+
+\end{verbatim}
+Ahora que tenemos los datasets juntos, veamos la variabilidad del output generado por el modelo.
+
+\begin{lstlisting}[language=Python]
+counts = merged["respuesta"].value_counts()
+print(counts)
+\end{lstlisting}
+\begin{verbatim}
+respuesta
+Contenido de la clase                                                                                                                  237
+Otra interacción                                                                                                                       102
+contenido de la clase                                                                                                                   79
+fomento de la participación                                              
+\end{verbatim}
+Las normalizamos, pasandolas a minusculas, quitando tildes y simbolos especiales (como las negritas)
+
+\begin{lstlisting}[language=Python]
+import unicodedata
+import re
+
+def normalizar_texto(texto: str) -> str:
+    if not isinstance(texto, str):
+        return texto
+    # a) Pasar a minúsculas
+    texto = texto.lower()
+    # b) Eliminar tildes y diacríticos
+    texto = unicodedata.normalize('NFKD', texto).encode('ascii', 'ignore').decode('utf-8')
+    # c) Quitar símbolos especiales (negritas, puntuación rara, etc.)
+    texto = re.sub(r'[^a-z0-9\s]', '', texto)
+    # d) Quitar espacios dobles
+    texto = re.sub(r'\s+', ' ', texto).strip()
+    return texto
+
+# Aplicar normalización
+merged["respuesta_normalizada"] = merged["respuesta"].apply(normalizar_texto)
+counts = merged["respuesta_normalizada"].value_counts()
+print(counts)
+\end{lstlisting}
+\begin{verbatim}
+respuesta_normalizada
+contenido de la clase                                                                                                              320
+otra interaccion                                                                                                                   102
+fomento de la participacion                                                                                                         72
+refuerzo positivo                                                        
+\end{verbatim}
+Observando las respuestas generadas por el modelo, hay algunas que se salen del molde de lo pedido. Tales las dejaremos en un dataframe separado, para su posterior evaluación.
+
+\begin{lstlisting}[language=Python]
+# Definir categorías válidas
+categorias_validas = [
+    "contenido de la clase",
+    "otra interaccion",
+    "fomento de la participacion",
+    "refuerzo positivo",
+    "expectativas positivas"
+]
+
+# Filtrar
+df_para_revision = merged[~merged["respuesta_normalizada"].isin(categorias_validas)]
+df_validas = merged[merged["respuesta_normalizada"].isin(categorias_validas)]
+
+counts_revision = df_para_revision["respuesta_normalizada"].value_counts()
+print(counts_revision)
+counts_validas = df_validas["respuesta_normalizada"].value_counts()
+print(counts_validas)
+\end{lstlisting}
+\begin{verbatim}
+respuesta_normalizada
+participacion                                                                                                                      2
+para poder clasificar la oracion necesito que me la proporciones por favor comparte la oracion que deseas evaluar                  1
+lo siento no puedo clasificar la oracion porque no he recibido el texto de la oracion por favor proporciona la oracion completa    1
+contedio de la clase                                                           
+\end{verbatim}
+Generamos un heatmap 
+
+\begin{lstlisting}[language=Python]
+import pandas as pd
+from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
+
+# Obtener etiquetas únicas (todas las categorías posibles)
+etiquetas = sorted(df_validas["etiqueta"].unique())
+
+# Calcular matriz de confusión
+cm = confusion_matrix(df_validas["etiqueta"], df_validas["respuesta_normalizada"], labels=etiquetas)
+
+# Mostrarla
+disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=etiquetas)
+disp.plot(cmap="Blues", xticks_rotation=45)
+\end{lstlisting}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+Generamos las métricas para cada categoría
+
+\begin{lstlisting}[language=Python]
+from sklearn.metrics import confusion_matrix, classification_report, ConfusionMatrixDisplay
+# 3️⃣ Reporte de métricas (Precision, Recall, F1-score, Accuracy)
+report = classification_report(
+    df_validas["etiqueta"], 
+    df_validas["respuesta_normalizada"], 
+    labels=etiquetas,
+    target_names=etiquetas,
+    digits=4  # para mostrar 4 decimales
+)
+
+print("===== Métricas por categoría =====")
+print(report)
+\end{lstlisting}
+\begin{verbatim}
+===== Métricas por categoría =====
+                             precision    recall  f1-score   support
+
+      contenido de la clase     0.8625    0.6699    0.7541       412
+     expectativas positivas     0.0000    0.0000    0.0000         3
+fomento de la participacion     0.3611    0.4483    0.4000        58
+           otra interaccion     0.1569    0.3404    0.2148        47
+          refuerzo positivo     0.1562    0.3846    0.2222        13
+
+                   accuracy                      
+\end{verbatim}
+Grafiquemos la distribución general de predicciones generadas por el modelo vs las etiquetas reales
+
+\begin{lstlisting}[language=Python]
+# Conteo de etiquetas en dataset manual
+conteo_manual = df_validas["etiqueta"].value_counts()
+
+# Conteo de etiquetas en modelo
+conteo_modelo = df_validas["respuesta_normalizada"].value_counts()
+
+# Unir en un DataFrame
+comparacion = pd.DataFrame({
+    "Manual": conteo_manual,
+    "Modelo": conteo_modelo
+}).fillna(0).astype(int)
+
+# ---- Gráfico de barras ----
+ax = comparacion.plot(kind="bar", figsize=(10,6))
+plt.title("Distribución de etiquetas: Manual vs Modelo")
+plt.xlabel("Categorías")
+plt.ylabel("Cantidad")
+plt.xticks(rotation=45)
+plt.legend(title="Fuente")
+plt.tight_layout()
+plt.show()
+\end{lstlisting}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{imagenes/placeholder.png}
+\caption{Gráfico generado en notebook}
+\end{figure}
+Basado en el heatmap y el gráfico de barras, se pueden generar las siguientes conclusiones preliminares:
+- El modelo tiende a confundir **contenido de la clase** con **otra interacción** y **fomento de la participación** con **contenido de la clase**. De forma preliminar, esto se puede explicar debido a que el modelo, por medio del prompt, no tiene contexto de la materia en si, de las oraciones anteriores o el tiempo entre el final de la oración y la siguiente.
+- El modelo tiende a confundir **otra interacción** con **contenido de clase**.
+- El modelo tiende a confundir **refuerzo positivo** con **expectativas positivas**. 
+
+
+Para indagar más a fondo, sacaremos un sample de los falsos positivos y falsos negativos en cada categoría, con el fin de realizar un análisis cualitativo detallado de los patrones de error. Esto permitirá identificar si las confusiones se deben a similitudes semánticas entre categorías, falta de contexto, o limitaciones en el prompt utilizado.
+
+\begin{lstlisting}[language=Python]
+# Filtramos solo errores de clasificación
+df_errores = df_validas[df_validas["etiqueta"] != df_validas["respuesta_normalizada"]]
+
+# --- Caso 1: contenido de clase → modelo dijo otra interacción
+errores_contenido_otrain = df_errores[
+    (df_errores["etiqueta"] == "contenido de la clase") &
+    (df_errores["respuesta_normalizada"] == "otra interaccion")
+][["cot","text"]]
+
+# --- Caso 2: fomento de la participación → modelo dijo contenido de la clase
+errores_fomento_contenido = df_errores[
+    (df_errores["etiqueta"] == "fomento de la participacion") &
+    (df_errores["respuesta_normalizada"] == "contenido de la clase")
+][["cot","text"]]
+
+# --- Caso 3: otra interacción → modelo dijo contenido de la clase
+errores_otrain_contenido = df_errores[
+    (df_errores["etiqueta"] == "otra interaccion") &
+    (df_errores["respuesta_normalizada"] == "contenido de la clase")
+][["cot","text"]]
+
+# --- Caso 4: refuerzo positivo → modelo dijo expectativas positivas
+errores_refuerzo_expectativas = df_errores[
+    (df_errores["etiqueta"] == "refuerzo positivo") &
+    (df_errores["respuesta_normalizada"] == "expectativas positivas")
+][["cot","text"]]
+
+# Mostrar resultados
+print("\n--- Caso 1: contenido de la clase → otra interacción ---")
+print(errores_contenido_otrain.sample(n=5, random_state=42))
+
+print("\n--- Caso 2: fomento de la participación → contenido de la clase ---")
+print(errores_fomento_contenido)
+
+print("\n--- Caso 3: otra interacción → contenido de la clase ---")
+print(errores_otrain_contenido)
+
+print("\n--- Caso 4: refuerzo positivo → expectativas positivas ---")
+print(errores_refuerzo_expectativas)
+
+df_errores
+\end{lstlisting}
+\begin{verbatim}
+
+--- Caso 1: contenido de la clase → otra interacción ---
+                                                   cot  \
+54   Vale, el usuario me pide clasificar una oració...   
+249  Hmm, el usuario me pide clasificar una frase d...   
+116  Hmm, el usuario me pide clasificar una oración...   
+2    Vale, el usuario me pide clasificar una oració...   
+298  Hmm, el usuario me pide clasificar la frase "E...   
+
+                                                  text  
+54   Lo que se repite en todos, porq
+\end{verbatim}

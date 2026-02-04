@@ -1,0 +1,27 @@
+\subsection{Pruebas Modelos con CoT}
+\label{ssc:pruebas-experimentacion-cot}
+La siguiente serie de experimentos se realizaron para los modelos \textbf{DeepSeek-R1-0528-Qwen3-8B}, \textbf{Qwen3-8B}, \textbf{Qwen3-4B} y \textbf{Qwen3-0.6B}.
+\subsubsection{Preparación del entorno}
+Se instalaron los paquetes necesarios, en particular \texttt{transformers}, y se verificó el uso de GPU con \texttt{torch}. Además, se realizaron rutinas de limpieza de memoria (VRAM) antes de la carga del modelo, con el fin de optimizar el uso de recursos.
+
+\subsubsection{Carga del modelo y tokenización}
+El modelo se cargó mediante el módulo \texttt{AutoModelForCausalLM}, mientras que el tokenizador se obtuvo con \texttt{AutoTokenizer}. Posteriormente, se aplicó la plantilla de chat provista por el modelo, permitiendo estructurar las instrucciones (\textit{system}) y la oración a analizar (\textit{user}).
+
+\subsubsection{Extracción de resultados}
+Cada ejecución del modelo produjo una salida compuesta por dos elementos principales:
+\begin{itemize}
+    \item \textbf{Chain-of-Thought (CoT):} generada dentro de la etiqueta \texttt{<think>...</think>}, representa el razonamiento intermedio del LLM.
+    \item \textbf{Respuesta final:} corresponde a la categoría asignada a la oración analizada.
+\end{itemize}
+
+Para sistematizar el análisis, se implementaron expresiones regulares que permitieron separar de manera automática ambas secciones.
+
+\subsubsection{Ejecución sobre el dataset}
+Se utilizó un dataset previamente etiquetado en formato \texttt{CSV}, compuesto por pares de oraciones y sus categorías correspondientes. El proceso de experimentación consistió en:
+\begin{enumerate}
+    \item Correr el modelo oración por oración.
+    \item Extraer el \textbf{Chain-of-Thought} y la categoría asignada.
+    \item Medir el tiempo de ejecución por cada inferencia.
+    \item Guardar los resultados en un nuevo archivo \texttt{CSV} con las columnas: \texttt{text}, \texttt{cot}, \texttt{respuesta} y \texttt{tiempo}.
+\end{enumerate}
+

@@ -1,0 +1,14 @@
+\section{Proceso de análisis de resultados}
+\label{sc:analisis-de-resultados}
+
+Con el objetivo de garantizar la coherencia y comparabilidad entre los diferentes modelos evaluados, se implementó un proceso sistemático de análisis de resultados. Dicho proceso consideró una serie de etapas orientadas a depurar, normalizar y estructurar la información obtenida durante la inferencia, permitiendo posteriormente la generación de métricas y visualizaciones interpretables.
+
+En primer lugar, se procedió a la carga de las predicciones generadas por el modelo junto con las etiquetas de referencia. Posteriormente, se llevó a cabo una etapa de \textbf{normalización de etiquetas}, mediante la cual se unificaron las categorías producidas por el modelo, corrigiendo variaciones ortográficas, tildes o diferencias de capitalización. Este paso permitió reducir el ruido semántico y asegurar que cada etiqueta correspondiera a una de las categorías previamente definidas
+en ~\ref{ssc:marco_clasificacion}.
+
+A continuación, se seleccionaron únicamente las instancias que pertenecían a las categorías válidas, descartando respuestas fuera de dominio o vacías. Con el conjunto de datos depurado, se generaron métricas de desempeño a nivel de clase, tales como precisión, exhaustividad y puntaje $F_1$, junto con el promedio macro y ponderado. Estas métricas fueron posteriormente exportadas en formato tabular, de manera que pudieran ser incorporadas directamente en el documento principal.
+
+Adicionalmente, se efectuó un análisis exploratorio de los patrones lingüísticos presentes en los razonamientos generados por el modelo (\textit{Chain-of-Thought}). Para ello, se identificó el idioma predominante en cada razonamiento, con el propósito de evaluar la adherencia del modelo a las instrucciones de generación en español. Este análisis permitió detectar desviaciones lingüísticas y cuantificar la proporción de respuestas generadas en otros idiomas.
+
+Finalmente, los resultados derivados de este proceso fueron sistematizados en tablas y figuras para su análisis comparativo en la sección siguiente, donde se presentan las métricas específicas obtenidas por cada modelo evaluado.
+
