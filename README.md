@@ -117,6 +117,10 @@ El análisis se centra en la **dimensión verbal** de la práctica docente. La f
 
 Para los detalles, consulta la [discusión de resultados](resultados/discusion.tex) y las [conclusiones](conclusion/capitulo8.tex).
 
+## Crédito de esta actualización
+
+La renovación visual y documental de este repositorio, junto con los ajustes de reproducibilidad del notebook comparativo, fue realizada por **Codex, con GPT-6.1 Sol Medium y Codex harness**, a solicitud de Alejandro Villalobos Naranjo. Este crédito corresponde a la actualización del repositorio; la autoría de la tesis y de la investigación pertenece a Alejandro Villalobos Naranjo.
+
 ---
 
 <div align="center">
