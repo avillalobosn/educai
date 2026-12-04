@@ -26,7 +26,7 @@ Observar y analizar lo que ocurre en una clase requiere tiempo y trabajo de anot
 El repositorio reúne la memoria de título, los datos de los experimentos, los notebooks y las visualizaciones. La investigación compara **siete modelos** mediante exactitud, precisión, recall, F1, tiempos de inferencia y consistencia de las respuestas.
 
 > **Trabajo de título · Ingeniería Civil Informática · Universidad de Valparaíso**<br>
-> Alejandro Villalobos Naranjo · Profesor guía: Dr. Roberto Muñoz Soto · Enero de 2026
+> Alejandro Villalobos Naranjo · Profesor guía: Dr. Roberto Muñoz Soto · 2025
 
 ## Del audio a la evidencia
 
