@@ -1,0 +1,27 @@
+# Python y entornos locales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos locales
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Auxiliares de LaTeX (se conservan los PDF publicados)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc

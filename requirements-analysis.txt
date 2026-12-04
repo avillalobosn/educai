@@ -1,0 +1,8 @@
+# Dependencias del análisis de CSV; no incluye inferencia de LLMs.
+# Lista inicial sin versiones fijadas; no reconstruye el entorno histórico.
+pandas
+numpy
+matplotlib>=3.9
+scikit-learn
+langid
+jupyterlab

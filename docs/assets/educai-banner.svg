@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+<title id="title">educAI — Lenguaje, aula y evidencia</title>
+<desc id="desc">Proyecto de tesis sobre clasificación de interacciones docentes mediante modelos de lenguaje. Universidad de Valparaíso, 2026.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c32"/><stop offset="1" stop-color="#162c43"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#60e5c1"/><stop offset="1" stop-color="#78b8ff"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#93b5cf" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="1280" height="440" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="440" rx="24" fill="url(#grid)"/>
+<path d="M64 58H128" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="64" y="103" fill="#9fb8cf" font-size="15" letter-spacing="3">INTELIGENCIA ARTIFICIAL + EDUCACIÓN</text>
+<text x="58" y="205" fill="#f4f8fc" font-size="96" font-weight="700">educ<tspan fill="#60e5c1">AI</tspan></text>
+<text x="64" y="257" fill="#f4f8fc" font-size="28">Lenguaje, aula y evidencia.</text>
+<text x="64" y="297" fill="#b1c5d9" font-size="19">Análisis automatizado de la práctica docente verbal</text>
+<text x="64" y="381" fill="#9fb8cf" font-size="15">TESIS DE INGENIERÍA CIVIL INFORMÁTICA · UNIVERSIDAD DE VALPARAÍSO · 2026</text>
+<g transform="translate(840 78)">
+<rect width="364" height="270" rx="22" fill="#1c344b" stroke="#35516a"/>
+<text x="27" y="42" fill="#9fb8cf" font-size="13" letter-spacing="2">DE LA VOZ AL ANÁLISIS</text>
+<g stroke="#60e5c1" stroke-width="5" stroke-linecap="round">
+<path d="M30 91v14m13-27v40m13-52v65m13-40v14m13-23v32m13-53v74m13-57v40m13-27v14"/>
+</g>
+<path d="M154 97h35m-9-8 9 8-9 8" fill="none" stroke="#7395b2" stroke-width="2"/>
+<g fill="#a6c8ef"><rect x="218" y="78" width="112" height="7" rx="3"/><rect x="218" y="94" width="86" height="7" rx="3"/><rect x="218" y="110" width="102" height="7" rx="3"/></g>
+<path d="M28 158h308" stroke="#35516a"/>
+<rect x="28" y="185" width="150" height="34" rx="17" fill="#60e5c1" fill-opacity=".12"/>
+<text x="103" y="207" text-anchor="middle" fill="#60e5c1" font-size="13">7 modelos</text>
+<rect x="190" y="185" width="146" height="34" rx="17" fill="#78b8ff" fill-opacity=".12"/>
+<text x="263" y="207" text-anchor="middle" fill="#a6c8ef" font-size="13">5 categorías</text>
+<text x="28" y="249" fill="#9fb8cf" font-size="12">TRANSCRIBIR → CLASIFICAR → EVALUAR</text>
+</g>
+</g></svg>
